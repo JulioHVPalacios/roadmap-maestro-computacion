@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-27T20:16:11.077Z",
+  "generatedAt": "2026-11-28T19:06:07.932Z",
   "seed": 54,
-  "officialDiscoveredRaw": 81,
-  "officialValidated": 80,
+  "officialDiscoveredRaw": 94,
+  "officialValidated": 90,
   "communityCandidates": 137,
-  "communityValidated": 82,
-  "published": 182,
+  "communityValidated": 85,
+  "published": 195,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -291,9 +291,9 @@
       "id": "mongodb-university-free",
       "sourceType": "seed",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "httpStatus": 521,
+      "httpStatus": 200,
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "unknown"
+      "status": "active"
     },
     {
       "id": "saylor-free-certificates",
@@ -387,9 +387,9 @@
       "id": "gitlab-university-free",
       "sourceType": "seed",
       "url": "https://university.gitlab.com/",
-      "httpStatus": 521,
+      "httpStatus": 200,
       "finalUrl": "https://university.gitlab.com/",
-      "status": "unknown"
+      "status": "active"
     },
     {
       "id": "the-odin-project",
@@ -557,6 +557,56 @@
       "url": "https://skillsbuild.org/es/digital-credentials",
       "finalUrl": "https://skillsbuild.org/es/digital-credentials",
       "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-skip-to-main-content",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
+      "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-certification",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/pages/certification-program",
+      "finalUrl": "https://learn.mongodb.com/pages/certification-program",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com",
+      "finalUrl": "https://learn.mongodb.com",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-skills",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/skills",
+      "finalUrl": "https://learn.mongodb.com/skills",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-list-of-self-paced-topics",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/self-paced-topics",
+      "finalUrl": "https://learn.mongodb.com/self-paced-topics",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-free",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
+      "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -927,10 +977,58 @@
       "httpStatus": 403
     },
     {
-      "id": "live-platzi-free-tutorial",
+      "id": "live-platzi-free-toma-las-primeras-clases-gratis",
       "sourceType": "discovered",
-      "url": "https://platzi.com/cursos/backend-nodejs",
-      "finalUrl": "https://platzi.com/cursos/backend-nodejs",
+      "url": "https://platzi.com/cursos/programacion-basica",
+      "finalUrl": "https://platzi.com/cursos/programacion-basica",
+      "status": "active",
+      "httpStatus": 403
+    },
+    {
+      "id": "live-platzi-free-curso-gratis-de-marca-personal",
+      "sourceType": "discovered",
+      "url": "https://platzi.com/cursos/marca-personal",
+      "finalUrl": "https://platzi.com/cursos/marca-personal",
+      "status": "active",
+      "httpStatus": 403
+    },
+    {
+      "id": "live-platzi-free-curso-gratis-de-estrategias-para-aprender-ingles-en-linea",
+      "sourceType": "discovered",
+      "url": "https://platzi.com/cursos/estrategias-ingles",
+      "finalUrl": "https://platzi.com/cursos/estrategias-ingles",
+      "status": "active",
+      "httpStatus": 403
+    },
+    {
+      "id": "live-platzi-free-curso-gratis-de-introduccion-a-la-inteligencia-artificial",
+      "sourceType": "discovered",
+      "url": "https://platzi.com/cursos/intro-ai",
+      "finalUrl": "https://platzi.com/cursos/intro-ai",
+      "status": "active",
+      "httpStatus": 403
+    },
+    {
+      "id": "live-platzi-free-curso-gratis-de-lovable",
+      "sourceType": "discovered",
+      "url": "https://platzi.com/cursos/lovable",
+      "finalUrl": "https://platzi.com/cursos/lovable",
+      "status": "active",
+      "httpStatus": 403
+    },
+    {
+      "id": "live-platzi-free-curso-gratis-para-crear-agentes-de-ai-con-copilot-studio",
+      "sourceType": "discovered",
+      "url": "https://platzi.com/cursos/copilot-studio",
+      "finalUrl": "https://platzi.com/cursos/copilot-studio",
+      "status": "active",
+      "httpStatus": 403
+    },
+    {
+      "id": "live-platzi-free-curso-de-pagos-abiertos-con-interledger",
+      "sourceType": "discovered",
+      "url": "https://platzi.com/cursos/interledger-openpayments",
+      "finalUrl": "https://platzi.com/cursos/interledger-openpayments",
       "status": "active",
       "httpStatus": 403
     },
@@ -1060,6 +1158,15 @@
       "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
       "finalUrl": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
       "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-skip-to-main-content",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com",
+      "finalUrl": "https://university.gitlab.com",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -1713,8 +1820,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Visualization Certification",
       "url": "https://www.freecodecamp.org/learn/data-visualization",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-visualization/"
     },
@@ -2137,8 +2246,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "JavaScript Algorithms and Data Structures Certification",
       "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
     },
@@ -2167,8 +2278,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Scientific Computing with Python Certification",
       "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
     },
