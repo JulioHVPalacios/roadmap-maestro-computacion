@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T00:19:39.527Z",
+  "generatedAt": "2026-12-02T09:22:29.684Z",
   "seed": 54,
-  "officialDiscoveredRaw": 94,
-  "officialValidated": 89,
+  "officialDiscoveredRaw": 95,
+  "officialValidated": 91,
   "communityCandidates": 137,
-  "communityValidated": 77,
-  "published": 185,
+  "communityValidated": 72,
+  "published": 190,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -564,7 +564,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -576,7 +577,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
+      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com",
       "finalUrl": "https://learn.mongodb.com",
@@ -584,10 +585,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills",
+      "id": "live-mongodb-lab-zone",
       "sourceType": "discovered",
-      "url": "https://learn.mongodb.com/skills",
-      "finalUrl": "https://learn.mongodb.com/skills",
+      "url": "https://learn.mongodb.com/pages/lab-zone",
+      "finalUrl": "https://learn.mongodb.com/pages/lab-zone",
       "status": "active",
       "httpStatus": 200
     },
@@ -776,6 +777,22 @@
       "httpStatus": 200
     },
     {
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-logistics-management",
+      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-logistics-management",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-mastering-customer-conversations-about-product-design-assistant",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/mastering-customer-conversations-about-product-design-assistant",
+      "finalUrl": "https://learning.sap.com/learning-journeys/mastering-customer-conversations-about-product-design-assistant",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-sap-learning-journey-exploring-sap-integrated-product-development",
       "sourceType": "discovered",
       "url": "https://learning.sap.com/learning-journeys/exploring-sap-integrated-product-development",
@@ -942,20 +959,6 @@
       "finalUrl": "https://learning.sap.com/onboarding-videos",
       "status": "active",
       "httpStatus": 200
-    },
-    {
-      "id": "live-sap-json",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/service/catalog-download/json",
-      "status": "unreachable",
-      "httpStatus": 0
-    },
-    {
-      "id": "live-sap-xlsx",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/service/catalog-download/xlsx",
-      "status": "unreachable",
-      "httpStatus": 0
     },
     {
       "id": "live-microsoft-applied-ir-al-contenido-principal",
@@ -1167,18 +1170,26 @@
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-que-son-los-skills-en-ia-y-como-instalarlos",
+      "id": "live-fazt-ia-feat-orquestacion-de-agentes-2026-combina-claude-codex-kimi-y-mas-sin-gastar-de-mas",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/que-son-los-skills-en-ia",
-      "finalUrl": "https://fazt.dev/contenido/que-son-los-skills-en-ia",
+      "url": "https://fazt.dev/contenido/orquestacion-de-agentes-claude-codex-orca-herder",
+      "finalUrl": "https://fazt.dev/contenido/orquestacion-de-agentes-claude-codex-orca-herder",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-los-mcp-estan-muriendo-la-verdad-sobre-skills",
+      "id": "live-fazt-ia-feat-confias-ciegamente-en-que-la-ia-no-se-queda-con-tu-codigo",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/mcp-vs-skills-estan-muriendo",
-      "finalUrl": "https://fazt.dev/contenido/mcp-vs-skills-estan-muriendo",
+      "url": "https://fazt.dev/contenido/a-donde-van-tus-datos-cuando-usas-ia",
+      "finalUrl": "https://fazt.dev/contenido/a-donde-van-tus-datos-cuando-usas-ia",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-fazt-web-feat-herdr-el-terminal-que-hace-que-claude-cursor-y-grok-trabajen-en-equipo",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/contenido/herdr-el-tmux-para-agentes-de-ia",
+      "finalUrl": "https://fazt.dev/contenido/herdr-el-tmux-para-agentes-de-ia",
       "status": "active",
       "httpStatus": 200
     },
@@ -1195,10 +1206,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to AI Ethics",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics"
     },
@@ -1273,8 +1282,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Back End Development and APIs Certification",
       "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
     },
@@ -1613,10 +1624,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Customer Engagement Fundamentals",
       "url": "https://skillsbuild.org/adult-learners/explore-learning/customer-service-representative",
-      "status": "accepted",
-      "provider": "IBM SkillsBuild",
-      "kind": "Credencial",
-      "language": "ES",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://skillsbuild.org/learning-catalog"
     },
@@ -1973,8 +1982,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Front-End Libraries Certification",
       "url": "https://www.freecodecamp.org/learn/front-end-development-libraries",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/front-end-development-libraries/"
     },
@@ -2061,10 +2072,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Machine Learning",
       "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-machine-learning"
     },
@@ -2097,10 +2106,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Deep Learning",
       "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-deep-learning"
     },
@@ -2109,10 +2116,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Time Series",
       "url": "https://www.kaggle.com/learn/time-series",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/time-series"
     },
@@ -2121,10 +2126,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Feature Engineering",
       "url": "https://www.kaggle.com/learn/feature-engineering",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/feature-engineering"
     },
@@ -2231,8 +2234,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "JavaScript Algorithms and Data Structures Certification",
       "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
     },
@@ -2261,10 +2266,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Scientific Computing with Python Certification",
       "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
     },
@@ -2283,10 +2286,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Python",
       "url": "https://www.kaggle.com/learn/python",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/python"
     },
@@ -2307,10 +2308,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Programming",
       "url": "https://www.kaggle.com/learn/intro-to-programming",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-programming"
     },
@@ -2405,8 +2404,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
