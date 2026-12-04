@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T13:47:50.434Z",
+  "generatedAt": "2026-12-04T19:53:29.147Z",
   "seed": 54,
   "officialDiscoveredRaw": 95,
-  "officialValidated": 93,
+  "officialValidated": 91,
   "communityCandidates": 137,
-  "communityValidated": 84,
-  "published": 196,
+  "communityValidated": 74,
+  "published": 187,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -564,7 +564,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -604,7 +605,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -775,6 +777,30 @@
       "httpStatus": 200
     },
     {
+      "id": "live-sap-learning-journey-implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise",
+      "finalUrl": "https://learning.sap.com/learning-journeys/implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-management",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-management",
+      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-management",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-implementing-sap-green-token",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-green-token",
+      "finalUrl": "https://learning.sap.com/learning-journeys/implementing-sap-green-token",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management",
       "sourceType": "discovered",
       "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-logistics-management",
@@ -879,14 +905,6 @@
       "httpStatus": 200
     },
     {
-      "id": "live-sap-learning-journey-managing-company-administration-in-new-concur-travel",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/managing-company-administration-in-new-concur-travel",
-      "finalUrl": "https://learning.sap.com/learning-journeys/managing-company-administration-in-new-concur-travel",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
       "id": "live-sap-artificial-intelligence-develop-practical-ai-skills-with-guided-learning-and-recognized-certifications",
       "sourceType": "discovered",
       "url": "https://learning.sap.com/artificial-intelligence",
@@ -919,6 +937,14 @@
       "httpStatus": 200
     },
     {
+      "id": "live-sap-start-onboarding",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/courses/cloud-onboarding-for-sap-learning-hub",
+      "finalUrl": "https://learning.sap.com/courses/cloud-onboarding-for-sap-learning-hub",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-sap-learning-journeys",
       "sourceType": "discovered",
       "url": "https://learning.sap.com/learning-journeys",
@@ -931,30 +957,6 @@
       "sourceType": "discovered",
       "url": "https://learning.sap.com/courses",
       "finalUrl": "https://learning.sap.com/courses",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-videos",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com",
-      "finalUrl": "https://learning.sap.com",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-managers-enable-effective-sap-skills-development-empower-teams-with-smarter-sap-learning",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-managers",
-      "finalUrl": "https://learning.sap.com/learning-managers",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-watch-now",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/onboarding-videos",
-      "finalUrl": "https://learning.sap.com/onboarding-videos",
       "status": "active",
       "httpStatus": 200
     },
@@ -1204,10 +1206,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to AI Ethics",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics"
     },
@@ -1692,10 +1692,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Quality Assurance Certification",
       "url": "https://www.freecodecamp.org/learn/quality-assurance",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/quality-assurance/"
     },
@@ -1790,10 +1788,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Analysis with Python Certification",
       "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
     },
@@ -1826,10 +1822,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Visualization Certification",
       "url": "https://www.freecodecamp.org/learn/data-visualization",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-visualization/"
     },
@@ -1978,10 +1972,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Responsive Web Design Certification",
       "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"
     },
@@ -2066,10 +2058,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning with Python Certification",
       "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/machine-learning-with-python/"
     },
@@ -2228,10 +2218,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2280,10 +2268,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Scientific Computing with Python Certification",
       "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
     },
@@ -2338,9 +2324,12 @@
       "source": "GitHub · Awesome Certificates",
       "title": "R 101",
       "url": "https://cognitiveclass.ai/courses/r-101",
-      "status": "rejected",
-      "reason": "unreachable",
-      "httpStatus": 0
+      "status": "accepted",
+      "provider": "Cognitive Class",
+      "kind": "Insignia",
+      "language": "EN",
+      "httpStatus": 200,
+      "finalUrl": "https://cognitiveclass.ai/courses/r-101"
     },
     {
       "sourceType": "community",
@@ -2421,10 +2410,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
@@ -2477,10 +2464,8 @@
       "source": "GitHub · Free-Certifications",
       "title": "Link",
       "url": "https://testautomationu.applitools.com",
-      "status": "accepted",
-      "provider": "Test Automation University",
-      "kind": "Insignia",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://testautomationu.applitools.com/"
     },
@@ -2489,10 +2474,8 @@
       "source": "GitHub · Free-Certifications",
       "title": "Link",
       "url": "https://www.freecodecamp.org",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/"
     },
@@ -2561,8 +2544,8 @@
       "title": "Link",
       "url": "https://academy.tigera.io/course/certified-calico-operator-ebpf",
       "status": "rejected",
-      "reason": "inactive",
-      "httpStatus": 404
+      "reason": "unreachable",
+      "httpStatus": 0
     },
     {
       "sourceType": "community",
