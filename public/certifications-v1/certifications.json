@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T19:53:29.147Z",
-  "total": 187,
+  "generatedAt": "2026-12-05T19:29:16.641Z",
+  "total": 201,
   "spanishFirst": true,
   "discoveryEngines": {
     "officialCatalogs": 19,
@@ -34,7 +34,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -58,7 +58,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -83,7 +83,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -108,7 +108,7 @@
       "duration": "~1 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -132,7 +132,7 @@
       "duration": "~1 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -156,7 +156,7 @@
       "duration": "6 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -180,7 +180,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -205,7 +205,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -229,7 +229,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -254,7 +254,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -278,7 +278,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -304,7 +304,7 @@
       "expiresAt": "2026-12-31",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -328,7 +328,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -352,7 +352,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -377,7 +377,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -401,7 +401,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -426,7 +426,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -451,7 +451,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -475,7 +475,7 @@
       "duration": "~1 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -499,7 +499,7 @@
       "duration": "~1 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -522,7 +522,7 @@
       "duration": "~1 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -546,7 +546,7 @@
       "duration": "~1 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -569,7 +569,7 @@
       "duration": "9 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -592,7 +592,7 @@
       "duration": "6 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -616,7 +616,7 @@
       "duration": "7 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -640,7 +640,7 @@
       "duration": "7 h",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -663,7 +663,7 @@
       "credentialLabel": "Applied Skills · evaluación práctica gratuita",
       "level": "Intermedio",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -686,7 +686,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -709,7 +709,7 @@
       "credentialLabel": "Certificados gratuitos",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -735,7 +735,7 @@
       "expiresAt": "2026-12-31",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -757,7 +757,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -778,7 +778,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -801,7 +801,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -824,7 +824,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -848,7 +848,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -871,7 +871,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -896,7 +896,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -920,7 +920,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -944,7 +944,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -968,7 +968,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -991,7 +991,7 @@
       "credentialLabel": "Certificación gratuita",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1014,7 +1014,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1039,7 +1039,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1063,7 +1063,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1086,7 +1086,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1109,7 +1109,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1132,7 +1132,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1154,7 +1154,7 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1175,14 +1175,14 @@
       "credentialLabel": "Curso gratuito con certificado",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
       "id": "community-aws-aws-restart",
       "title": "AWS restart",
       "provider": "AWS",
-      "description": "AWS: Saltar al contenido principal English Contáctenos AWS Marketplace Soporte Mi cuenta re:Invent Descubra AWS Productos Soluciones Precios Recursos Búsqueda Iniciar sesión en la consola Crear cuenta Formación y certificación Reciba f…",
+      "description": "AWS: Saltar al contenido principal Español Contáctenos AWS Marketplace Soporte Mi cuenta re:Invent Descubra AWS Productos Soluciones Precios Recursos Búsqueda Iniciar sesión en la consola Crear cuenta Formación y certificación Reciba f…",
       "category": "Programación y web",
       "language": "ES",
       "kind": "Certificación",
@@ -1198,7 +1198,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1221,7 +1221,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1244,7 +1244,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1252,7 +1252,7 @@
       "title": "Customer Engagement Fundamentals",
       "provider": "IBM SkillsBuild",
       "description": "IBM SkillsBuild: El idioma predeterminado de tu navegador es el español. ¿Quieres traducir SkillsBuild al español? No, déjalo en inglésSí, tradúcelo al españolElige otro idiomaView message in English Skip to main content SkillsBuild Adult learners…",
-      "category": "Programación y web",
+      "category": "Datos e IA",
       "language": "ES",
       "kind": "Credencial",
       "url": "https://skillsbuild.org/learning-catalog",
@@ -1267,7 +1267,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1291,7 +1291,7 @@
       "credentialLabel": "Distintivos digitales",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1315,41 +1315,18 @@
       "credentialLabel": "Contenido abierto gratis · academia/certificado de pago",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
-      "id": "live-fazt-ia-feat-como-ser-ai-engineer-en-2026-roadmap-paso-a-paso",
-      "title": "ia feat: Cómo ser AI Engineer en 2026 (Roadmap paso a paso)",
+      "id": "live-fazt-ia-feat-aprende-los-agent-skills-y-usalos-en-cualquier-herramienta-ia",
+      "title": "ia feat: Aprende los Agent Skills y usalos en cualquier herramienta IA",
       "provider": "Fazt",
       "description": "Opción detectada automáticamente en el catálogo oficial de Fazt. Campus Maestro comprueba el enlace antes de publicarlo.",
       "category": "Datos e IA",
       "language": "ES",
       "kind": "Curso gratuito",
-      "url": "https://fazt.dev/contenido/como-ser-ai-engineer-2026-roadmap",
-      "catalogUrl": "https://fazt.dev/",
-      "tags": [
-        "Fazt",
-        "ia",
-        "ai"
-      ],
-      "courseFree": true,
-      "credentialFree": false,
-      "credentialLabel": "Curso/video gratuito",
-      "level": "Todos",
-      "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
-      "status": "active"
-    },
-    {
-      "id": "live-fazt-ia-feat-deje-de-pagar-4-suscripciones-de-ia-por-estos-10-repos-fazt",
-      "title": "ia feat: Dejé de pagar 4 suscripciones de IA por estos 10 repos | Fazt",
-      "provider": "Fazt",
-      "description": "Opción detectada automáticamente en el catálogo oficial de Fazt. Campus Maestro comprueba el enlace antes de publicarlo.",
-      "category": "Datos e IA",
-      "language": "ES",
-      "kind": "Curso gratuito",
-      "url": "https://fazt.dev/contenido/deje-de-pagar-suscripciones-ia-10-repos-github",
+      "url": "https://fazt.dev/contenido/agent-skills-estandar-claude-code-cursor-copilot",
       "catalogUrl": "https://fazt.dev/",
       "tags": [
         "Fazt",
@@ -1360,7 +1337,73 @@
       "credentialLabel": "Curso/video gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "live-fazt-ia-feat-estos-7-skills-convierten-a-tu-ia-en-un-programador-senior",
+      "title": "ia feat: Estos 7 Skills convierten a tu IA en un programador senior",
+      "provider": "Fazt",
+      "description": "Opción detectada automáticamente en el catálogo oficial de Fazt. Campus Maestro comprueba el enlace antes de publicarlo.",
+      "category": "Programación y web",
+      "language": "ES",
+      "kind": "Curso gratuito",
+      "url": "https://fazt.dev/contenido/skills-ia-agentes-programador-senior",
+      "catalogUrl": "https://fazt.dev/",
+      "tags": [
+        "Fazt",
+        "ia"
+      ],
+      "courseFree": true,
+      "credentialFree": false,
+      "credentialLabel": "Curso/video gratuito",
+      "level": "Todos",
+      "sourceType": "discovered",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "live-fazt-ia-feat-pi-coding-agent-menos-es-mas-y-puedes-anadirle-cualquier-cosa",
+      "title": "ia feat: Pi Coding Agent: Menos es Más (y Puedes Añadirle Cualquier Cosa)",
+      "provider": "Fazt",
+      "description": "Opción detectada automáticamente en el catálogo oficial de Fazt. Campus Maestro comprueba el enlace antes de publicarlo.",
+      "category": "Programación y web",
+      "language": "ES",
+      "kind": "Curso gratuito",
+      "url": "https://fazt.dev/contenido/pi-coding-agent-minimalista-extensible",
+      "catalogUrl": "https://fazt.dev/",
+      "tags": [
+        "Fazt",
+        "ia"
+      ],
+      "courseFree": true,
+      "credentialFree": false,
+      "credentialLabel": "Curso/video gratuito",
+      "level": "Todos",
+      "sourceType": "discovered",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "live-fazt-ia-feat-un-stack-que-escala",
+      "title": "ia feat: Un Stack que Escala",
+      "provider": "Fazt",
+      "description": "Opción detectada automáticamente en el catálogo oficial de Fazt. Campus Maestro comprueba el enlace antes de publicarlo.",
+      "category": "Datos e IA",
+      "language": "ES",
+      "kind": "Curso gratuito",
+      "url": "https://fazt.dev/contenido/un-stack-que-escala",
+      "catalogUrl": "https://fazt.dev/",
+      "tags": [
+        "Fazt",
+        "ia"
+      ],
+      "courseFree": true,
+      "credentialFree": false,
+      "credentialLabel": "Curso/video gratuito",
+      "level": "Todos",
+      "sourceType": "discovered",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1381,29 +1424,7 @@
       "credentialLabel": "Curso/video gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
-      "status": "active"
-    },
-    {
-      "id": "live-fazt-web-feat-el-futuro-del-despliegue-agentes-ia-que-te-montan-todo-el-servidor",
-      "title": "web feat: El Futuro del Despliegue: Agentes IA que Te Montan Todo el Servidor",
-      "provider": "Fazt",
-      "description": "Opción detectada automáticamente en el catálogo oficial de Fazt. Campus Maestro comprueba el enlace antes de publicarlo.",
-      "category": "Programación y web",
-      "language": "ES",
-      "kind": "Curso gratuito",
-      "url": "https://fazt.dev/contenido/desplegar-apps-con-ia-vps-cloud-code",
-      "catalogUrl": "https://fazt.dev/",
-      "tags": [
-        "Fazt",
-        "ia"
-      ],
-      "courseFree": true,
-      "credentialFree": false,
-      "credentialLabel": "Curso/video gratuito",
-      "level": "Todos",
-      "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1428,7 +1449,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1452,7 +1473,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1475,7 +1496,7 @@
       "credentialLabel": "Formación gratuita · certificación profesional aparte",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1499,7 +1520,7 @@
       "credentialLabel": "Cursos gratis · certificación profesional aparte",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1523,7 +1544,7 @@
       "credentialLabel": "Formación gratis · examen de certificación aparte",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1546,7 +1567,7 @@
       "credentialLabel": "Cursos gratuitos · certificación profesional aparte",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1567,7 +1588,28 @@
       "credentialLabel": "Curso gratuito · Skill Badges en rutas seleccionadas",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "live-mongodb-free",
+      "title": "Free",
+      "provider": "MongoDB University",
+      "description": "Opción detectada automáticamente en el catálogo oficial de MongoDB University. Campus Maestro comprueba el enlace antes de publicarlo.",
+      "category": "Datos e IA",
+      "language": "ES/EN",
+      "kind": "Curso gratuito",
+      "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
+      "catalogUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
+      "tags": [
+        "MongoDB University"
+      ],
+      "courseFree": true,
+      "credentialFree": false,
+      "credentialLabel": "Curso gratuito · Skill Badges en rutas seleccionadas",
+      "level": "Todos",
+      "sourceType": "discovered",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1588,7 +1630,7 @@
       "credentialLabel": "Curso gratuito · Skill Badges en rutas seleccionadas",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1609,7 +1651,7 @@
       "credentialLabel": "Curso gratuito · Skill Badges en rutas seleccionadas",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1631,7 +1673,7 @@
       "credentialLabel": "Curso gratuito · Skill Badges en rutas seleccionadas",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1653,7 +1695,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1675,7 +1717,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1697,7 +1739,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1718,7 +1760,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1743,7 +1785,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1764,7 +1806,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1786,7 +1828,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1808,7 +1850,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1830,7 +1872,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1852,7 +1894,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1874,7 +1916,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1896,7 +1938,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1919,7 +1961,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1941,7 +1983,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1963,7 +2005,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -1985,7 +2027,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2008,7 +2050,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2029,7 +2071,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2050,7 +2092,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2072,7 +2114,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2093,7 +2135,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2118,7 +2160,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2139,7 +2181,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2160,7 +2202,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2185,7 +2227,7 @@
       "credentialLabel": "Curso self-paced gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2209,7 +2251,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2234,7 +2276,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2259,7 +2301,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2283,7 +2325,7 @@
       "featured": true,
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2307,7 +2349,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2331,7 +2373,7 @@
       "featured": true,
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2354,7 +2396,7 @@
       "credentialLabel": "Evaluación de credencial gratuita",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2376,7 +2418,7 @@
       "credentialLabel": "Declaración de participación gratuita",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2398,7 +2440,7 @@
       "credentialLabel": "Badge + declaración de participación gratis",
       "level": "Inicial",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2420,7 +2462,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2442,7 +2484,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2465,7 +2507,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2487,7 +2529,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2509,7 +2551,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2532,7 +2574,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2555,7 +2597,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2579,7 +2621,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2601,7 +2643,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2623,7 +2665,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2645,7 +2687,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2668,7 +2710,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2691,7 +2733,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2714,7 +2756,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2737,7 +2779,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2759,7 +2801,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2781,7 +2823,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2803,7 +2845,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2825,7 +2867,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2847,7 +2889,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2869,7 +2911,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2891,7 +2933,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2913,7 +2955,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2935,7 +2977,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2957,7 +2999,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -2980,7 +3022,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3002,7 +3044,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3024,7 +3066,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3046,7 +3088,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3067,7 +3109,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3089,7 +3131,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3110,7 +3152,7 @@
       "credentialLabel": "Certificado gratuito",
       "level": "Todos",
       "sourceType": "discovered",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3133,7 +3175,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3156,7 +3198,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3179,7 +3221,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3202,7 +3244,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3225,7 +3267,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3248,7 +3290,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3271,7 +3313,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3294,7 +3336,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3317,7 +3359,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3340,7 +3382,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3363,7 +3405,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3386,7 +3428,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3409,7 +3451,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3432,7 +3474,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3455,7 +3497,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3478,7 +3520,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3501,7 +3543,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3524,7 +3566,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3547,7 +3589,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3570,7 +3612,260 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-back-end-development-and-apis-certification",
+      "title": "Back End Development and APIs Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Back-End Development and APIs V8 Start Learni…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-data-analysis-with-python-certification",
+      "title": "Data Analysis with Python Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Data Analysis with Python Start Learning Data…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-data-visualization-certification",
+      "title": "Data Visualization Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Data Visualization V8 Start Learning Data is …",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/data-visualization",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-foundational-c-with-microsoft",
+      "title": "Foundational C# with Microsoft",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Free Foundational C# with Microsoft Certification Start Learning This course offers a comprehensive introduction to C# programming, covering its core concepts, syntax, and practical application in soft…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-front-end-libraries-certification",
+      "title": "Front-End Libraries Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Front-End Development Libraries V8 Start Lear…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/front-end-development-libraries",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-information-security-certification",
+      "title": "Information Security Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Information Security Start Learning With ever…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/information-security",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-javascript-algorithms-and-data-structures-certification",
+      "title": "JavaScript Algorithms and Data Structures Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Legacy JavaScript Algorithms and Data Structu…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-machine-learning-with-python-certification",
+      "title": "Machine Learning with Python Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Machine Learning with Python Start Learning M…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-quality-assurance-certification",
+      "title": "Quality Assurance Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Quality Assurance Start Learning As your prog…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/quality-assurance",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-responsive-web-design-certification",
+      "title": "Responsive Web Design Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Legacy Responsive Web Design V8 Start Learnin…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-freecodecamp-scientific-computing-with-python-certification",
+      "title": "Scientific Computing with Python Certification",
+      "provider": "freeCodeCamp",
+      "description": "freeCodeCamp: Skip to content Menu Sign in Note The content in this section is not being updated, but is still available for you to further your learning. We recommend trying our current curriculum. Scientific Computing with Python Start Learni…",
+      "category": "Programación y web",
+      "language": "EN",
+      "kind": "Certificación",
+      "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
+      "tags": [
+        "freeCodeCamp",
+        "verificado",
+        "gratis",
+        "Certificación"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Credencial/certificado gratuito verificado",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3593,7 +3888,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3616,7 +3911,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3639,7 +3934,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3662,7 +3957,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3685,7 +3980,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3708,7 +4003,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3731,7 +4026,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3754,7 +4049,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3777,7 +4072,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3800,7 +4095,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3823,7 +4118,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3846,7 +4141,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3869,7 +4164,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3892,7 +4187,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3915,7 +4210,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3938,7 +4233,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3961,7 +4256,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -3984,7 +4279,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4007,7 +4302,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4030,7 +4325,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4053,7 +4348,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4076,7 +4371,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4099,7 +4394,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4122,7 +4417,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4145,7 +4440,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4168,7 +4463,7 @@
       "credentialLabel": "Insignia gratuita verificada",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4191,7 +4486,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4214,7 +4509,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4237,7 +4532,7 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4260,7 +4555,30 @@
       "credentialLabel": "Credencial/certificado gratuito verificado",
       "level": "Todos",
       "sourceType": "community-verified",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
+      "status": "active"
+    },
+    {
+      "id": "community-test-automation-university-test-automation-university-applitools",
+      "title": "Test Automation University | Applitools",
+      "provider": "Test Automation University",
+      "description": "Test Automation University: Enroll NowAll CoursesInstructorsLearning PathsCertificatesTAU Slack Sign In Test Automation University Powered By applitools Become a test automation superstar - Free!🌟 Enroll Now 🚀 Get Ready for 2027! Join the AI testing challe…",
+      "category": "Datos e IA",
+      "language": "EN",
+      "kind": "Insignia",
+      "url": "https://testautomationu.applitools.com",
+      "tags": [
+        "Test Automation University",
+        "verificado",
+        "gratis",
+        "Insignia"
+      ],
+      "courseFree": true,
+      "credentialFree": true,
+      "credentialLabel": "Insignia gratuita verificada",
+      "level": "Todos",
+      "sourceType": "community-verified",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4283,7 +4601,7 @@
       "credentialLabel": "Cursos self-paced gratis · certificación profesional aparte",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     },
     {
@@ -4306,7 +4624,7 @@
       "credentialLabel": "100% gratis · sin certificado",
       "level": "Todos",
       "sourceType": "seed",
-      "verifiedAt": "2026-12-04T19:53:29.147Z",
+      "verifiedAt": "2026-12-05T19:29:16.641Z",
       "status": "active"
     }
   ]
