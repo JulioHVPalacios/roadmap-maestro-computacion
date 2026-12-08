@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T19:30:30.599Z",
+  "generatedAt": "2026-12-08T00:45:34.989Z",
   "seed": 54,
-  "officialDiscoveredRaw": 84,
-  "officialValidated": 81,
+  "officialDiscoveredRaw": 118,
+  "officialValidated": 92,
   "communityCandidates": 137,
   "communityValidated": 75,
-  "published": 180,
+  "published": 191,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -440,6 +440,102 @@
       "status": "active"
     },
     {
+      "id": "live-hubspot-inbound-nuevo-certificacion-3-horas-marketing-ventas-service",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/inbound",
+      "finalUrl": "https://academy.hubspot.com/es/courses/inbound",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-curso-de-certificacion-de-marketing-en-redes-sociales-certificacion-6-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/social-media",
+      "finalUrl": "https://academy.hubspot.com/es/courses/social-media",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-marketing-digital-certificacion-6-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/digital-marketing",
+      "finalUrl": "https://academy.hubspot.com/es/courses/digital-marketing",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-inbound-marketing-certificacion-5-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/inbound-marketing",
+      "finalUrl": "https://academy.hubspot.com/es/courses/inbound-marketing",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-marketing-de-contenidos-certificacion-9-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/content-marketing",
+      "finalUrl": "https://academy.hubspot.com/es/courses/content-marketing",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-ventas-inbound-certificacion-3-horas-ventas",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/inbound-sales",
+      "finalUrl": "https://academy.hubspot.com/es/courses/inbound-sales",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-ventas-sin-friccion-certificacion-2-horas-ventas",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/frictionless-sales",
+      "finalUrl": "https://academy.hubspot.com/es/courses/frictionless-sales",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-habilitacion-de-ventas-certificacion-5-horas-ventas",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/sales-enablement",
+      "finalUrl": "https://academy.hubspot.com/es/courses/sales-enablement",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-optimizacion-del-inbound-marketing-certificacion-5-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/inbound-marketing-optimization",
+      "finalUrl": "https://academy.hubspot.com/es/courses/inbound-marketing-optimization",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-certificacion-en-optimizacion-para-motores-de-respuesta-aeo-certificacion-4-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/aeo-fundamentals-certification",
+      "finalUrl": "https://academy.hubspot.com/es/courses/aeo-fundamentals-certification",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-certificacion-de-content-hub-para-marketers-certificacion-3-horas-marketing",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/hubspot-content-hub-software-es",
+      "finalUrl": "https://academy.hubspot.com/es/courses/hubspot-content-hub-software-es",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-hubspot-certificacion-en-implementacion-de-aeo-con-hubspot-certificacion-3-horas",
+      "sourceType": "discovered",
+      "url": "https://academy.hubspot.com/es/courses/implementing-aeo-with-hubspot-certification",
+      "finalUrl": "https://academy.hubspot.com/es/courses/implementing-aeo-with-hubspot-certification",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-mtpe-marketing-y-ventas",
       "sourceType": "discovered",
       "url": "https://capacitacionlaboral.trabajo.gob.pe/cursos/marketing-y-ventas",
@@ -468,7 +564,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -508,8 +605,7 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
+      "status": "active",
       "httpStatus": 200
     },
     {
@@ -884,7 +980,8 @@
       "sourceType": "discovered",
       "url": "https://platzi.com/cursos/programacion-basica",
       "finalUrl": "https://platzi.com/cursos/programacion-basica",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 403
     },
     {
@@ -1073,6 +1170,204 @@
       "httpStatus": 200
     },
     {
+      "id": "live-gitlab-university-faqs",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/faq",
+      "finalUrl": "https://university.gitlab.com/pages/faq",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/ai",
+      "finalUrl": "https://university.gitlab.com/pages/ai",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-fundamentals",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/gitlab-duo",
+      "finalUrl": "https://university.gitlab.com/pages/gitlab-duo",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-agent-platform",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/gitlab-duo-agent-platform",
+      "finalUrl": "https://university.gitlab.com/pages/gitlab-duo-agent-platform",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-get-started-with-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/getting-started",
+      "finalUrl": "https://university.gitlab.com/pages/getting-started",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-getting-started-with-your-first-gitlab-project",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/introduction-to-gitlab",
+      "finalUrl": "https://university.gitlab.com/courses/introduction-to-gitlab",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-migration",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/migrating-to-gitlab",
+      "finalUrl": "https://university.gitlab.com/pages/migrating-to-gitlab",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-github-to-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/migrate-from-github",
+      "finalUrl": "https://university.gitlab.com/courses/migrate-from-github",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-jenkins-to-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/jenkins-to-gitlab-migration-tips",
+      "finalUrl": "https://university.gitlab.com/courses/jenkins-to-gitlab-migration-tips",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-atlassian-to-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/jira-to-gitlab-migration-tips",
+      "finalUrl": "https://university.gitlab.com/courses/jira-to-gitlab-migration-tips",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-agile-portfolio-management",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/agile-planning",
+      "finalUrl": "https://university.gitlab.com/pages/agile-planning",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-agile-planning",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/gitlab-agile-project-management-s2",
+      "finalUrl": "https://university.gitlab.com/courses/gitlab-agile-project-management-s2",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-how-gitlab-product-managers-use-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/product-planning-using-gitlab-epics-and-issues",
+      "finalUrl": "https://university.gitlab.com/courses/product-planning-using-gitlab-epics-and-issues",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-ci-cd",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/ci-cd-content",
+      "finalUrl": "https://university.gitlab.com/pages/ci-cd-content",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-ci-fundamentals",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
+      "finalUrl": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-runners",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/understanding-gitlab-runners",
+      "finalUrl": "https://university.gitlab.com/courses/understanding-gitlab-runners",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-pipelines",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/solving-complex-problems-with-pipelines",
+      "finalUrl": "https://university.gitlab.com/courses/solving-complex-problems-with-pipelines",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-security",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/security-content",
+      "finalUrl": "https://university.gitlab.com/pages/security-content",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-best-practices",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/learning-paths/gitlab-security-essentials-v100",
+      "finalUrl": "https://university.gitlab.com/learning-paths/gitlab-security-essentials-v100",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-security-scanners",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/introduction-to-security-scanners",
+      "finalUrl": "https://university.gitlab.com/courses/introduction-to-security-scanners",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-remediating-vulnerabilities",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/remediating-vulnerabilities",
+      "finalUrl": "https://university.gitlab.com/courses/remediating-vulnerabilities",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-learn-more",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/certifications",
+      "finalUrl": "https://university.gitlab.com/pages/certifications",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
       "id": "live-fazt-ia-feat-probe-el-modelo-de-4-millones-de-tokens-subq-savant-y-esto-paso",
       "sourceType": "discovered",
       "url": "https://fazt.dev/contenido/probe-subq-savant-modelo-4-millones-tokens",
@@ -1117,10 +1412,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to AI Ethics",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics"
     },
@@ -1605,8 +1898,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Quality Assurance Certification",
       "url": "https://www.freecodecamp.org/learn/quality-assurance",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/quality-assurance/"
     },
@@ -1701,8 +1996,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Analysis with Python Certification",
       "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
     },
@@ -1981,10 +2278,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Machine Learning",
       "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-machine-learning"
     },
@@ -2017,8 +2312,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Deep Learning",
       "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-deep-learning"
     },
@@ -2129,10 +2426,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2215,10 +2510,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Pandas",
       "url": "https://www.kaggle.com/learn/pandas",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/pandas"
     },
@@ -2459,8 +2752,8 @@
       "title": "Link",
       "url": "https://academy.tigera.io/course/certified-calico-operator-ebpf",
       "status": "rejected",
-      "reason": "inactive",
-      "httpStatus": 404
+      "reason": "unreachable",
+      "httpStatus": 0
     },
     {
       "sourceType": "community",
@@ -2568,8 +2861,10 @@
       "source": "GitHub · Free-Certifications",
       "title": "Link",
       "url": "https://academy.hubspot.com/courses?page=1",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "HubSpot Academy",
+      "kind": "Certificación",
+      "language": "ES",
       "httpStatus": 200,
       "finalUrl": "https://academy.hubspot.com/courses?page=1"
     },
