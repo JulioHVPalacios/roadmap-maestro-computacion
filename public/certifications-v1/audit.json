@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T22:38:03.529Z",
+  "generatedAt": "2026-12-10T01:43:17.051Z",
   "seed": 54,
-  "officialDiscoveredRaw": 97,
-  "officialValidated": 94,
+  "officialDiscoveredRaw": 96,
+  "officialValidated": 89,
   "communityCandidates": 137,
-  "communityValidated": 83,
-  "published": 197,
+  "communityValidated": 73,
+  "published": 184,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -564,7 +564,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -604,7 +605,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -807,78 +809,6 @@
       "httpStatus": 200
     },
     {
-      "id": "live-sap-learning-journey-mastering-customer-conversations-about-product-design-assistant",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/mastering-customer-conversations-about-product-design-assistant",
-      "finalUrl": "https://learning.sap.com/learning-journeys/mastering-customer-conversations-about-product-design-assistant",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-exploring-sap-integrated-product-development",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/exploring-sap-integrated-product-development",
-      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-sap-integrated-product-development",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-sap-integrated-business-planning",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-sap-integrated-business-planning",
-      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-sap-integrated-business-planning",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-winning-customer-conversations-mastering-the-sap-deal-qualification-assistant",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/winning-customer-conversations-mastering-the-sap-deal-qualification-assistant",
-      "finalUrl": "https://learning.sap.com/learning-journeys/winning-customer-conversations-mastering-the-sap-deal-qualification-assistant",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-production-planning-and-manufacturing-operations",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-production-planning-and-manufacturing-operations",
-      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-production-planning-and-manufacturing-operations",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-integrated-product-lifecycle-management",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-integrated-product-lifecycle-management",
-      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-integrated-product-lifecycle-management",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-implementing-next-gen-sap-ariba",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/implementing-next-gen-sap-ariba",
-      "finalUrl": "https://learning.sap.com/learning-journeys/implementing-next-gen-sap-ariba",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-mastering-ai-native-enterprise-architecture-with-sap-leanix",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/mastering-ai-native-enterprise-architecture-with-sap-leanix",
-      "finalUrl": "https://learning.sap.com/learning-journeys/mastering-ai-native-enterprise-architecture-with-sap-leanix",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-manufacturing-operations-and-shopfloor-execution",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-manufacturing-operations-and-shopfloor-execution",
-      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-manufacturing-operations-and-shopfloor-execution",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
       "id": "live-sap-artificial-intelligence-develop-practical-ai-skills-with-guided-learning-and-recognized-certifications",
       "sourceType": "discovered",
       "url": "https://learning.sap.com/artificial-intelligence",
@@ -955,6 +885,76 @@
       "sourceType": "discovered",
       "url": "https://learning.sap.com/onboarding-videos",
       "finalUrl": "https://learning.sap.com/onboarding-videos",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-json",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/service/catalog-download/json",
+      "status": "unreachable",
+      "httpStatus": 0
+    },
+    {
+      "id": "live-sap-xlsx",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/service/catalog-download/xlsx",
+      "status": "unreachable",
+      "httpStatus": 0
+    },
+    {
+      "id": "live-sap-get-support",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/helpcenter",
+      "finalUrl": "https://learning.sap.com/helpcenter",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-release-notes",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/release-notes",
+      "finalUrl": "https://learning.sap.com/release-notes",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-sap-s-4hana-cloud-public-edition",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/products/s4hana-cloud",
+      "finalUrl": "https://learning.sap.com/products/s4hana-cloud",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-sap-s-4hana-cloud-private-edition",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/products/s4hana-cloud-private",
+      "finalUrl": "https://learning.sap.com/products/s4hana-cloud-private",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-sap-business-ai-platform",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/products/ai-platform",
+      "finalUrl": "https://learning.sap.com/products/ai-platform",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-supply-chain-management",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/products/supply-chain-management",
+      "finalUrl": "https://learning.sap.com/products/supply-chain-management",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-financial-management",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/products/financial-management",
+      "finalUrl": "https://learning.sap.com/products/financial-management",
       "status": "active",
       "httpStatus": 200
     },
@@ -1169,42 +1169,34 @@
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-lmstudio-la-ia-gratis-que-instalas-en-tu-pc-y-olvidas-pagar-tokens",
+      "id": "live-fazt-ia-feat-orca-desktop-multiples-agentes-orquestacion-skills-tutorial-completo",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/lmstudio-ia-gratis-pc-tutorial",
-      "finalUrl": "https://fazt.dev/contenido/lmstudio-ia-gratis-pc-tutorial",
+      "url": "https://fazt.dev/contenido/orca-desktop-multi-agentes-ia-open-source",
+      "finalUrl": "https://fazt.dev/contenido/orca-desktop-multi-agentes-ia-open-source",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-orquestacion-de-agentes-2026-combina-claude-codex-kimi-y-mas-sin-gastar-de-mas",
+      "id": "live-fazt-ia-feat-esta-estructura-hace-que-la-ia-entienda-tu-proyecto",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/orquestacion-de-agentes-claude-codex-orca-herder",
-      "finalUrl": "https://fazt.dev/contenido/orquestacion-de-agentes-claude-codex-orca-herder",
+      "url": "https://fazt.dev/contenido/como-estructurar-un-proyecto-",
+      "finalUrl": "https://fazt.dev/contenido/como-estructurar-un-proyecto-",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-t3-code-la-app-que-une-claude-code-codex-y-cursor-y-se-controla-desde-el-movil",
+      "id": "live-fazt-ia-feat-context7-el-truco-que-hace-que-tu-ia-nunca-quede-desactualizada",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/t3-code-claude-code-codex-cursor",
-      "finalUrl": "https://fazt.dev/contenido/t3-code-claude-code-codex-cursor",
+      "url": "https://fazt.dev/contenido/context7-skill-ia-actualizada",
+      "finalUrl": "https://fazt.dev/contenido/context7-skill-ia-actualizada",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-web-feat-discord-deja-react-native-y-electron-por-rust-que-cambia-y-por-que-no-es-lo-mismo-que-shopify",
+      "id": "live-fazt-ia-feat-impeccable-el-skill-que-elimina-el-ai-slop-de-tus-interfaces-y-es-gratis",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/discord-deja-react-native-electron-rust",
-      "finalUrl": "https://fazt.dev/contenido/discord-deja-react-native-electron-rust",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-feat-hermes-el-agente-ia-open-source-que-esta-rompiendola-en-2026",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/hermes-agente-ia-open-source-tutorial",
-      "finalUrl": "https://fazt.dev/contenido/hermes-agente-ia-open-source-tutorial",
+      "url": "https://fazt.dev/contenido/impeccable-skill-diseno-ia-claude-cursor",
+      "finalUrl": "https://fazt.dev/contenido/impeccable-skill-diseno-ia-claude-cursor",
       "status": "active",
       "httpStatus": 200
     },
@@ -1299,10 +1291,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Back End Development and APIs Certification",
       "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
     },
@@ -1641,10 +1631,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Customer Engagement Fundamentals",
       "url": "https://skillsbuild.org/adult-learners/explore-learning/customer-service-representative",
-      "status": "accepted",
-      "provider": "IBM SkillsBuild",
-      "kind": "Credencial",
-      "language": "ES",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://skillsbuild.org/learning-catalog"
     },
@@ -1756,7 +1744,7 @@
       "status": "rejected",
       "reason": "no-free-credential-evidence",
       "httpStatus": 200,
-      "finalUrl": "https://learn.saylor.org/enrol/index.php?id=71"
+      "finalUrl": "https://learn.saylor.org/course/cs301+%282020.a.01%29"
     },
     {
       "sourceType": "community",
@@ -1807,10 +1795,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Analysis with Python Certification",
       "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
     },
@@ -1993,10 +1979,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Responsive Web Design Certification",
       "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"
     },
@@ -2005,10 +1989,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Front-End Libraries Certification",
       "url": "https://www.freecodecamp.org/learn/front-end-development-libraries",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/front-end-development-libraries/"
     },
@@ -2083,10 +2065,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning with Python Certification",
       "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/machine-learning-with-python/"
     },
@@ -2131,10 +2111,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Deep Learning",
       "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-deep-learning"
     },
@@ -2233,22 +2211,18 @@
       "source": "GitHub · Awesome Certificates",
       "title": "CS107: C++ Programming",
       "url": "https://learn.saylor.org/course/view.php?id=65",
-      "status": "accepted",
-      "provider": "Saylor University",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
-      "finalUrl": "https://learn.saylor.org/course/cs107"
+      "finalUrl": "https://learn.saylor.org/enrol/index.php?id=65"
     },
     {
       "sourceType": "community",
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2267,10 +2241,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "JavaScript Algorithms and Data Structures Certification",
       "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
     },
@@ -2343,8 +2315,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Programming",
       "url": "https://www.kaggle.com/learn/intro-to-programming",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-programming"
     },
@@ -2439,10 +2413,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
@@ -2568,8 +2540,8 @@
       "title": "Link",
       "url": "https://academy.tigera.io/course/certified-calico-operator-azure-expert",
       "status": "rejected",
-      "reason": "unreachable",
-      "httpStatus": 0
+      "reason": "inactive",
+      "httpStatus": 404
     },
     {
       "sourceType": "community",
