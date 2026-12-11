@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T01:43:17.051Z",
+  "generatedAt": "2026-12-11T04:42:00.050Z",
   "seed": 54,
-  "officialDiscoveredRaw": 96,
-  "officialValidated": 89,
+  "officialDiscoveredRaw": 91,
+  "officialValidated": 86,
   "communityCandidates": 137,
-  "communityValidated": 73,
-  "published": 184,
+  "communityValidated": 79,
+  "published": 190,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -564,8 +564,7 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
+      "status": "active",
       "httpStatus": 200
     },
     {
@@ -577,7 +576,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
+      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com",
       "finalUrl": "https://learn.mongodb.com",
@@ -585,10 +584,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-lab-zone",
+      "id": "live-mongodb-skills",
       "sourceType": "discovered",
-      "url": "https://learn.mongodb.com/pages/lab-zone",
-      "finalUrl": "https://learn.mongodb.com/pages/lab-zone",
+      "url": "https://learn.mongodb.com/skills",
+      "finalUrl": "https://learn.mongodb.com/skills",
       "status": "active",
       "httpStatus": 200
     },
@@ -605,8 +604,7 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
+      "status": "active",
       "httpStatus": 200
     },
     {
@@ -777,6 +775,30 @@
       "httpStatus": 200
     },
     {
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close",
+      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-treasury-and-working-capital-management",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-treasury-and-working-capital-management",
+      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-treasury-and-working-capital-management",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management",
+      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-sap-learning-journey-implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise",
       "sourceType": "discovered",
       "url": "https://learning.sap.com/learning-journeys/implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise",
@@ -935,30 +957,6 @@
       "httpStatus": 200
     },
     {
-      "id": "live-sap-sap-business-ai-platform",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/products/ai-platform",
-      "finalUrl": "https://learning.sap.com/products/ai-platform",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-supply-chain-management",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/products/supply-chain-management",
-      "finalUrl": "https://learning.sap.com/products/supply-chain-management",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-financial-management",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/products/financial-management",
-      "finalUrl": "https://learning.sap.com/products/financial-management",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
       "id": "live-microsoft-applied-ir-al-contenido-principal",
       "sourceType": "discovered",
       "url": "https://learn.microsoft.com/es-es/credentials/applied-skills",
@@ -1064,31 +1062,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-intermediate-machine-learning-handle-missing-values-non-numeric-values-data-leakage-and-more",
-      "sourceType": "discovered",
-      "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
-      "finalUrl": "https://www.kaggle.com/learn/intermediate-machine-learning",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-kaggle-data-visualization-make-great-data-visualizations-a-great-way-to-see-the-power-of-coding",
-      "sourceType": "discovered",
-      "url": "https://www.kaggle.com/learn/data-visualization",
-      "finalUrl": "https://www.kaggle.com/learn/data-visualization",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-kaggle-feature-engineering-better-features-make-better-models-discover-how-to-get-the-most-out-of-your-data",
-      "sourceType": "discovered",
-      "url": "https://www.kaggle.com/learn/feature-engineering",
-      "finalUrl": "https://www.kaggle.com/learn/feature-engineering",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-kaggle-intro-to-sql-learn-sql-for-working-with-databases-using-google-bigquery",
+      "id": "live-kaggle-intro-to-sql-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-learn-s",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/intro-to-sql",
       "finalUrl": "https://www.kaggle.com/learn/intro-to-sql",
@@ -1096,7 +1070,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-advanced-sql-take-your-sql-skills-to-the-next-level",
+      "id": "live-kaggle-advanced-sql-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-take-yo",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/advanced-sql",
       "finalUrl": "https://www.kaggle.com/learn/advanced-sql",
@@ -1104,15 +1078,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-intro-to-deep-learning-use-tensorflow-and-keras-to-build-and-train-neural-networks-for-structured-data",
-      "sourceType": "discovered",
-      "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
-      "finalUrl": "https://www.kaggle.com/learn/intro-to-deep-learning",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-kaggle-time-series-apply-machine-learning-to-real-world-forecasting-tasks",
+      "id": "live-kaggle-time-series-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-apply-ma",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/time-series",
       "finalUrl": "https://www.kaggle.com/learn/time-series",
@@ -1120,7 +1086,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-data-cleaning-master-efficient-workflows-for-cleaning-real-world-messy-data",
+      "id": "live-kaggle-data-cleaning-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-master",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/data-cleaning",
       "finalUrl": "https://www.kaggle.com/learn/data-cleaning",
@@ -1128,7 +1094,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-intro-to-ai-ethics-explore-practical-tools-to-guide-the-moral-design-of-ai-systems",
+      "id": "live-kaggle-intro-to-ai-ethics-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-e",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics",
@@ -1136,7 +1102,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-geospatial-analysis-create-interactive-maps-and-discover-patterns-in-geospatial-data",
+      "id": "live-kaggle-geospatial-analysis-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/geospatial-analysis",
       "finalUrl": "https://www.kaggle.com/learn/geospatial-analysis",
@@ -1144,18 +1110,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-kaggle-machine-learning-explainability-extract-human-understandable-insights-from-any-model",
+      "id": "live-kaggle-machine-learning-explainability-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-d",
       "sourceType": "discovered",
       "url": "https://www.kaggle.com/learn/machine-learning-explainability",
       "finalUrl": "https://www.kaggle.com/learn/machine-learning-explainability",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-kaggle-intro-to-game-ai-and-reinforcement-learning-build-your-own-video-game-bots-using-classic-and-cutting-edge-algo",
-      "sourceType": "discovered",
-      "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
-      "finalUrl": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
       "status": "active",
       "httpStatus": 200
     },
@@ -1169,34 +1127,34 @@
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-orca-desktop-multiples-agentes-orquestacion-skills-tutorial-completo",
+      "id": "live-fazt-ia-feat-claude-code-codex-el-plugin-que-te-deja-usar-gpt-sin-salir-de-la-terminal",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/orca-desktop-multi-agentes-ia-open-source",
-      "finalUrl": "https://fazt.dev/contenido/orca-desktop-multi-agentes-ia-open-source",
+      "url": "https://fazt.dev/contenido/claude-code-codex-plugin-gpt",
+      "finalUrl": "https://fazt.dev/contenido/claude-code-codex-plugin-gpt",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-esta-estructura-hace-que-la-ia-entienda-tu-proyecto",
+      "id": "live-fazt-ia-feat-probe-minimax-m4-landing-3d-juego-de-drones-y-vuelos-en-tiempo-real",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/como-estructurar-un-proyecto-",
-      "finalUrl": "https://fazt.dev/contenido/como-estructurar-un-proyecto-",
+      "url": "https://fazt.dev/contenido/minimax-m4-prueba-proyectos-reales",
+      "finalUrl": "https://fazt.dev/contenido/minimax-m4-prueba-proyectos-reales",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-context7-el-truco-que-hace-que-tu-ia-nunca-quede-desactualizada",
+      "id": "live-fazt-ia-feat-mi-setup-real-de-herdr-neovim-lazygit-yazi-y-claude-code-en-una-sola-terminal",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/context7-skill-ia-actualizada",
-      "finalUrl": "https://fazt.dev/contenido/context7-skill-ia-actualizada",
+      "url": "https://fazt.dev/contenido/setup-herdr-neovim-lazygit-yazi-claude-code",
+      "finalUrl": "https://fazt.dev/contenido/setup-herdr-neovim-lazygit-yazi-claude-code",
       "status": "active",
       "httpStatus": 200
     },
     {
-      "id": "live-fazt-ia-feat-impeccable-el-skill-que-elimina-el-ai-slop-de-tus-interfaces-y-es-gratis",
+      "id": "live-fazt-web-feat-recursos-para-desarrolladores-y-programadores",
       "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/impeccable-skill-diseno-ia-claude-cursor",
-      "finalUrl": "https://fazt.dev/contenido/impeccable-skill-diseno-ia-claude-cursor",
+      "url": "https://fazt.dev/contenido/recursos-desarrolladores",
+      "finalUrl": "https://fazt.dev/contenido/recursos-desarrolladores",
       "status": "active",
       "httpStatus": 200
     },
@@ -1291,8 +1249,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Back End Development and APIs Certification",
       "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
     },
@@ -1631,8 +1591,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Customer Engagement Fundamentals",
       "url": "https://skillsbuild.org/adult-learners/explore-learning/customer-service-representative",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "IBM SkillsBuild",
+      "kind": "Credencial",
+      "language": "ES",
       "httpStatus": 200,
       "finalUrl": "https://skillsbuild.org/learning-catalog"
     },
@@ -1795,8 +1757,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Analysis with Python Certification",
       "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
     },
@@ -2112,9 +2076,8 @@
       "title": "Intro to Deep Learning",
       "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
       "status": "rejected",
-      "reason": "no-free-credential-evidence",
-      "httpStatus": 200,
-      "finalUrl": "https://www.kaggle.com/learn/intro-to-deep-learning"
+      "reason": "inactive",
+      "httpStatus": 404
     },
     {
       "sourceType": "community",
@@ -2221,8 +2184,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2241,8 +2206,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "JavaScript Algorithms and Data Structures Certification",
       "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
     },
@@ -2271,8 +2238,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Scientific Computing with Python Certification",
       "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
     },
@@ -2549,8 +2518,8 @@
       "title": "Link",
       "url": "https://academy.tigera.io/course/certified-calico-operator-ebpf",
       "status": "rejected",
-      "reason": "unreachable",
-      "httpStatus": 0
+      "reason": "inactive",
+      "httpStatus": 404
     },
     {
       "sourceType": "community",
