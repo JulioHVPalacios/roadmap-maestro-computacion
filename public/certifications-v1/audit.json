@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T04:28:56.792Z",
+  "generatedAt": "2026-12-13T03:14:59.031Z",
   "seed": 54,
-  "officialDiscoveredRaw": 90,
-  "officialValidated": 83,
-  "communityCandidates": 137,
-  "communityValidated": 69,
-  "published": 180,
+  "officialDiscoveredRaw": 91,
+  "officialValidated": 84,
+  "communityCandidates": 140,
+  "communityValidated": 74,
+  "published": 185,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -577,7 +577,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
+      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com",
       "finalUrl": "https://learn.mongodb.com",
@@ -585,10 +585,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills",
+      "id": "live-mongodb-lab-zone",
       "sourceType": "discovered",
-      "url": "https://learn.mongodb.com/skills",
-      "finalUrl": "https://learn.mongodb.com/skills",
+      "url": "https://learn.mongodb.com/pages/lab-zone",
+      "finalUrl": "https://learn.mongodb.com/pages/lab-zone",
       "status": "active",
       "httpStatus": 200
     },
@@ -951,6 +951,14 @@
       "httpStatus": 200
     },
     {
+      "id": "live-sap-sap-s-4hana-cloud-public-edition",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/products/s4hana-cloud",
+      "finalUrl": "https://learning.sap.com/products/s4hana-cloud",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-microsoft-applied-ir-al-contenido-principal",
       "sourceType": "discovered",
       "url": "https://learn.microsoft.com/es-es/credentials/applied-skills",
@@ -1165,10 +1173,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to AI Ethics",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics"
     },
@@ -1177,8 +1183,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Game AI and Reinforcement Learning",
       "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning"
     },
@@ -1581,10 +1589,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Customer Engagement Fundamentals",
       "url": "https://skillsbuild.org/adult-learners/explore-learning/customer-service-representative",
-      "status": "accepted",
-      "provider": "IBM SkillsBuild",
-      "kind": "Credencial",
-      "language": "ES",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://skillsbuild.org/learning-catalog"
     },
@@ -2027,8 +2033,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Machine Learning",
       "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-machine-learning"
     },
@@ -2047,10 +2055,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning Explainability",
       "url": "https://www.kaggle.com/learn/machine-learning-explainability",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/machine-learning-explainability"
     },
@@ -2068,10 +2074,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Time Series",
       "url": "https://www.kaggle.com/learn/time-series",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/time-series"
     },
@@ -2259,8 +2263,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Programming",
       "url": "https://www.kaggle.com/learn/intro-to-programming",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-programming"
     },
@@ -2355,8 +2361,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
@@ -2533,7 +2541,7 @@
       "status": "rejected",
       "reason": "no-free-credential-evidence",
       "httpStatus": 200,
-      "finalUrl": "https://www.apollographql.com/tutorials/certifications/apollo-graph-associate"
+      "finalUrl": "https://www.apollographql.com/tutorials/certifications/apollo-graph-associate/"
     },
     {
       "sourceType": "community",
@@ -2620,6 +2628,30 @@
     {
       "sourceType": "community",
       "source": "GitHub · FreeDevCertifications",
+      "title": "Neo4j Certified Professional",
+      "url": "https://graphacademy.neo4j.com/certifications",
+      "status": "accepted",
+      "provider": "Neo4j GraphAcademy",
+      "kind": "Insignia",
+      "language": "EN",
+      "httpStatus": 200,
+      "finalUrl": "https://graphacademy.neo4j.com/certifications"
+    },
+    {
+      "sourceType": "community",
+      "source": "GitHub · FreeDevCertifications",
+      "title": "Neo4j & Generative AI Certification",
+      "url": "https://graphacademy.neo4j.com/certifications/genai-certification",
+      "status": "accepted",
+      "provider": "Neo4j GraphAcademy",
+      "kind": "Credencial",
+      "language": "EN",
+      "httpStatus": 200,
+      "finalUrl": "https://graphacademy.neo4j.com/certifications/genai-certification"
+    },
+    {
+      "sourceType": "community",
+      "source": "GitHub · FreeDevCertifications",
       "title": "Basic Proficiency in KNIME Analytics Platform (L1)",
       "url": "https://www.knime.com/certification-program",
       "status": "accepted",
@@ -2632,33 +2664,50 @@
     {
       "sourceType": "community",
       "source": "GitHub · FreeDevCertifications",
-      "title": "HackerRank Certifications",
-      "url": "https://www.hackerrank.com/skills-verification",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
-      "httpStatus": 403,
-      "finalUrl": "https://www.hackerrank.com/skills-verification"
-    },
-    {
-      "sourceType": "community",
-      "source": "GitHub · FreeDevCertifications",
-      "title": "Microsoft free certifications for students",
-      "url": "https://learn.microsoft.com/en-us/certifications/student-training-and-certification",
-      "status": "rejected",
-      "reason": "inactive",
-      "httpStatus": 404
-    },
-    {
-      "sourceType": "community",
-      "source": "GitHub · FreeDevCertifications",
-      "title": "KNIME 90-Day Data Skills Certification Challenge",
-      "url": "https://www.knime.com/blog/the-90-day-certification-challenge",
+      "title": "SAP Certified – Joule Studio Developer",
+      "url": "https://learning.sap.com/joule-studio-certification",
       "status": "accepted",
-      "provider": "KNIME",
+      "provider": "SAP Learning",
       "kind": "Certificación",
       "language": "EN",
       "httpStatus": 200,
-      "finalUrl": "https://www.knime.com/blog/the-90-day-certification-challenge"
+      "finalUrl": "https://learning.sap.com/joule-studio-certification"
+    },
+    {
+      "sourceType": "community",
+      "source": "GitHub · FreeDevCertifications",
+      "title": "GitHub Foundations",
+      "url": "https://education.github.com/experiences/foundations_certificate",
+      "status": "accepted",
+      "provider": "GitHub",
+      "kind": "Insignia",
+      "language": "EN",
+      "httpStatus": 200,
+      "finalUrl": "https://education.github.com/experiences/foundations_certificate"
+    },
+    {
+      "sourceType": "community",
+      "source": "GitHub · FreeDevCertifications",
+      "title": "AWS Serverless Demonstrated",
+      "url": "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters",
+      "status": "accepted",
+      "provider": "AWS",
+      "kind": "Credencial",
+      "language": "ES",
+      "httpStatus": 200,
+      "finalUrl": "https://aws.amazon.com/es/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+    },
+    {
+      "sourceType": "community",
+      "source": "GitHub · FreeDevCertifications",
+      "title": "AWS MLOps Demonstrated",
+      "url": "https://aws.amazon.com/blogs/training-and-certification/may-2026-new-offerings",
+      "status": "accepted",
+      "provider": "AWS",
+      "kind": "Credencial",
+      "language": "ES",
+      "httpStatus": 200,
+      "finalUrl": "https://aws.amazon.com/es/blogs/training-and-certification/may-2026-new-offerings/"
     }
   ]
 }
