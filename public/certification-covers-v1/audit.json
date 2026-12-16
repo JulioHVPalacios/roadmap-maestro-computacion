@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-16T05:18:53.237Z",
-  "total": 190,
-  "ok": 190,
+  "generatedAt": "2026-12-16T20:32:26.389Z",
+  "total": 232,
+  "ok": 232,
   "failed": 0,
   "rows": [
     {
-      "id": "google-skillshop-live",
-      "title": "Google Skillshop · capacitación y certificaciones oficiales",
+      "id": "freecodecamp-spanish",
+      "title": "freeCodeCamp · certificaciones verificadas gratuitas",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "freecodecamp-spanish",
-      "title": "freeCodeCamp · certificaciones verificadas gratuitas",
+      "id": "google-skillshop-live",
+      "title": "Google Skillshop · capacitación y certificaciones oficiales",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -47,15 +47,15 @@
       "status": 200
     },
     {
-      "id": "hubspot-certifications-live",
-      "title": "HubSpot Academy · certificaciones gratuitas actuales",
+      "id": "ibm-digital-credentials",
+      "title": "IBM SkillsBuild · Credenciales digitales",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "ibm-digital-credentials",
-      "title": "IBM SkillsBuild · Credenciales digitales",
+      "id": "hubspot-certifications-live",
+      "title": "HubSpot Academy · certificaciones gratuitas actuales",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -75,22 +75,15 @@
       "status": 200
     },
     {
-      "id": "santander-tech-catalog",
-      "title": "Data, IA y Tecnología · catálogo vivo",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "santander-python-2026",
-      "title": "Introducción a la programación con Python",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "aws-skill-builder-free",
       "title": "AWS Skill Builder · formación gratuita",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "santander-tech-catalog",
+      "title": "Data, IA y Tecnología · catálogo vivo",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -105,6 +98,13 @@
     {
       "id": "fazt-free-courses",
       "title": "Fazt · cursos gratuitos de programación y desarrollo web",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "santander-python-2026",
+      "title": "Introducción a la programación con Python",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -159,13 +159,6 @@
       "status": 200
     },
     {
-      "id": "hubspot-social-media",
-      "title": "Certificación de Marketing en Redes Sociales",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "hubspot-content-marketing",
       "title": "Certificación de Marketing de Contenidos",
       "ok": true,
@@ -180,8 +173,8 @@
       "status": 200
     },
     {
-      "id": "microsoft-powerapps-applied-skill",
-      "title": "Microsoft Applied Skills · Crear y administrar canvas apps con Power Apps",
+      "id": "hubspot-social-media",
+      "title": "Certificación de Marketing en Redes Sociales",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -194,8 +187,22 @@
       "status": 200
     },
     {
+      "id": "microsoft-powerapps-applied-skill",
+      "title": "Microsoft Applied Skills · Crear y administrar canvas apps con Power Apps",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "empleos-peru-certifica",
       "title": "Empleos Perú · capacitación y certificación",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-mtpe-abc-digital",
+      "title": "ABC Digital",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -215,13 +222,6 @@
       "status": 200
     },
     {
-      "id": "live-mtpe-abc-digital",
-      "title": "ABC Digital",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "live-mtpe-administracion-de-amenazas-ciberneticas",
       "title": "Administración de amenazas cibernéticas",
       "ok": true,
@@ -236,11 +236,81 @@
       "status": 200
     },
     {
+      "id": "live-mtpe-ver-curso",
+      "title": "Ver curso",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-certificacion-de-content-hub-para-marketers-certificacion-3-horas-marketing",
+      "title": "Certificación de Content Hub para marketers Certificación 3 horas Marketing",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-certificacion-en-implementacion-de-aeo-con-hubspot-certificacion-3-horas",
+      "title": "Certificación en implementación de AEO con HubSpot Certificación 3 horas",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-certificacion-en-optimizacion-para-motores-de-respuesta-aeo-certificacion-4-horas-marketing",
+      "title": "Certificación en optimización para motores de respuesta (AEO) Certificación 4 horas Marketing",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-habilitacion-de-ventas-certificacion-5-horas-ventas",
+      "title": "Habilitación de ventas Certificación 5 horas Ventas",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-inbound-nuevo-certificacion-3-horas-marketing-ventas-service",
+      "title": "Inbound (Nuevo) Certificación 3 horas Marketing Ventas Service",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-inbound-marketing-certificacion-5-horas-marketing",
+      "title": "Inbound marketing Certificación 5 horas Marketing",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-optimizacion-del-inbound-marketing-certificacion-5-horas-marketing",
+      "title": "Optimización del inbound marketing Certificación 5 horas Marketing",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-hubspot-ventas-inbound-certificacion-3-horas-ventas",
+      "title": "Ventas inbound Certificación 3 horas Ventas",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "live-platzi-free-curso-de-pagos-abiertos-con-interledger",
       "title": "Curso de Pagos Abiertos con Interledger",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 403
+    },
+    {
+      "id": "live-hubspot-ventas-sin-friccion-certificacion-2-horas-ventas",
+      "title": "Ventas sin fricción Certificación 2 horas Ventas",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
     },
     {
       "id": "live-platzi-free-curso-gratis-de-estrategias-para-aprender-ingles-en-linea",
@@ -269,13 +339,6 @@
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 403
-    },
-    {
-      "id": "live-mtpe-ver-curso",
-      "title": "Ver curso",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
     },
     {
       "id": "live-platzi-free-curso-gratis-para-crear-agentes-de-ai-con-copilot-studio",
@@ -334,13 +397,6 @@
       "status": 200
     },
     {
-      "id": "holamundo-open-content",
-      "title": "HolaMundo · contenido abierto de programación",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "google-developer-badges",
       "title": "Google Developer Program · distintivos",
       "ok": true,
@@ -350,6 +406,13 @@
     {
       "id": "live-fazt-ia-feat-esta-estructura-hace-que-la-ia-entienda-tu-proyecto",
       "title": "ia feat: Esta estructura hace que la IA entienda tu proyecto",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "holamundo-open-content",
+      "title": "HolaMundo · contenido abierto de programación",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -383,6 +446,13 @@
       "status": 200
     },
     {
+      "id": "github-skills-free",
+      "title": "GitHub Skills · cursos interactivos gratuitos",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "fortinet-free-training",
       "title": "Fortinet Training Institute · formación de ciberseguridad gratuita",
       "ok": true,
@@ -397,8 +467,8 @@
       "status": 200
     },
     {
-      "id": "github-skills-free",
-      "title": "GitHub Skills · cursos interactivos gratuitos",
+      "id": "sap-learning-free",
+      "title": "SAP Learning · cursos self-paced gratuitos",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -411,15 +481,162 @@
       "status": 200
     },
     {
-      "id": "sap-learning-free",
-      "title": "SAP Learning · cursos self-paced gratuitos",
+      "id": "live-mongodb-coming-soon-coming-soon-ephemeral-clusters-unit-coming-soon-learn-how-ephemeral-clusters-can-help-you-get-star",
+      "title": "COMING SOON Coming Soon: Ephemeral Clusters Unit Coming Soon! Learn how ephemeral clusters can help you get started faster w… View Details",
       "ok": true,
-      "source": "Imagen oficial / Open Graph",
+      "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
       "id": "live-mongodb-certification",
       "title": "Certification",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-free",
+      "title": "Free",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-atlas-essentials-learning-path-12-5-hours-this-course-guides-you-through-the-foundational-knowle",
+      "title": "LEARNING PATH Atlas Essentials Learning Path | 12.5 Hours This course guides you through the foundational knowledge and skills needed… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-atlas-administrator-path-learning-path-13-hours-this-learning-path-guides-you-through-th",
+      "title": "LEARNING PATH MongoDB Atlas Administrator Path Learning Path | 13 Hours This learning path guides you through the foundations of MongoDB Atlas, the… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-c-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-courses-",
+      "title": "LEARNING PATH MongoDB C# Developer Path Learning Path | 20 Hours This learning path contains a series of courses to teach you MongoDB skills… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-data-modeling-path-learning-path-8-hours-this-course-guides-you-through-the-foundational",
+      "title": "LEARNING PATH MongoDB Data Modeling Path Learning Path | 8 Hours This course guides you through the foundational steps of creating an effect… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-data-modeling-skills-for-developers-learning-path-4-25-hours-data-modeling-skills-view-d",
+      "title": "LEARNING PATH MongoDB Data Modeling Skills for Developers Learning Path | 4.25 Hours Data Modeling Skills View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-database-admin-path-self-managed-learning-path-13-hours-this-learning-path-contains-a-se",
+      "title": "LEARNING PATH MongoDB Database Admin Path (Self-Managed) Learning Path | 13 Hours This learning path contains a series of units to help you, as a Database Ad… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-for-sql-professionals-learning-path-8-hours-this-course-guides-you-through-the-foundatio",
+      "title": "LEARNING PATH MongoDB for SQL Professionals Learning Path | 8 Hours This course guides you through the foundational knowledge and skills needed… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-genai-developer-learning-path-2-hours-genai-skills-view-details",
+      "title": "LEARNING PATH MongoDB GenAI Developer Learning Path | 2 Hours GenAI Skills View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-java-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-cours",
+      "title": "LEARNING PATH MongoDB Java Developer Path Learning Path | 20 Hours This learning path contains a series of courses to teach you MongoDB skills… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-node-js-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-co",
+      "title": "LEARNING PATH MongoDB Node.js Developer Path Learning Path | 20 Hours This learning path contains a series of courses to teach you MongoDB skills… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-php-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-units-",
+      "title": "LEARNING PATH MongoDB PHP Developer Path Learning Path | 20 Hours This learning path contains a series of units to teach you MongoDB skills. … View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-python-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-cou",
+      "title": "LEARNING PATH MongoDB Python Developer Path Learning Path | 20 Hours This learning path contains a series of courses to teach you MongoDB skills… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-vector-search-learning-path-6-hours-this-course-will-provide-you-with-an-introduction-to",
+      "title": "LEARNING PATH MongoDB Vector Search Learning Path | 6 Hours This course will provide you with an introduction to artificial intelligenc… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-search-learning-path-7-75-hours-learn-how-to-achieve-a-seamless-full-text-search-experie",
+      "title": "LEARNING PATH MongoDB Search Learning Path | 7.75 Hours Learn how to achieve a seamless full-text search experience with MongoDB Se… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-onboarding-with-customer-success-learning-path-this-learning-path-contains-a-series-of-content-c",
+      "title": "LEARNING PATH Onboarding with Customer Success Learning Path This learning path contains a series of content curated by your Customer Su… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-c-learning-path-3-hours-this-course-guides-you-through-everything-you-need-to",
+      "title": "LEARNING PATH Using MongoDB with C# Learning Path | 3 Hours This course guides you through everything you need to get started with Mong… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-java-learning-path-3-hours-this-course-guides-you-through-everything-you-need",
+      "title": "LEARNING PATH Using MongoDB with Java Learning Path | 3 Hours This course guides you through everything you need to get started with Mong… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-node-js-learning-path-3-hours-this-course-guides-you-through-everything-you-n",
+      "title": "LEARNING PATH Using MongoDB with Node.js Learning Path | 3 Hours This course guides you through everything you need to get started with Mong… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-python-learning-path-3-hours-this-course-guides-you-through-everything-you-ne",
+      "title": "LEARNING PATH Using MongoDB with Python Learning Path | 3 Hours This course guides you through everything you need to utilize MongoDB as yo… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-php-learning-path-4-hours-this-course-guides-you-through-everything-you-need-",
+      "title": "LEARNING PATH Using MongoDB with PHP Learning Path | 4 Hours This course guides you through everything you need to get started with Mong… View Details",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -432,8 +649,15 @@
       "status": 200
     },
     {
-      "id": "live-mongodb-free",
-      "title": "Free",
+      "id": "live-mongodb-skill-evaluating-an-agentic-platform-skill-1-hour-discover-how-to-evaluate-agentic-ai-platforms-for-secure-rel",
+      "title": "SKILL Evaluating an Agentic Platform Skill | 1 Hour Discover how to evaluate agentic AI platforms for secure, reliable producti… View Details",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-skill-9-0-overview-skill-45-minutes-mongodb-9-0-is-the-next-major-long-term-support-release-available-across-m",
+      "title": "SKILL 9.0 Overview Skill | 45 Minutes MongoDB 9.0 is the next major long-term-support release, available across M… View Details",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -446,6 +670,13 @@
       "status": 200
     },
     {
+      "id": "live-sap-artificial-intelligence-develop-practical-ai-skills-with-guided-learning-and-recognized-certifications",
+      "title": "Artificial Intelligence Develop practical AI skills with guided learning and recognized certifications.",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
       "title": "Skills and CertificationsDevelop in-demand skills and earn MongoDB certifications",
       "ok": true,
@@ -453,10 +684,10 @@
       "status": 200
     },
     {
-      "id": "live-sap-artificial-intelligence-develop-practical-ai-skills-with-guided-learning-and-recognized-certifications",
-      "title": "Artificial Intelligence Develop practical AI skills with guided learning and recognized certifications.",
+      "id": "live-mongodb-video-hybrid-search-with-mongodb-video-15-minutes-learn-how-full-text-search-finds-exact-terms-while-vector-se",
+      "title": "VIDEO Hybrid Search with MongoDB Video | 15 Minutes Learn how full-text search finds exact terms while vector search recognizes… View Details",
       "ok": true,
-      "source": "Imagen oficial / Open Graph",
+      "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
@@ -488,6 +719,13 @@
       "status": 200
     },
     {
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close",
+      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Accounting and Financial Close",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management",
       "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Enterprise Performance Management",
       "ok": true,
@@ -497,13 +735,6 @@
     {
       "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management",
       "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Logistics Management",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close",
-      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Accounting and Financial Close",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -537,15 +768,15 @@
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-positioning-autonomous-sales-and-revenue",
-      "title": "LEARNING JOURNEY Positioning Autonomous Sales and Revenue",
+      "id": "live-sap-learning-journey-positioning-autonomous-customer-experience-cx",
+      "title": "LEARNING JOURNEY Positioning Autonomous Customer Experience (CX)",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-positioning-autonomous-customer-experience-cx",
-      "title": "LEARNING JOURNEY Positioning Autonomous Customer Experience (CX)",
+      "id": "live-sap-learning-journey-positioning-autonomous-sales-and-revenue",
+      "title": "LEARNING JOURNEY Positioning Autonomous Sales and Revenue",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -572,6 +803,13 @@
       "status": 200
     },
     {
+      "id": "live-sap-sap-business-data-cloud-gain-data-and-analytics-skills-for-modern-enterprises",
+      "title": "SAP Business Data Cloud Gain data and analytics skills for modern enterprises.",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "live-sap-self-paced-courses",
       "title": "Self-paced courses",
       "ok": true,
@@ -581,13 +819,6 @@
     {
       "id": "live-sap-start-onboarding",
       "title": "Start onboarding",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "live-sap-sap-business-data-cloud-gain-data-and-analytics-skills-for-modern-enterprises",
-      "title": "SAP Business Data Cloud Gain data and analytics skills for modern enterprises.",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -656,15 +887,15 @@
       "status": 200
     },
     {
-      "id": "openlearn-digital-skills",
-      "title": "Digital skills: succeeding in a digital world",
+      "id": "openlearn-catalog",
+      "title": "OpenLearn · cursos gratuitos y declaraciones de participación",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 403
     },
     {
-      "id": "openlearn-catalog",
-      "title": "OpenLearn · cursos gratuitos y declaraciones de participación",
+      "id": "openlearn-digital-skills",
+      "title": "Digital skills: succeeding in a digital world",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 403
@@ -964,15 +1195,15 @@
       "status": 200
     },
     {
-      "id": "community-cognitive-class-r-101",
-      "title": "R 101",
+      "id": "community-cognitive-class-python-for-data-science",
+      "title": "Python for Data Science",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
-      "id": "community-cognitive-class-python-for-data-science",
-      "title": "Python for Data Science",
+      "id": "community-cognitive-class-r-101",
+      "title": "R 101",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -1006,8 +1237,8 @@
       "status": 200
     },
     {
-      "id": "community-freecodecamp-javascript-algorithms-and-data-structures-certification",
-      "title": "JavaScript Algorithms and Data Structures Certification",
+      "id": "community-freecodecamp-data-analysis-with-python-certification",
+      "title": "Data Analysis with Python Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1027,8 +1258,22 @@
       "status": 200
     },
     {
-      "id": "community-freecodecamp-quality-assurance-certification",
-      "title": "Quality Assurance Certification",
+      "id": "community-freecodecamp-front-end-libraries-certification",
+      "title": "Front-End Libraries Certification",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "community-freecodecamp-information-security-certification",
+      "title": "Information Security Certification",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "community-freecodecamp-javascript-algorithms-and-data-structures-certification",
+      "title": "JavaScript Algorithms and Data Structures Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1041,8 +1286,29 @@
       "status": 200
     },
     {
-      "id": "community-freecodecamp-responsive-web-design-certification",
-      "title": "Responsive Web Design Certification",
+      "id": "community-freecodecamp-machine-learning-with-python-certification",
+      "title": "Machine Learning with Python Certification",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "community-freecodecamp-quality-assurance-certification",
+      "title": "Quality Assurance Certification",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "community-freecodecamp-scientific-computing-with-python-certification",
+      "title": "Scientific Computing with Python Certification",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "community-github-github-foundations",
+      "title": "GitHub Foundations",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1057,13 +1323,6 @@
     {
       "id": "community-hp-life-ai-for-beginners",
       "title": "AI for Beginners",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "community-github-github-foundations",
-      "title": "GitHub Foundations",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1237,15 +1496,15 @@
       "status": 200
     },
     {
-      "id": "community-kaggle-intro-to-game-ai-and-reinforcement-learning",
-      "title": "Intro to Game AI and Reinforcement Learning",
+      "id": "community-kaggle-intermediate-machine-learning",
+      "title": "Intermediate Machine Learning",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-kaggle-intermediate-machine-learning",
-      "title": "Intermediate Machine Learning",
+      "id": "community-kaggle-intro-to-game-ai-and-reinforcement-learning",
+      "title": "Intro to Game AI and Reinforcement Learning",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1258,15 +1517,15 @@
       "status": 200
     },
     {
-      "id": "community-saylor-university-bitcoin-for-developers",
-      "title": "Bitcoin for Developers",
+      "id": "community-neo4j-graphacademy-neo4j-generative-ai-certification",
+      "title": "Neo4j & Generative AI Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-neo4j-graphacademy-neo4j-generative-ai-certification",
-      "title": "Neo4j & Generative AI Certification",
+      "id": "community-saylor-university-bitcoin-for-developers",
+      "title": "Bitcoin for Developers",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1300,6 +1559,13 @@
       "status": 200
     },
     {
+      "id": "live-gitlab-university-advanced-ci-cd",
+      "title": "Advanced CI/CD",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
       "id": "live-gitlab-university-certification-program-details",
       "title": "Certification Program Details",
       "ok": true,
@@ -1309,6 +1575,34 @@
     {
       "id": "live-gitlab-university-certifications",
       "title": "Certifications",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-gitlab-university-ci-cd",
+      "title": "CI/CD",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-ai",
+      "title": "GitLab Duo (AI)",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-agent-platform",
+      "title": "GitLab Duo Agent Platform",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-fundamentals",
+      "title": "GitLab Fundamentals",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -1328,8 +1622,8 @@
       "status": 200
     },
     {
-      "id": "live-gitlab-university-security",
-      "title": "Security",
+      "id": "live-gitlab-university-view-all-content",
+      "title": "View All Content",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
