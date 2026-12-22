@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-21T20:33:47.350Z",
-  "total": 195,
-  "ok": 195,
+  "generatedAt": "2026-12-22T18:22:06.631Z",
+  "total": 194,
+  "ok": 194,
   "failed": 0,
   "rows": [
     {
-      "id": "freecodecamp-spanish",
-      "title": "freeCodeCamp · certificaciones verificadas gratuitas",
+      "id": "google-skillshop-live",
+      "title": "Google Skillshop · capacitación y certificaciones oficiales",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "google-skillshop-live",
-      "title": "Google Skillshop · capacitación y certificaciones oficiales",
+      "id": "freecodecamp-spanish",
+      "title": "freeCodeCamp · certificaciones verificadas gratuitas",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -47,15 +47,15 @@
       "status": 200
     },
     {
-      "id": "ibm-digital-credentials",
-      "title": "IBM SkillsBuild · Credenciales digitales",
+      "id": "hubspot-digital-marketing",
+      "title": "Certificación de Marketing Digital",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "hubspot-digital-marketing",
-      "title": "Certificación de Marketing Digital",
+      "id": "ibm-digital-credentials",
+      "title": "IBM SkillsBuild · Credenciales digitales",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -124,15 +124,15 @@
       "status": 200
     },
     {
-      "id": "mouredev-free-courses",
-      "title": "MoureDev · cursos gratuitos de programación",
+      "id": "hp-data-science",
+      "title": "Ciencia y Análisis de Datos",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "hp-data-science",
-      "title": "Ciencia y Análisis de Datos",
+      "id": "mouredev-free-courses",
+      "title": "MoureDev · cursos gratuitos de programación",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -180,15 +180,15 @@
       "status": 200
     },
     {
-      "id": "microsoft-powerapps-applied-skill",
-      "title": "Microsoft Applied Skills · Crear y administrar canvas apps con Power Apps",
+      "id": "ibm-data-fundamentals",
+      "title": "Conceptos básicos sobre datos",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "ibm-data-fundamentals",
-      "title": "Conceptos básicos sobre datos",
+      "id": "microsoft-powerapps-applied-skill",
+      "title": "Microsoft Applied Skills · Crear y administrar canvas apps con Power Apps",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -264,6 +264,13 @@
       "status": 200
     },
     {
+      "id": "live-hubspot-inbound-nuevo-certificacion-3-horas-marketing-ventas-service",
+      "title": "Inbound (Nuevo) Certificación 3 horas Marketing Ventas Service",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "live-hubspot-habilitacion-de-ventas-certificacion-5-horas-ventas",
       "title": "Habilitación de ventas Certificación 5 horas Ventas",
       "ok": true,
@@ -271,8 +278,8 @@
       "status": 200
     },
     {
-      "id": "live-hubspot-inbound-nuevo-certificacion-3-horas-marketing-ventas-service",
-      "title": "Inbound (Nuevo) Certificación 3 horas Marketing Ventas Service",
+      "id": "live-hubspot-ventas-inbound-certificacion-3-horas-ventas",
+      "title": "Ventas inbound Certificación 3 horas Ventas",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -292,20 +299,6 @@
       "status": 200
     },
     {
-      "id": "live-hubspot-ventas-sin-friccion-certificacion-2-horas-ventas",
-      "title": "Ventas sin fricción Certificación 2 horas Ventas",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "live-hubspot-ventas-inbound-certificacion-3-horas-ventas",
-      "title": "Ventas inbound Certificación 3 horas Ventas",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "live-platzi-free-curso-de-pagos-abiertos-con-interledger",
       "title": "Curso de Pagos Abiertos con Interledger",
       "ok": true,
@@ -318,6 +311,13 @@
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 403
+    },
+    {
+      "id": "live-hubspot-ventas-sin-friccion-certificacion-2-horas-ventas",
+      "title": "Ventas sin fricción Certificación 2 horas Ventas",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
     },
     {
       "id": "live-platzi-free-curso-gratis-de-introduccion-a-la-inteligencia-artificial",
@@ -376,15 +376,15 @@
       "status": 200
     },
     {
-      "id": "community-aws-aws-restart",
-      "title": "AWS restart",
+      "id": "community-hubspot-academy-service-hub-software-certification",
+      "title": "Service Hub Software Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-hubspot-academy-service-hub-software-certification",
-      "title": "Service Hub Software Certification",
+      "id": "community-aws-aws-restart",
+      "title": "AWS restart",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -411,38 +411,38 @@
       "status": 200
     },
     {
-      "id": "live-fazt-ia-feat-aprende-los-agent-skills-y-usalos-en-cualquier-herramienta-ia",
-      "title": "ia feat: Aprende los Agent Skills y usalos en cualquier herramienta IA",
+      "id": "live-fazt-git-checkout-b-empiezo-de-cero-el-camino-web-arranca-aqui",
+      "title": "$ git checkout -b empiezo-de-cero → el camino web arranca aquí",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-fazt-ia-3-fallos-criticos-esta-semana-node-26-cisco-10-10-y-oracle-de-24-anos-tutorial-ia",
+      "title": "ia 3 fallos críticos esta semana: Node 26, Cisco 10/10 y Oracle de 24 años tutorial · IA",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-fazt-ia-feat-la-ia-escribe-tu-codigo-y-tus-tests-y-los-dos-tienen-los-mismos-puntos-ciegos",
-      "title": "ia feat: La IA escribe tu código y tus tests (y los dos tienen los mismos puntos ciegos)",
+      "id": "live-fazt-ia-99-vs-1-vs-0-0001-quien-va-a-ganar-con-la-ia-en-2027-tutorial-ia",
+      "title": "ia 99% vs 1% vs 0,0001%: quién va a ganar con la IA en 2027 tutorial · IA",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-fazt-ia-feat-los-modelos-chinos-se-estan-quedando-atras-y-no-es-casualidad",
-      "title": "ia feat: Los modelos chinos se están quedando atrás (y no es casualidad)",
+      "id": "live-fazt-ia-aws-amplify-gen-3-25-apps-gratis-y-2-backends-con-postgres-tutorial-ia",
+      "title": "ia AWS Amplify Gen 3: 25 apps gratis y 2 backends con Postgres tutorial · IA",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-fazt-ia-feat-riemann-demostrado-con-claude-tras-167-anos-noticias-de-la-semana",
-      "title": "ia feat: Riemann demostrado con Claude tras 167 años: noticias de la semana",
+      "id": "live-fazt-ver-la-ruta-de-ia",
+      "title": "Ver la ruta de IA →",
       "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "live-fazt-web-feat-curso-de-nodejs",
-      "title": "web feat: Curso de Nodejs",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
+      "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
@@ -462,13 +462,6 @@
     {
       "id": "fortinet-free-training",
       "title": "Fortinet Training Institute · formación de ciberseguridad gratuita",
-      "ok": true,
-      "source": "Captura de la fuente oficial",
-      "status": 200
-    },
-    {
-      "id": "mongodb-university-free",
-      "title": "MongoDB University · cursos y Skill Badges gratuitos",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -495,6 +488,13 @@
       "status": 200
     },
     {
+      "id": "mongodb-university-free",
+      "title": "MongoDB University · cursos y Skill Badges gratuitos",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
       "id": "live-mongodb-certification",
       "title": "Certification",
       "ok": true,
@@ -502,15 +502,22 @@
       "status": 200
     },
     {
-      "id": "live-mongodb-list-of-self-paced-topics",
-      "title": "list of self-paced topics",
+      "id": "live-mongodb-lab-zone",
+      "title": "Lab Zone",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
-      "id": "live-mongodb-skills",
-      "title": "Skills",
+      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
+      "title": "Courses and CertificationLearn for free from MongoDB",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "live-mongodb-list-of-self-paced-topics",
+      "title": "list of self-paced topics",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -527,13 +534,6 @@
       "title": "Autonomous Enterprise Build skills for AI‑driven transformations.",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
-      "title": "Skills and CertificationsDevelop in-demand skills and earn MongoDB certifications",
-      "ok": true,
-      "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
@@ -558,8 +558,8 @@
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management",
-      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Enterprise Performance Management",
+      "id": "live-sap-learning-journey-exploring-the-autonomous-enterprise-for-professional-services",
+      "title": "LEARNING JOURNEY Exploring the Autonomous Enterprise for Professional Services",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -572,15 +572,15 @@
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management",
-      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Logistics Management",
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management",
+      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Enterprise Performance Management",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-management",
-      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Sales Execution and Order Management",
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management",
+      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Logistics Management",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -607,8 +607,15 @@
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-implementing-sap-green-token",
-      "title": "LEARNING JOURNEY Implementing SAP Green Token",
+      "id": "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-management",
+      "title": "LEARNING JOURNEY Exploring the SAP Autonomous Enterprise for Sales Execution and Order Management",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-sap-learning-journey-implementing-sales-execution-and-order-management-in-the-sap-autonomous-enterprise",
+      "title": "LEARNING JOURNEY Implementing Sales Execution and Order Management in the SAP Autonomous Enterprise",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -616,6 +623,13 @@
     {
       "id": "live-sap-learning-journey-implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise",
       "title": "LEARNING JOURNEY Implementing SAP Risk and Assurance Management in the Autonomous Enterprise",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "live-sap-learning-journey-implementing-sap-green-token",
+      "title": "LEARNING JOURNEY Implementing SAP Green Token",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -635,15 +649,15 @@
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-positioning-autonomous-sales-and-revenue",
-      "title": "LEARNING JOURNEY Positioning Autonomous Sales and Revenue",
+      "id": "live-sap-learning-journey-mastering-customer-conversations-about-supply-chain-planning-assistant",
+      "title": "LEARNING JOURNEY Mastering Customer Conversations about Supply Chain Planning Assistant",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-sap-learning-journey-positioning-autonomous-service",
-      "title": "LEARNING JOURNEY Positioning Autonomous Service",
+      "id": "live-sap-learning-journey-positioning-autonomous-sales-and-revenue",
+      "title": "LEARNING JOURNEY Positioning Autonomous Sales and Revenue",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -656,8 +670,8 @@
       "status": 200
     },
     {
-      "id": "live-sap-learning-managers-enable-effective-sap-skills-development-empower-teams-with-smarter-sap-learning",
-      "title": "Learning managers Enable effective SAP skills development: Empower teams with smarter SAP learning.",
+      "id": "live-sap-learning-journey-positioning-autonomous-service",
+      "title": "LEARNING JOURNEY Positioning Autonomous Service",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -665,13 +679,6 @@
     {
       "id": "live-sap-sap-business-data-cloud-gain-data-and-analytics-skills-for-modern-enterprises",
       "title": "SAP Business Data Cloud Gain data and analytics skills for modern enterprises.",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "live-sap-self-paced-courses",
-      "title": "Self-paced courses",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -712,15 +719,15 @@
       "status": 200
     },
     {
-      "id": "neo4j-graphacademy-certifications",
-      "title": "Neo4j GraphAcademy · certificaciones gratuitas",
+      "id": "kaggle-learn-certificates",
+      "title": "Kaggle Learn · microcursos con certificado gratuito",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "kaggle-learn-certificates",
-      "title": "Kaggle Learn · microcursos con certificado gratuito",
+      "id": "neo4j-graphacademy-certifications",
+      "title": "Neo4j GraphAcademy · certificaciones gratuitas",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -775,15 +782,15 @@
       "status": 200
     },
     {
-      "id": "live-kaggle-intro-to-machine-learning-learn-the-core-ideas-in-machine-learning-and-build-your-first-models",
-      "title": "Intro to Machine Learning Learn the core ideas in machine learning, and build your first models.",
+      "id": "live-kaggle-intro-to-ai-ethics-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-e",
+      "title": "Intro to AI Ethics Legacy : This course is no longer maintained and may have issues with outdated dependencies. Explore practical tools to guide the moral design of AI systems.",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-kaggle-intro-to-ai-ethics-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-e",
-      "title": "Intro to AI Ethics Legacy : This course is no longer maintained and may have issues with outdated dependencies. Explore practical tools to guide the moral design of AI systems.",
+      "id": "live-kaggle-intro-to-machine-learning-learn-the-core-ideas-in-machine-learning-and-build-your-first-models",
+      "title": "Intro to Machine Learning Learn the core ideas in machine learning, and build your first models.",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -838,13 +845,6 @@
       "status": 200
     },
     {
-      "id": "live-saylor-cs101-introduction-to-programming-i",
-      "title": "CS101: Introduction to Programming I",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "live-saylor-cs102-introduction-to-programming-ii",
       "title": "CS102: Introduction to Programming II",
       "ok": true,
@@ -852,15 +852,15 @@
       "status": 200
     },
     {
-      "id": "live-saylor-cs107-c-programming",
-      "title": "CS107: C++ Programming",
+      "id": "live-saylor-cs101-introduction-to-programming-i",
+      "title": "CS101: Introduction to Programming I",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "live-saylor-cs122-lightning-network-for-developers",
-      "title": "CS122: Lightning Network for Developers",
+      "id": "live-saylor-cs107-c-programming",
+      "title": "CS107: C++ Programming",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -971,13 +971,6 @@
       "status": 200
     },
     {
-      "id": "community-cognitive-class-containers-k8s-and-istio-on-ibm-cloud",
-      "title": "Containers, K8s and Istio on IBM cloud",
-      "ok": true,
-      "source": "Captura de la fuente oficial",
-      "status": 200
-    },
-    {
       "id": "community-cognitive-class-data-analysis-with-python",
       "title": "Data Analysis with Python",
       "ok": true,
@@ -987,6 +980,13 @@
     {
       "id": "community-cognitive-class-data-science-101",
       "title": "Data Science 101",
+      "ok": true,
+      "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "community-cognitive-class-containers-k8s-and-istio-on-ibm-cloud",
+      "title": "Containers, K8s and Istio on IBM cloud",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -1069,15 +1069,15 @@
       "status": 200
     },
     {
-      "id": "community-cognitive-class-statistics-101",
-      "title": "Statistics 101",
+      "id": "community-cognitive-class-spark-fundamentals-i",
+      "title": "Spark Fundamentals I",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
     },
     {
-      "id": "community-cognitive-class-spark-fundamentals-i",
-      "title": "Spark Fundamentals I",
+      "id": "community-cognitive-class-statistics-101",
+      "title": "Statistics 101",
       "ok": true,
       "source": "Captura de la fuente oficial",
       "status": 200
@@ -1090,29 +1090,22 @@
       "status": 200
     },
     {
-      "id": "community-freecodecamp-front-end-libraries-certification",
-      "title": "Front-End Libraries Certification",
+      "id": "community-freecodecamp-data-analysis-with-python-certification",
+      "title": "Data Analysis with Python Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-freecodecamp-foundational-c-with-microsoft",
-      "title": "Foundational C# with Microsoft",
+      "id": "community-freecodecamp-information-security-certification",
+      "title": "Information Security Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-freecodecamp-scientific-computing-with-python-certification",
-      "title": "Scientific Computing with Python Certification",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "community-freecodecamp-machine-learning-with-python-certification",
-      "title": "Machine Learning with Python Certification",
+      "id": "community-freecodecamp-responsive-web-design-certification",
+      "title": "Responsive Web Design Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1120,6 +1113,13 @@
     {
       "id": "community-freecodecamp-learn-to-code-for-free-coding-courses-certifications-freecodecamp",
       "title": "Learn to Code for Free. Coding Courses & Certifications | freeCodeCamp",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
+      "status": 200
+    },
+    {
+      "id": "community-github-github-foundations",
+      "title": "GitHub Foundations",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1134,13 +1134,6 @@
     {
       "id": "community-hp-life-agile-project-management",
       "title": "Agile Project Management",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
-      "id": "community-github-github-foundations",
-      "title": "GitHub Foundations",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1167,15 +1160,15 @@
       "status": 200
     },
     {
-      "id": "community-hp-life-circular-economy",
-      "title": "Circular Economy",
+      "id": "community-hp-life-cash-flow",
+      "title": "Cash Flow",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-hp-life-cash-flow",
-      "title": "Cash Flow",
+      "id": "community-hp-life-circular-economy",
+      "title": "Circular Economy",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1300,13 +1293,6 @@
       "status": 200
     },
     {
-      "id": "community-kaggle-feature-engineering",
-      "title": "Feature Engineering",
-      "ok": true,
-      "source": "Imagen oficial / Open Graph",
-      "status": 200
-    },
-    {
       "id": "community-kaggle-data-visualization",
       "title": "Data Visualization",
       "ok": true,
@@ -1314,8 +1300,8 @@
       "status": 200
     },
     {
-      "id": "community-knime-basic-proficiency-in-knime-analytics-platform-l1",
-      "title": "Basic Proficiency in KNIME Analytics Platform (L1)",
+      "id": "community-kaggle-feature-engineering",
+      "title": "Feature Engineering",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1328,15 +1314,15 @@
       "status": 200
     },
     {
-      "id": "community-neo4j-graphacademy-neo4j-generative-ai-certification",
-      "title": "Neo4j & Generative AI Certification",
+      "id": "community-knime-basic-proficiency-in-knime-analytics-platform-l1",
+      "title": "Basic Proficiency in KNIME Analytics Platform (L1)",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "community-saylor-university-cs202-discrete-structures",
-      "title": "CS202: Discrete Structures",
+      "id": "community-neo4j-graphacademy-neo4j-generative-ai-certification",
+      "title": "Neo4j & Generative AI Certification",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1349,15 +1335,15 @@
       "status": 200
     },
     {
-      "id": "community-saylor-university-cs401-operating-systems",
-      "title": "CS401: Operating Systems",
+      "id": "community-saylor-university-cs202-discrete-structures",
+      "title": "CS202: Discrete Structures",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
     },
     {
-      "id": "the-odin-project",
-      "title": "The Odin Project · currículo full-stack gratuito",
+      "id": "community-saylor-university-cs401-operating-systems",
+      "title": "CS401: Operating Systems",
       "ok": true,
       "source": "Imagen oficial / Open Graph",
       "status": 200
@@ -1367,6 +1353,13 @@
       "title": "GitLab University · formación DevSecOps gratuita",
       "ok": true,
       "source": "Captura de la fuente oficial",
+      "status": 200
+    },
+    {
+      "id": "the-odin-project",
+      "title": "The Odin Project · currículo full-stack gratuito",
+      "ok": true,
+      "source": "Imagen oficial / Open Graph",
       "status": 200
     }
   ]

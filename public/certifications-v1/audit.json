@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T20:26:07.773Z",
+  "generatedAt": "2026-12-22T18:14:54.425Z",
   "seed": 54,
-  "officialDiscoveredRaw": 117,
-  "officialValidated": 90,
+  "officialDiscoveredRaw": 94,
+  "officialValidated": 89,
   "communityCandidates": 140,
   "communityValidated": 77,
-  "published": 195,
+  "published": 194,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -593,7 +593,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
+      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com",
       "finalUrl": "https://learn.mongodb.com",
@@ -601,10 +601,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills",
+      "id": "live-mongodb-lab-zone",
       "sourceType": "discovered",
-      "url": "https://learn.mongodb.com/skills",
-      "finalUrl": "https://learn.mongodb.com/skills",
+      "url": "https://learn.mongodb.com/pages/lab-zone",
+      "finalUrl": "https://learn.mongodb.com/pages/lab-zone",
       "status": "active",
       "httpStatus": 200
     },
@@ -686,14 +686,6 @@
       "sourceType": "discovered",
       "url": "https://learn.saylor.org/course/cs107",
       "finalUrl": "https://learn.saylor.org/course/cs107",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-saylor-cs122-lightning-network-for-developers",
-      "sourceType": "discovered",
-      "url": "https://learn.saylor.org/course/cs122",
-      "finalUrl": "https://learn.saylor.org/course/cs122",
       "status": "active",
       "httpStatus": 200
     },
@@ -797,6 +789,30 @@
       "sourceType": "discovered",
       "url": "https://learning.sap.com/teched",
       "finalUrl": "https://learning.sap.com/teched",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-exploring-the-autonomous-enterprise-for-professional-services",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/exploring-the-autonomous-enterprise-for-professional-services",
+      "finalUrl": "https://learning.sap.com/learning-journeys/exploring-the-autonomous-enterprise-for-professional-services",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-implementing-sales-execution-and-order-management-in-the-sap-autonomous-enterprise",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sales-execution-and-order-management-in-the-sap-autonomous-enterprise",
+      "finalUrl": "https://learning.sap.com/learning-journeys/implementing-sales-execution-and-order-management-in-the-sap-autonomous-enterprise",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-sap-learning-journey-mastering-customer-conversations-about-supply-chain-planning-assistant",
+      "sourceType": "discovered",
+      "url": "https://learning.sap.com/learning-journeys/mastering-customer-conversations-about-supply-chain-planning-assistant",
+      "finalUrl": "https://learning.sap.com/learning-journeys/mastering-customer-conversations-about-supply-chain-planning-assistant",
       "status": "active",
       "httpStatus": 200
     },
@@ -957,30 +973,6 @@
       "sourceType": "discovered",
       "url": "https://learning.sap.com/learning-journeys",
       "finalUrl": "https://learning.sap.com/learning-journeys",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-self-paced-courses",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/courses",
-      "finalUrl": "https://learning.sap.com/courses",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-videos",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com",
-      "finalUrl": "https://learning.sap.com",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-sap-learning-managers-enable-effective-sap-skills-development-empower-teams-with-smarter-sap-learning",
-      "sourceType": "discovered",
-      "url": "https://learning.sap.com/learning-managers",
-      "finalUrl": "https://learning.sap.com/learning-managers",
       "status": "active",
       "httpStatus": 200
     },
@@ -1155,244 +1147,6 @@
       "httpStatus": 200
     },
     {
-      "id": "live-gitlab-university-faqs",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/faq",
-      "finalUrl": "https://university.gitlab.com/pages/faq",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-gitlab-duo",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/ai",
-      "finalUrl": "https://university.gitlab.com/pages/ai",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-gitlab-duo-fundamentals",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/gitlab-duo",
-      "finalUrl": "https://university.gitlab.com/pages/gitlab-duo",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-gitlab-duo-agent-platform",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/gitlab-duo-agent-platform",
-      "finalUrl": "https://university.gitlab.com/pages/gitlab-duo-agent-platform",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-get-started-with-gitlab",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/getting-started",
-      "finalUrl": "https://university.gitlab.com/pages/getting-started",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-getting-started-with-your-first-gitlab-project",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/introduction-to-gitlab",
-      "finalUrl": "https://university.gitlab.com/courses/introduction-to-gitlab",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-migration",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/migrating-to-gitlab",
-      "finalUrl": "https://university.gitlab.com/pages/migrating-to-gitlab",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-github-to-gitlab",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/migrate-from-github",
-      "finalUrl": "https://university.gitlab.com/courses/migrate-from-github",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-jenkins-to-gitlab",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/jenkins-to-gitlab-migration-tips",
-      "finalUrl": "https://university.gitlab.com/courses/jenkins-to-gitlab-migration-tips",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-atlassian-to-gitlab",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/jira-to-gitlab-migration-tips",
-      "finalUrl": "https://university.gitlab.com/courses/jira-to-gitlab-migration-tips",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-agile-portfolio-management",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/agile-planning",
-      "finalUrl": "https://university.gitlab.com/pages/agile-planning",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-agile-planning",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/gitlab-agile-project-management-s2",
-      "finalUrl": "https://university.gitlab.com/courses/gitlab-agile-project-management-s2",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-how-gitlab-product-managers-use-gitlab",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/product-planning-using-gitlab-epics-and-issues",
-      "finalUrl": "https://university.gitlab.com/courses/product-planning-using-gitlab-epics-and-issues",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-ci-cd",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/ci-cd-content",
-      "finalUrl": "https://university.gitlab.com/pages/ci-cd-content",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-ci-fundamentals",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
-      "finalUrl": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-gitlab-runners",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/understanding-gitlab-runners",
-      "finalUrl": "https://university.gitlab.com/courses/understanding-gitlab-runners",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-pipelines",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/solving-complex-problems-with-pipelines",
-      "finalUrl": "https://university.gitlab.com/courses/solving-complex-problems-with-pipelines",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-security",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/security-content",
-      "finalUrl": "https://university.gitlab.com/pages/security-content",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-best-practices",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/learning-paths/gitlab-security-essentials-v100",
-      "finalUrl": "https://university.gitlab.com/learning-paths/gitlab-security-essentials-v100",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-security-scanners",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/introduction-to-security-scanners",
-      "finalUrl": "https://university.gitlab.com/courses/introduction-to-security-scanners",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-remediating-vulnerabilities",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/courses/remediating-vulnerabilities",
-      "finalUrl": "https://university.gitlab.com/courses/remediating-vulnerabilities",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-gitlab-university-learn-more",
-      "sourceType": "discovered",
-      "url": "https://university.gitlab.com/pages/certifications",
-      "finalUrl": "https://university.gitlab.com/pages/certifications",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-feat-aprende-los-agent-skills-y-usalos-en-cualquier-herramienta-ia",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/agent-skills-estandar-claude-code-cursor-copilot",
-      "finalUrl": "https://fazt.dev/contenido/agent-skills-estandar-claude-code-cursor-copilot",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-feat-la-ia-escribe-tu-codigo-y-tus-tests-y-los-dos-tienen-los-mismos-puntos-ciegos",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/ia-escribe-codigo-y-tests-mismos-puntos-ciegos",
-      "finalUrl": "https://fazt.dev/contenido/ia-escribe-codigo-y-tests-mismos-puntos-ciegos",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-web-feat-curso-de-nodejs",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/nodejs",
-      "finalUrl": "https://fazt.dev/contenido/nodejs",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-feat-riemann-demostrado-con-claude-tras-167-anos-noticias-de-la-semana",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/noticias-de-la-semana-23-nov-2026",
-      "finalUrl": "https://fazt.dev/contenido/noticias-de-la-semana-23-nov-2026",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-feat-los-modelos-chinos-se-estan-quedando-atras-y-no-es-casualidad",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/modelos-chinos-se-estan-quedando-atras",
-      "finalUrl": "https://fazt.dev/contenido/modelos-chinos-se-estan-quedando-atras",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
       "id": "live-fazt-ver-el-catalogo-gratis",
       "sourceType": "discovered",
       "url": "https://fazt.dev/contenido",
@@ -1401,14 +1155,52 @@
       "httpStatus": 200
     },
     {
+      "id": "live-fazt-git-checkout-b-empiezo-de-cero-el-camino-web-arranca-aqui",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/javascript",
+      "finalUrl": "https://fazt.dev/javascript",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-fazt-ia-99-vs-1-vs-0-0001-quien-va-a-ganar-con-la-ia-en-2027-tutorial-ia",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/contenido/elad-gil-predicciones-ia-2027",
+      "finalUrl": "https://fazt.dev/contenido/elad-gil-predicciones-ia-2027",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-fazt-ia-3-fallos-criticos-esta-semana-node-26-cisco-10-10-y-oracle-de-24-anos-tutorial-ia",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/contenido/fallos-criticos-node-cisco-oracle-agentes-llms-txt",
+      "finalUrl": "https://fazt.dev/contenido/fallos-criticos-node-cisco-oracle-agentes-llms-txt",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-fazt-ia-aws-amplify-gen-3-25-apps-gratis-y-2-backends-con-postgres-tutorial-ia",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/contenido/aws-amplify-gen-3-gratis-hosting-postgres-login",
+      "finalUrl": "https://fazt.dev/contenido/aws-amplify-gen-3-gratis-hosting-postgres-login",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-fazt-ver-la-ruta-de-ia",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/pro",
+      "finalUrl": "https://fazt.dev/pro",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "sourceType": "community",
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to AI Ethics",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics"
     },
@@ -1521,8 +1313,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to SQL",
       "url": "https://www.kaggle.com/learn/intro-to-sql",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-sql"
     },
@@ -1985,8 +1779,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Analysis with Python Certification",
       "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
     },
@@ -2167,8 +1963,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Responsive Web Design Certification",
       "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"
     },
@@ -2177,10 +1975,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Front-End Libraries Certification",
       "url": "https://www.freecodecamp.org/learn/front-end-development-libraries",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/front-end-development-libraries/"
     },
@@ -2255,10 +2051,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning with Python Certification",
       "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/machine-learning-with-python/"
     },
@@ -2291,8 +2085,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning Explainability",
       "url": "https://www.kaggle.com/learn/machine-learning-explainability",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/machine-learning-explainability"
     },
@@ -2310,10 +2106,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Time Series",
       "url": "https://www.kaggle.com/learn/time-series",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/time-series"
     },
@@ -2407,10 +2201,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2459,10 +2251,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Scientific Computing with Python Certification",
       "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
     },
@@ -2481,8 +2271,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Python",
       "url": "https://www.kaggle.com/learn/python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/python"
     },
@@ -2601,8 +2393,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
