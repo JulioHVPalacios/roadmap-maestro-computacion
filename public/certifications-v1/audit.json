@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T18:14:54.425Z",
+  "generatedAt": "2026-12-23T18:10:31.407Z",
   "seed": 54,
-  "officialDiscoveredRaw": 94,
-  "officialValidated": 89,
+  "officialDiscoveredRaw": 144,
+  "officialValidated": 117,
   "communityCandidates": 140,
-  "communityValidated": 77,
-  "published": 194,
+  "communityValidated": 84,
+  "published": 225,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -580,8 +580,7 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-      "status": "rejected",
-      "reason": "no-learning-evidence",
+      "status": "active",
       "httpStatus": 200
     },
     {
@@ -593,7 +592,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
+      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com",
       "finalUrl": "https://learn.mongodb.com",
@@ -601,10 +600,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-lab-zone",
+      "id": "live-mongodb-skills",
       "sourceType": "discovered",
-      "url": "https://learn.mongodb.com/pages/lab-zone",
-      "finalUrl": "https://learn.mongodb.com/pages/lab-zone",
+      "url": "https://learn.mongodb.com/skills",
+      "finalUrl": "https://learn.mongodb.com/skills",
       "status": "active",
       "httpStatus": 200
     },
@@ -621,8 +620,201 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-vector-search-learning-path-6-hours-this-course-will-provide-you-with-an-introduction-to",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-vector-search?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-vector-search?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-atlas-administrator-path-learning-path-13-hours-this-learning-path-guides-you-through-th",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-atlas-admin-certification-learning-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-atlas-admin-certification-learning-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-data-modeling-path-learning-path-8-hours-this-course-guides-you-through-the-foundational",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-data-modeling-certification-learning-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-data-modeling-certification-learning-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-search-learning-path-7-75-hours-learn-how-to-achieve-a-seamless-full-text-search-experie",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-search?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-search?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-atlas-essentials-learning-path-12-5-hours-this-course-guides-you-through-the-foundational-knowle",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/atlas-essentials?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/atlas-essentials?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-for-sql-professionals-learning-path-8-hours-this-course-guides-you-through-the-foundatio",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-for-sql-professionals?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-for-sql-professionals?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-php-learning-path-4-hours-this-course-guides-you-through-everything-you-need-",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/using-mongodb-with-php?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/using-mongodb-with-php?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-python-learning-path-3-hours-this-course-guides-you-through-everything-you-ne",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/using-mongodb-with-python?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/using-mongodb-with-python?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-java-learning-path-3-hours-this-course-guides-you-through-everything-you-need",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/using-mongodb-with-java?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/using-mongodb-with-java?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-c-learning-path-3-hours-this-course-guides-you-through-everything-you-need-to",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/using-mongodb-with-csharp?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/using-mongodb-with-csharp?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-using-mongodb-with-node-js-learning-path-3-hours-this-course-guides-you-through-everything-you-n",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/using-mongodb-with-nodejs?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/using-mongodb-with-nodejs?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-node-js-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-co",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-nodejs-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-nodejs-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-python-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-cou",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-python-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-python-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-c-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-courses-",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/using-mongodb-with-c-sharp?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/using-mongodb-with-c-sharp?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-java-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-cours",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-java-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-java-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-php-developer-path-learning-path-20-hours-this-learning-path-contains-a-series-of-units-",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-php-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-php-developer-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-onboarding-with-customer-success-learning-path-this-learning-path-contains-a-series-of-content-c",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/onboarding-with-customer-success?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/onboarding-with-customer-success?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-data-modeling-skills-for-developers-learning-path-4-25-hours-data-modeling-skills-view-d",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-data-modeling-skills-for-developers?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-data-modeling-skills-for-developers?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-genai-developer-learning-path-2-hours-genai-skills-view-details",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-genai-developer?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-genai-developer?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-learning-path-mongodb-database-admin-path-self-managed-learning-path-13-hours-this-learning-path-contains-a-se",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/learning-paths/mongodb-dba-certification-learning-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/learning-paths/mongodb-dba-certification-learning-path?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-video-hybrid-search-with-mongodb-video-15-minutes-learn-how-full-text-search-finds-exact-terms-while-vector-se",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/courses/hybrid-search-with-mongodb?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/courses/hybrid-search-with-mongodb?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
       "status": "rejected",
       "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-skill-9-0-overview-skill-45-minutes-mongodb-9-0-is-the-next-major-long-term-support-release-available-across-m",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/courses/90-overview?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/courses/90-overview?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-coming-soon-coming-soon-ephemeral-clusters-unit-coming-soon-learn-how-ephemeral-clusters-can-help-you-get-star",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/courses/ephemeral-clusters?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/courses/ephemeral-clusters?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-mongodb-skill-evaluating-an-agentic-platform-skill-1-hour-discover-how-to-evaluate-agentic-ai-platforms-for-secure-rel",
+      "sourceType": "discovered",
+      "url": "https://learn.mongodb.com/courses/evaluating-an-agentic-platform?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "finalUrl": "https://learn.mongodb.com/courses/evaluating-an-agentic-platform?sessionFields=%5B%5B%22format%22%2C%22Free%22%5D%5D",
+      "status": "active",
       "httpStatus": 200
     },
     {
@@ -1147,6 +1339,236 @@
       "httpStatus": 200
     },
     {
+      "id": "live-gitlab-university-getting-started",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/getting-started",
+      "finalUrl": "https://university.gitlab.com/pages/getting-started",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-ai",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/ai",
+      "finalUrl": "https://university.gitlab.com/pages/ai",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-ci-cd",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/ci-cd-content",
+      "finalUrl": "https://university.gitlab.com/pages/ci-cd-content",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-security",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/security-content",
+      "finalUrl": "https://university.gitlab.com/pages/security-content",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-migration",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/migrating-to-gitlab",
+      "finalUrl": "https://university.gitlab.com/pages/migrating-to-gitlab",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-agile-portfolio-management",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/agile-planning",
+      "finalUrl": "https://university.gitlab.com/pages/agile-planning",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-view-all-content",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/catalog",
+      "finalUrl": "https://university.gitlab.com/catalog",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-certifications",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/certifications",
+      "finalUrl": "https://university.gitlab.com/pages/certifications",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-certification-program-details",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/learn/article/gitlab-certification-candidate-handbook",
+      "finalUrl": "https://university.gitlab.com/learn/article/gitlab-certification-candidate-handbook",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-public-training",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/public-training",
+      "finalUrl": "https://university.gitlab.com/pages/public-training",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-private-training",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/training",
+      "finalUrl": "https://university.gitlab.com/pages/training",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-fundamentals",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/gitlab-fundamentals-training",
+      "finalUrl": "https://university.gitlab.com/pages/gitlab-fundamentals-training",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-agent-platform",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/duo-agent-platform",
+      "finalUrl": "https://university.gitlab.com/pages/duo-agent-platform",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-advanced-ci-cd",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/advanced-cicd",
+      "finalUrl": "https://university.gitlab.com/pages/advanced-cicd",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-security-essentials",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/security-training",
+      "finalUrl": "https://university.gitlab.com/pages/security-training",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-advanced-security",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/advanced-security",
+      "finalUrl": "https://university.gitlab.com/pages/advanced-security",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-system-administration",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/system-admin-training-1-day",
+      "finalUrl": "https://university.gitlab.com/pages/system-admin-training-1-day",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-events",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/gitlab-user-webinars",
+      "finalUrl": "https://university.gitlab.com/pages/gitlab-user-webinars",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-faqs",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/faq",
+      "finalUrl": "https://university.gitlab.com/pages/faq",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-gitlab-duo-fundamentals",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/pages/gitlab-duo",
+      "finalUrl": "https://university.gitlab.com/pages/gitlab-duo",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-getting-started-with-your-first-gitlab-project",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/introduction-to-gitlab",
+      "finalUrl": "https://university.gitlab.com/courses/introduction-to-gitlab",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-github-to-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/migrate-from-github",
+      "finalUrl": "https://university.gitlab.com/courses/migrate-from-github",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-jenkins-to-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/jenkins-to-gitlab-migration-tips",
+      "finalUrl": "https://university.gitlab.com/courses/jenkins-to-gitlab-migration-tips",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-atlassian-to-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/jira-to-gitlab-migration-tips",
+      "finalUrl": "https://university.gitlab.com/courses/jira-to-gitlab-migration-tips",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-agile-planning",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/gitlab-agile-project-management-s2",
+      "finalUrl": "https://university.gitlab.com/courses/gitlab-agile-project-management-s2",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-gitlab-university-how-gitlab-product-managers-use-gitlab",
+      "sourceType": "discovered",
+      "url": "https://university.gitlab.com/courses/product-planning-using-gitlab-epics-and-issues",
+      "finalUrl": "https://university.gitlab.com/courses/product-planning-using-gitlab-epics-and-issues",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
+      "httpStatus": 200
+    },
+    {
       "id": "live-fazt-ver-el-catalogo-gratis",
       "sourceType": "discovered",
       "url": "https://fazt.dev/contenido",
@@ -1163,26 +1585,26 @@
       "httpStatus": 200
     },
     {
+      "id": "live-fazt-ia-claude-opus-5-6-es-el-n-1-y-la-gente-esta-cancelando-suscripciones-tutorial-ia",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/contenido/claude-opus-5-6-numero-1-freno-cancelaciones",
+      "finalUrl": "https://fazt.dev/contenido/claude-opus-5-6-numero-1-freno-cancelaciones",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
+      "id": "live-fazt-ia-anthropic-frena-a-claude-y-meta-destruye-libros-noticias-de-la-semana-tutorial-ia",
+      "sourceType": "discovered",
+      "url": "https://fazt.dev/contenido/anthropic-frena-claude-meta-destruye-libros-noticias-ia",
+      "finalUrl": "https://fazt.dev/contenido/anthropic-frena-claude-meta-destruye-libros-noticias-ia",
+      "status": "active",
+      "httpStatus": 200
+    },
+    {
       "id": "live-fazt-ia-99-vs-1-vs-0-0001-quien-va-a-ganar-con-la-ia-en-2027-tutorial-ia",
       "sourceType": "discovered",
       "url": "https://fazt.dev/contenido/elad-gil-predicciones-ia-2027",
       "finalUrl": "https://fazt.dev/contenido/elad-gil-predicciones-ia-2027",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-3-fallos-criticos-esta-semana-node-26-cisco-10-10-y-oracle-de-24-anos-tutorial-ia",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/fallos-criticos-node-cisco-oracle-agentes-llms-txt",
-      "finalUrl": "https://fazt.dev/contenido/fallos-criticos-node-cisco-oracle-agentes-llms-txt",
-      "status": "active",
-      "httpStatus": 200
-    },
-    {
-      "id": "live-fazt-ia-aws-amplify-gen-3-25-apps-gratis-y-2-backends-con-postgres-tutorial-ia",
-      "sourceType": "discovered",
-      "url": "https://fazt.dev/contenido/aws-amplify-gen-3-gratis-hosting-postgres-login",
-      "finalUrl": "https://fazt.dev/contenido/aws-amplify-gen-3-gratis-hosting-postgres-login",
       "status": "active",
       "httpStatus": 200
     },
@@ -1199,8 +1621,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to AI Ethics",
       "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-ai-ethics"
     },
@@ -1209,8 +1633,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Game AI and Reinforcement Learning",
       "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning"
     },
@@ -1273,8 +1699,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Back End Development and APIs Certification",
       "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
     },
@@ -1683,8 +2111,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Quality Assurance Certification",
       "url": "https://www.freecodecamp.org/learn/quality-assurance",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/quality-assurance/"
     },
@@ -1837,8 +2267,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Cleaning",
       "url": "https://www.kaggle.com/learn/data-cleaning",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/data-cleaning"
     },
@@ -1963,10 +2395,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Responsive Web Design Certification",
       "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"
     },
@@ -1975,8 +2405,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Front-End Libraries Certification",
       "url": "https://www.freecodecamp.org/learn/front-end-development-libraries",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/front-end-development-libraries/"
     },
@@ -2051,8 +2483,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning with Python Certification",
       "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/machine-learning-with-python/"
     },
@@ -2106,8 +2540,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Time Series",
       "url": "https://www.kaggle.com/learn/time-series",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/time-series"
     },
@@ -2201,8 +2637,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2393,10 +2831,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
