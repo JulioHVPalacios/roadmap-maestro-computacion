@@ -3,917 +3,1316 @@
     "src": "/certification-covers-v1/freecodecamp-spanish.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png",
-    "generatedAt": "2026-12-25T17:58:16.442Z",
+    "generatedAt": "2026-12-26T17:02:15.180Z",
     "sha256": "1bce054a9652c6b79bc4bff41df0e2d7a6cd6ffaba49be5be549847120cdfdeb"
   },
   "google-skillshop-live": {
     "src": "/certification-covers-v1/google-skillshop-live.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.gstatic.com/marketing-cms/assets/images/9f/3f/fe2a1e3447afbbd1f25fa6a1e7d2/skillshop-home-1-new.webp=n-w1453-h700-fcrop64=1,02770000ffffffff-rw",
-    "generatedAt": "2026-12-25T17:58:16.476Z",
+    "generatedAt": "2026-12-26T17:02:15.363Z",
     "sha256": "70bbbc165e748cfd3e01c0de29d21534b37a3e729a7105f1ea72e28aac6cc010"
   },
   "carlos-slim-capacitate": {
     "src": "/certification-covers-v1/carlos-slim-capacitate.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://capacitateparaelempleo.org/",
-    "generatedAt": "2026-12-25T17:58:18.082Z",
+    "generatedAt": "2026-12-26T17:02:17.079Z",
     "sha256": "44006a9cc0554fccd49bf67cbdb5d51abedef9cdffe2669749f34ecebb115951"
   },
   "hp-ai-beginners": {
     "src": "/certification-covers-v1/hp-ai-beginners.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/a31pCBZyPO1jL2oLy5V76AcGawSP2E3PiXZbJp9sQXE.png",
-    "generatedAt": "2026-12-25T17:58:18.960Z",
+    "generatedAt": "2026-12-26T17:02:18.048Z",
     "sha256": "12fa95d368428320e8e50cd8b23dc9ad6e6fe3bf3740a3bf7e4919e00410bbfc"
   },
   "hp-cybersecurity": {
     "src": "/certification-covers-v1/hp-cybersecurity.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/F0nQ5_fGgr0EH6jM4SaZGyvyiUMPk-ZKGr55CxCcwDQ.png",
-    "generatedAt": "2026-12-25T17:58:18.998Z",
+    "generatedAt": "2026-12-26T17:02:18.200Z",
     "sha256": "955742be3109bc2d634df72d7a2bbcb29880242a87d7e96d873c311df683d97e"
-  },
-  "ibm-digital-credentials": {
-    "src": "/certification-covers-v1/ibm-digital-credentials.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://skillsbuild.wpengine.com/wp-content/uploads/2026/07/Linkedin_and_Facebook_1200x630.jpg",
-    "generatedAt": "2026-12-25T17:58:21.702Z",
-    "sha256": "eb06c65722d093af52d0621791dcebb2fd6b53bebf79f397ac5130ba99873c88"
   },
   "hubspot-certifications-live": {
     "src": "/certification-covers-v1/hubspot-certifications-live.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://static.hsappstatic.net/academy-public-ui/static-1.13243/images/default-share-image.png",
-    "generatedAt": "2026-12-25T17:58:22.130Z",
+    "generatedAt": "2026-12-26T17:02:20.864Z",
     "sha256": "f74bdea5a671c061c74de9e84622227662cb0e88afa31efaf409cebc23d5d51e"
   },
   "hubspot-digital-marketing": {
     "src": "/certification-covers-v1/hubspot-digital-marketing.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-117-es-16_9-1676137625090.png",
-    "generatedAt": "2026-12-25T17:58:22.135Z",
+    "generatedAt": "2026-12-26T17:02:21.284Z",
     "sha256": "02da6c6f0dc148de5d9ea12e917f9104adbaac475725d7ee375aa36ab71b99a5"
+  },
+  "ibm-digital-credentials": {
+    "src": "/certification-covers-v1/ibm-digital-credentials.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://skillsbuild.wpengine.com/wp-content/uploads/2026/07/Linkedin_and_Facebook_1200x630.jpg",
+    "generatedAt": "2026-12-26T17:02:21.378Z",
+    "sha256": "eb06c65722d093af52d0621791dcebb2fd6b53bebf79f397ac5130ba99873c88"
   },
   "platzi-free-certificates": {
     "src": "/certification-covers-v1/platzi-free-certificates.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://static.platzi.com/media/blog/opengraph-cursos-gratis-5-326acaa8-7d1f-451b-973e-86efb4f9992b.jpg",
-    "generatedAt": "2026-12-25T17:58:24.196Z",
+    "generatedAt": "2026-12-26T17:02:23.301Z",
     "sha256": "828df2b4ba9e5c2a1f48dbb9d0ce3c5cbbfbdd4566c1b52c33cbaa0c03c64263"
   },
   "mtpe-capacita-t": {
     "src": "/certification-covers-v1/mtpe-capacita-t.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/themes/campus-mtpe/assets/img/collage-1.jpg",
-    "generatedAt": "2026-12-25T17:58:27.158Z",
+    "generatedAt": "2026-12-26T17:02:26.673Z",
     "sha256": "6ca85ddeaba073f999576ba7ac9cd018c2bf978605da94d88a771394b90d3d1e"
   },
   "santander-tech-catalog": {
     "src": "/certification-covers-v1/santander-tech-catalog.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-share/SOA_share_0009.jpg",
-    "generatedAt": "2026-12-25T17:58:27.955Z",
+    "generatedAt": "2026-12-26T17:02:27.310Z",
     "sha256": "0441b531c0862ca0aa5e4e117a4dd1f339033d513556c3b79b7ca698ba98a3df"
-  },
-  "santander-python-2026": {
-    "src": "/certification-covers-v1/santander-python-2026.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-share/SOA_share_00015.jpg",
-    "generatedAt": "2026-12-25T17:58:29.592Z",
-    "sha256": "e6cd1749cc24b669652772cf7ac0d143abc57014025226284af405712e299556"
   },
   "cisco-netacad": {
     "src": "/certification-covers-v1/cisco-netacad.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://netacad.com/sfa-assets/images/png/landingBannerImage.png",
-    "generatedAt": "2026-12-25T17:58:30.558Z",
+    "generatedAt": "2026-12-26T17:02:30.063Z",
     "sha256": "6696960d8f19fa81841ebc9467c0f83774a7229b565757a0614104dfd89ac342"
   },
   "aws-skill-builder-free": {
     "src": "/certification-covers-v1/aws-skill-builder-free.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/training/approved/images/5ec795e2-f357-435b-8840-ddd277349182.638023879969b0eaa324cab52330d65567ce907c.jpeg",
-    "generatedAt": "2026-12-25T17:58:30.570Z",
+    "generatedAt": "2026-12-26T17:02:30.073Z",
     "sha256": "2ef813b4434d7fc4286ec35296c5ff0e85994a8f869569ec0293a5c3c8fd0f5b"
   },
-  "fazt-free-courses": {
-    "src": "/certification-covers-v1/fazt-free-courses.webp",
+  "santander-python-2026": {
+    "src": "/certification-covers-v1/santander-python-2026.webp",
     "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://fazt.dev/home/og-home.jpg",
-    "generatedAt": "2026-12-25T17:58:31.826Z",
-    "sha256": "37b63c9938ec6a1dad71b41835a2866216f3e4dc3b43cfcda7f5ef317ca3ce32"
+    "sourceUrl": "https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-share/SOA_share_00015.jpg",
+    "generatedAt": "2026-12-26T17:02:30.751Z",
+    "sha256": "e6cd1749cc24b669652772cf7ac0d143abc57014025226284af405712e299556"
   },
   "microsoft-learn-free": {
     "src": "/certification-covers-v1/microsoft-learn-free.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
-    "generatedAt": "2026-12-25T17:58:32.516Z",
+    "generatedAt": "2026-12-26T17:02:31.955Z",
     "sha256": "dcfb278f7c8f80e30b782ae3efe945b398bda35d07ef44b5d5fcc6eac975f098"
+  },
+  "fazt-free-courses": {
+    "src": "/certification-covers-v1/fazt-free-courses.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://fazt.dev/home/og-home.jpg",
+    "generatedAt": "2026-12-26T17:02:32.338Z",
+    "sha256": "37b63c9938ec6a1dad71b41835a2866216f3e4dc3b43cfcda7f5ef317ca3ce32"
   },
   "midudev-free-courses": {
     "src": "/certification-covers-v1/midudev-free-courses.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://avatars.githubusercontent.com/u/1561955?v=4?s=400",
-    "generatedAt": "2026-12-25T17:58:33.257Z",
+    "generatedAt": "2026-12-26T17:02:32.836Z",
     "sha256": "a49d69b673c6a3fd21272512ccaccbb9cb998d56b94c1bf125965a7be42783de"
   },
   "mouredev-free-courses": {
     "src": "/certification-covers-v1/mouredev-free-courses.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://avatars.githubusercontent.com/u/17043402?v=4?s=400",
-    "generatedAt": "2026-12-25T17:58:34.560Z",
+    "generatedAt": "2026-12-26T17:02:34.219Z",
     "sha256": "a3981c85a7a43ea813ce5650524057f452c22661e57dbee8821dcef1511882ec"
   },
   "hp-data-science": {
     "src": "/certification-covers-v1/hp-data-science.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/LwFJLHKxG9NRHj1kFRJwXoJVAXiELPVBnmiZUok4vCo.png",
-    "generatedAt": "2026-12-25T17:58:34.914Z",
+    "generatedAt": "2026-12-26T17:02:35.029Z",
     "sha256": "91e51fab3dda9efa3331bafc039f99c39b93550d8471da9f14f4dc0072026082"
   },
   "hp-ai-business": {
     "src": "/certification-covers-v1/hp-ai-business.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/8aOLLP1ZymsERaR0YsO7qUyBHu6igDvkv4xt-3LzzM4.png",
-    "generatedAt": "2026-12-25T17:58:35.584Z",
+    "generatedAt": "2026-12-26T17:02:35.328Z",
     "sha256": "61c673ebf91884e5a8589971af7c7161f4adc7a2672d5fcc90fd1af307738633"
   },
   "hp-digital-business": {
     "src": "/certification-covers-v1/hp-digital-business.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/RgTXVRbyKXnW4ua6jxyhdDMsgQOvQnFU2tQS2SSgqQk.png",
-    "generatedAt": "2026-12-25T17:58:36.819Z",
+    "generatedAt": "2026-12-26T17:02:36.814Z",
     "sha256": "7911e7e84f029bdab1a08bd55ba4cfe2cb1aeec4dfdfe2fa469be7edc8c1fa29"
   },
   "hp-it-business": {
     "src": "/certification-covers-v1/hp-it-business.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/evBGSdLlwNQ4HWWgZTvsjCZRfpcD-C9Cz-ahi0iqoDo.png",
-    "generatedAt": "2026-12-25T17:58:37.372Z",
+    "generatedAt": "2026-12-26T17:02:37.650Z",
     "sha256": "21021f679d853cbaed1664beccfd3eec0a425598d99ba0689a2accd8c2f54155"
   },
   "hubspot-content-marketing": {
     "src": "/certification-covers-v1/hubspot-content-marketing.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-15-es-16_9-1651245534446.png",
-    "generatedAt": "2026-12-25T17:58:40.521Z",
+    "generatedAt": "2026-12-26T17:02:39.145Z",
     "sha256": "0e7a27cda281bbc7eb7a9fb777fb5d61faaf4af42a231525d7ce7ace0fce462e"
-  },
-  "ibm-agile-explorer": {
-    "src": "/certification-covers-v1/ibm-agile-explorer.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://skillsbuild.org/api/social-image/2026/07/CourseCatalog_FB_LinkedIn.v3.jpg",
-    "generatedAt": "2026-12-25T17:58:40.809Z",
-    "sha256": "facc9b35acd39307ecfed97e01fe0f59e66aea6ff36dfe4bb23fd030b78e70f0"
   },
   "hubspot-social-media": {
     "src": "/certification-covers-v1/hubspot-social-media.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-29-es-16_9-1678751466873.png",
-    "generatedAt": "2026-12-25T17:58:41.598Z",
+    "generatedAt": "2026-12-26T17:02:40.708Z",
     "sha256": "b25c137a869184d09403c09ba61f599577f04c3c9a95521c4fd05688a032cdc6"
   },
-  "microsoft-powerapps-applied-skill": {
-    "src": "/certification-covers-v1/microsoft-powerapps-applied-skill.webp",
+  "ibm-agile-explorer": {
+    "src": "/certification-covers-v1/ibm-agile-explorer.webp",
     "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
-    "generatedAt": "2026-12-25T17:58:42.677Z",
-    "sha256": "dcfb278f7c8f80e30b782ae3efe945b398bda35d07ef44b5d5fcc6eac975f098"
+    "sourceUrl": "https://skillsbuild.org/api/social-image/2026/07/CourseCatalog_FB_LinkedIn.v3.jpg",
+    "generatedAt": "2026-12-26T17:02:40.929Z",
+    "sha256": "facc9b35acd39307ecfed97e01fe0f59e66aea6ff36dfe4bb23fd030b78e70f0"
   },
   "ibm-data-fundamentals": {
     "src": "/certification-covers-v1/ibm-data-fundamentals.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://skillsbuild.org/api/social-image/2026/07/HighSchool_FB_LinkedIn_v3.jpg",
-    "generatedAt": "2026-12-25T17:58:43.478Z",
+    "generatedAt": "2026-12-26T17:02:41.940Z",
     "sha256": "55ffc3a3d757f7c6f940b6b16b4ad998b5078dd26ac6b4e38f3fef1823c5a971"
+  },
+  "microsoft-powerapps-applied-skill": {
+    "src": "/certification-covers-v1/microsoft-powerapps-applied-skill.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
+    "generatedAt": "2026-12-26T17:02:42.482Z",
+    "sha256": "dcfb278f7c8f80e30b782ae3efe945b398bda35d07ef44b5d5fcc6eac975f098"
   },
   "empleos-peru-certifica": {
     "src": "/certification-covers-v1/empleos-peru-certifica.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.gob.pe/assets/escudo-rojo-200-f4bf73f7.png",
-    "generatedAt": "2026-12-25T17:58:46.247Z",
+    "generatedAt": "2026-12-26T17:02:45.841Z",
     "sha256": "bab194fd51fb645a9ec6c3cf1f458edb6bb5475c4ca1326e62c2ddd6555da446"
   },
   "santander-tools-catalog": {
     "src": "/certification-covers-v1/santander-tools-catalog.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-share/SOA_share_0015.jpg",
-    "generatedAt": "2026-12-25T17:58:47.503Z",
+    "generatedAt": "2026-12-26T17:02:48.317Z",
     "sha256": "eb3252091db93f75277c37ed926afa99261c0838407b2d3e8cde31fafe2e3a85"
   },
   "santander-marketing-automation-2026": {
     "src": "/certification-covers-v1/santander-marketing-automation-2026.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-lms/marketing-automation_001.jpg",
-    "generatedAt": "2026-12-25T17:58:48.607Z",
+    "generatedAt": "2026-12-26T17:02:49.967Z",
     "sha256": "73386717ef9890f1ecae7c300a89efa9c9553318637bbda60ba777f4d5bb5068"
   },
   "live-mtpe-abc-digital": {
     "src": "/certification-covers-v1/live-mtpe-abc-digital.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/uploads/2026/03/r45_abc-digital-1.png",
-    "generatedAt": "2026-12-25T17:58:51.635Z",
+    "generatedAt": "2026-12-26T17:02:51.245Z",
     "sha256": "cb318b07f995bb5c483fc2921750a476972c1aef0244943541a023660c72edf2"
-  },
-  "live-mtpe-analisis-de-datos-con-power-bi": {
-    "src": "/certification-covers-v1/live-mtpe-analisis-de-datos-con-power-bi.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/uploads/2026/03/fr4_analisis-de-datos-con-power-bi.jpg",
-    "generatedAt": "2026-12-25T17:58:52.588Z",
-    "sha256": "213ae0198fb892fb2f2c39db5125c0b1156350d02503e13c098b75de58d7971b"
   },
   "live-mtpe-administracion-de-amenazas-ciberneticas": {
     "src": "/certification-covers-v1/live-mtpe-administracion-de-amenazas-ciberneticas.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/uploads/2026/03/c7_administracion_de_amenzas_ciberneticas-1.png",
-    "generatedAt": "2026-12-25T17:58:52.857Z",
+    "generatedAt": "2026-12-26T17:02:53.006Z",
     "sha256": "12cb203f05d31af987ccf8b854a33d1d76fb89881b44c1c8730b2300e36637d3"
   },
-  "live-mtpe-ver-curso": {
-    "src": "/certification-covers-v1/live-mtpe-ver-curso.webp",
+  "live-mtpe-analisis-de-datos-con-power-bi": {
+    "src": "/certification-covers-v1/live-mtpe-analisis-de-datos-con-power-bi.webp",
     "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/uploads/2026/11/fr170-24-horas-de-servicio.png",
-    "generatedAt": "2026-12-25T17:58:56.353Z",
-    "sha256": "00f52752b33cd55e309123e5b631ad3a32bcc2c97cd32b850d5e41a4e842df3f"
-  },
-  "live-hubspot-certificacion-en-implementacion-de-aeo-con-hubspot-certificacion-3-horas": {
-    "src": "/certification-covers-v1/live-hubspot-certificacion-en-implementacion-de-aeo-con-hubspot-certificacion-3-horas.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/rectangle-Thumbnail_Im-3.png",
-    "generatedAt": "2026-12-25T17:58:56.505Z",
-    "sha256": "c81150dbb7e9c774652dbfcce8426c02b3071d413201ce78798d80d0d8c76320"
-  },
-  "live-hubspot-certificacion-de-content-hub-para-marketers-certificacion-3-horas-marketing": {
-    "src": "/certification-covers-v1/live-hubspot-certificacion-de-content-hub-para-marketers-certificacion-3-horas-marketing.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/rectangle-hubspot-content-hub-for-marketers-2024-es.webp",
-    "generatedAt": "2026-12-25T17:58:56.622Z",
-    "sha256": "324bb6cdc7c69fe4b44edfc09f4cb5fc710f8a520e2a22513956f0a756206ea0"
-  },
-  "live-hubspot-inbound-nuevo-certificacion-3-horas-marketing-ventas-service": {
-    "src": "/certification-covers-v1/live-hubspot-inbound-nuevo-certificacion-3-horas-marketing-ventas-service.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-24-es-16_9-1645179359274.png",
-    "generatedAt": "2026-12-25T17:59:00.456Z",
-    "sha256": "7333c423d17d5bf738ee200a4280d878f9366f6b1d702c3364b3b9e650154f3f"
-  },
-  "live-hubspot-certificacion-en-optimizacion-para-motores-de-respuesta-aeo-certificacion-4-horas-marketing": {
-    "src": "/certification-covers-v1/live-hubspot-certificacion-en-optimizacion-para-motores-de-respuesta-aeo-certificacion-4-horas-marke.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/rectangle-Thumbnail_AE-1.png",
-    "generatedAt": "2026-12-25T17:59:00.667Z",
-    "sha256": "5db0d8fca246739ea77f919ee42da3647875eac7df14677ff819c067b48c040f"
-  },
-  "live-hubspot-habilitacion-de-ventas-certificacion-5-horas-ventas": {
-    "src": "/certification-covers-v1/live-hubspot-habilitacion-de-ventas-certificacion-5-horas-ventas.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/standard-Sales%20Enablement%20Thumbnails.png",
-    "generatedAt": "2026-12-25T17:59:00.807Z",
-    "sha256": "8311747ce6b7d3e3428559a093a32b2a090330193e452bfb827b9efb297e2b93"
-  },
-  "live-hubspot-inbound-marketing-certificacion-5-horas-marketing": {
-    "src": "/certification-covers-v1/live-hubspot-inbound-marketing-certificacion-5-horas-marketing.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-1028124-es-16_9-1670852689859.png",
-    "generatedAt": "2026-12-25T17:59:04.656Z",
-    "sha256": "76906663e13e267fee370d91f2bd0db19be53f6911f0d93e34e96fca1607a306"
-  },
-  "live-hubspot-ventas-inbound-certificacion-3-horas-ventas": {
-    "src": "/certification-covers-v1/live-hubspot-ventas-inbound-certificacion-3-horas-ventas.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-9-es-16_9-1650325563574.png",
-    "generatedAt": "2026-12-25T17:59:05.226Z",
-    "sha256": "683446be877aaef4164733c4ccd962d9253598e182703ab2679e732916e12088"
-  },
-  "live-hubspot-optimizacion-del-inbound-marketing-certificacion-5-horas-marketing": {
-    "src": "/certification-covers-v1/live-hubspot-optimizacion-del-inbound-marketing-certificacion-5-horas-marketing.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/standard-Diapositiva1.png",
-    "generatedAt": "2026-12-25T17:59:06.094Z",
-    "sha256": "2c87bf4363a6d58901995a2a6226d2ca6a139cb4aced33649bd2684c6c1ae8dc"
+    "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/uploads/2026/03/fr4_analisis-de-datos-con-power-bi.jpg",
+    "generatedAt": "2026-12-26T17:02:54.458Z",
+    "sha256": "213ae0198fb892fb2f2c39db5125c0b1156350d02503e13c098b75de58d7971b"
   },
   "live-platzi-free-curso-de-pagos-abiertos-con-interledger": {
     "src": "/certification-covers-v1/live-platzi-free-curso-de-pagos-abiertos-con-interledger.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos/interledger-openpayments",
-    "generatedAt": "2026-12-25T17:59:07.155Z",
+    "generatedAt": "2026-12-26T17:02:54.790Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
+  },
+  "live-mtpe-ver-curso": {
+    "src": "/certification-covers-v1/live-mtpe-ver-curso.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://capacitacionlaboral.trabajo.gob.pe/wp-content/uploads/2026/11/fr170-24-horas-de-servicio.png",
+    "generatedAt": "2026-12-26T17:02:56.126Z",
+    "sha256": "00f52752b33cd55e309123e5b631ad3a32bcc2c97cd32b850d5e41a4e842df3f"
   },
   "live-platzi-free-curso-gratis-de-estrategias-para-aprender-ingles-en-linea": {
     "src": "/certification-covers-v1/live-platzi-free-curso-gratis-de-estrategias-para-aprender-ingles-en-linea.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos/estrategias-ingles",
-    "generatedAt": "2026-12-25T17:59:07.891Z",
+    "generatedAt": "2026-12-26T17:02:56.318Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
-  },
-  "live-hubspot-ventas-sin-friccion-certificacion-2-horas-ventas": {
-    "src": "/certification-covers-v1/live-hubspot-ventas-sin-friccion-certificacion-2-horas-ventas.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-66-es-16_9-1651245177266.png",
-    "generatedAt": "2026-12-25T17:59:08.576Z",
-    "sha256": "8e601952edb246b871c112c8a03cd3642466ec1e9f75d5ff15526258d329ccfc"
   },
   "live-platzi-free-curso-gratis-de-introduccion-a-la-inteligencia-artificial": {
     "src": "/certification-covers-v1/live-platzi-free-curso-gratis-de-introduccion-a-la-inteligencia-artificial.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos/intro-ai",
-    "generatedAt": "2026-12-25T17:59:08.910Z",
+    "generatedAt": "2026-12-26T17:02:56.593Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
   },
   "live-platzi-free-curso-gratis-de-lovable": {
     "src": "/certification-covers-v1/live-platzi-free-curso-gratis-de-lovable.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos/lovable",
-    "generatedAt": "2026-12-25T17:59:09.621Z",
+    "generatedAt": "2026-12-26T17:02:57.822Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
   },
   "live-platzi-free-curso-gratis-de-marca-personal": {
     "src": "/certification-covers-v1/live-platzi-free-curso-gratis-de-marca-personal.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos/marca-personal",
-    "generatedAt": "2026-12-25T17:59:10.376Z",
+    "generatedAt": "2026-12-26T17:02:58.135Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
   },
   "live-platzi-free-curso-gratis-para-crear-agentes-de-ai-con-copilot-studio": {
     "src": "/certification-covers-v1/live-platzi-free-curso-gratis-para-crear-agentes-de-ai-con-copilot-studio.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos/copilot-studio",
-    "generatedAt": "2026-12-25T17:59:10.639Z",
+    "generatedAt": "2026-12-26T17:02:58.370Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
   },
   "live-platzi-free-cursos": {
     "src": "/certification-covers-v1/live-platzi-free-cursos.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://platzi.com/cursos",
-    "generatedAt": "2026-12-25T17:59:11.461Z",
+    "generatedAt": "2026-12-26T17:02:59.974Z",
     "sha256": "0238ce15a84596f132f3af377958c528a621069f0db12ed4d6c8d0491066265f"
   },
-  "holamundo-open-content": {
-    "src": "/certification-covers-v1/holamundo-open-content.webp",
+  "community-aws-aws-mlops-demonstrated": {
+    "src": "/certification-covers-v1/community-aws-aws-mlops-demonstrated.webp",
     "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://yt3.googleusercontent.com/mNbmN9qWmMpQ-XN37IejdhwF5rn2-WD6fjRY8ZKcYUFer6F5Y-2vQTCDs3HpCHmOBtpeeWgu6g=s900-c-k-c0x00ffffff-no-rj",
-    "generatedAt": "2026-12-25T17:59:13.593Z",
-    "sha256": "f5dc990dcc07a8e8066cce2341e0ae0d5be3a756c1254a5f3088563876fa99d2"
+    "sourceUrl": "https://d2908q01vomqb2.cloudfront.net/9109c85a45b703f87f1413a405549a2cea9ab556/2026/05/28/May2026.png",
+    "generatedAt": "2026-12-26T17:03:00.981Z",
+    "sha256": "36d51bfc581f9da15de044ccad1c190e5863301c1042b4c48faf8d064d0fc245"
   },
-  "live-fazt-git-checkout-b-empiezo-de-cero-el-camino-web-arranca-aqui": {
-    "src": "/certification-covers-v1/live-fazt-git-checkout-b-empiezo-de-cero-el-camino-web-arranca-aqui.webp",
-    "source": "Captura de la fuente oficial",
-    "sourceUrl": "https://fazt.dev/javascript",
-    "generatedAt": "2026-12-25T17:59:14.761Z",
-    "sha256": "ccab741e579895a3292a59cfebc5a3ba3a9079160279383226edd839831cf2e2"
+  "community-aws-aws-serverless-demonstrated": {
+    "src": "/certification-covers-v1/community-aws-aws-serverless-demonstrated.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://d2908q01vomqb2.cloudfront.net/9109c85a45b703f87f1413a405549a2cea9ab556/2026/04/23/TC_Blog-Images_microcredentails.png",
+    "generatedAt": "2026-12-26T17:03:02.556Z",
+    "sha256": "03b5ace6ac3e0f9d01a5c92fd761ac5652ae8b69c79d1ae13aab28daf7d280c6"
+  },
+  "community-aws-aws-restart": {
+    "src": "/certification-covers-v1/community-aws-aws-restart.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/training/approved/images/academy/AWS_PhotoLibrary_People-613.8ceba5c78a6765ea384eabd4958816e4472f8232.jpg",
+    "generatedAt": "2026-12-26T17:03:03.680Z",
+    "sha256": "2da587a72c3c822c9692456b4eb2815a2b37308efd81d1e63d114a75a267d8b4"
+  },
+  "community-hubspot-academy-courses-lessons-hubspot-academy": {
+    "src": "/certification-covers-v1/community-hubspot-academy-courses-lessons-hubspot-academy.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://static.hsappstatic.net/academy-public-ui/static-1.13243/images/default-share-image.png",
+    "generatedAt": "2026-12-26T17:03:03.685Z",
+    "sha256": "f74bdea5a671c061c74de9e84622227662cb0e88afa31efaf409cebc23d5d51e"
   },
   "google-developer-badges": {
     "src": "/certification-covers-v1/google-developer-badges.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://developers.google.com/profile/badges?hl=es-419",
-    "generatedAt": "2026-12-25T17:59:14.814Z",
-    "sha256": "2f9fcab606c3e5964499511e7f53061e0a19aedbfbf442234932c48547b39271"
+    "generatedAt": "2026-12-26T17:03:06.401Z",
+    "sha256": "fd6163e942906ed2ec498c83fe995b0dff7d37c44f41e2292b438a5ee15baf80"
+  },
+  "community-hubspot-academy-service-hub-software-certification": {
+    "src": "/certification-covers-v1/community-hubspot-academy-service-hub-software-certification.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://137828.fs1.hubspotusercontent-na1.net/hubfs/137828/migrated-thumbnails-from-s3/track-97-en-16_9-1647381356416.png",
+    "generatedAt": "2026-12-26T17:03:06.602Z",
+    "sha256": "05b43490fb58ca81d49f65ae0f0aaf61e8190b0ec9782a7b6b474298f1dbd05f"
+  },
+  "community-ibm-skillsbuild-customer-engagement-fundamentals": {
+    "src": "/certification-covers-v1/community-ibm-skillsbuild-customer-engagement-fundamentals.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://skillsbuild.org/api/social-image/2026/07/CourseCatalog_FB_LinkedIn.v3.jpg",
+    "generatedAt": "2026-12-26T17:03:06.677Z",
+    "sha256": "facc9b35acd39307ecfed97e01fe0f59e66aea6ff36dfe4bb23fd030b78e70f0"
+  },
+  "live-fazt-git-checkout-b-empiezo-de-cero-el-camino-web-arranca-aqui": {
+    "src": "/certification-covers-v1/live-fazt-git-checkout-b-empiezo-de-cero-el-camino-web-arranca-aqui.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://fazt.dev/javascript",
+    "generatedAt": "2026-12-26T17:03:09.139Z",
+    "sha256": "ccab741e579895a3292a59cfebc5a3ba3a9079160279383226edd839831cf2e2"
   },
   "live-fazt-ia-anthropic-frena-a-claude-y-meta-destruye-libros-noticias-de-la-semana-tutorial-ia": {
     "src": "/certification-covers-v1/live-fazt-ia-anthropic-frena-a-claude-y-meta-destruye-libros-noticias-de-la-semana-tutorial-ia.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://api.fazt.dev/og/content/6b254c7f2bc3daa78ec921e8.jpg?v=thumbnail-c218c864-ef3d-4a0d-ae1d-c09f3a1fde6a.webp",
-    "generatedAt": "2026-12-25T17:59:16.219Z",
+    "generatedAt": "2026-12-26T17:03:09.323Z",
     "sha256": "ddd36f146a726fc357eca10ab88003268052412121f69ac074c8ae151d522ad4"
+  },
+  "holamundo-open-content": {
+    "src": "/certification-covers-v1/holamundo-open-content.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://yt3.googleusercontent.com/mNbmN9qWmMpQ-XN37IejdhwF5rn2-WD6fjRY8ZKcYUFer6F5Y-2vQTCDs3HpCHmOBtpeeWgu6g=s900-c-k-c0x00ffffff-no-rj",
+    "generatedAt": "2026-12-26T17:03:09.773Z",
+    "sha256": "f5dc990dcc07a8e8066cce2341e0ae0d5be3a756c1254a5f3088563876fa99d2"
   },
   "live-fazt-ia-claude-opus-5-6-es-el-n-1-y-la-gente-esta-cancelando-suscripciones-tutorial-ia": {
     "src": "/certification-covers-v1/live-fazt-ia-claude-opus-5-6-es-el-n-1-y-la-gente-esta-cancelando-suscripciones-tutorial-ia.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://api.fazt.dev/og/content/6b2af2407ac0a6b7081074b9.jpg?v=thumbnail-5c35d054-c900-4948-a634-18d821de0e4b.webp",
-    "generatedAt": "2026-12-25T17:59:17.213Z",
+    "generatedAt": "2026-12-26T17:03:11.602Z",
     "sha256": "2a2496898c36d03ffeeaa18d1fc0480a7f80c41c490585937d76122483bfbb5c"
   },
   "live-fazt-ia-la-ia-esta-resolviendo-las-matematicas-mas-dificiles-del-mundo-y-la-nsa-quiere-controlarlo-tutorial-ia": {
     "src": "/certification-covers-v1/live-fazt-ia-la-ia-esta-resolviendo-las-matematicas-mas-dificiles-del-mundo-y-la-nsa-quiere-controla.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://api.fazt.dev/og/content/6b181ec71215cbcedd604de6.jpg?v=thumbnail-31e2f377-c941-4e6e-a32d-4301be4ec56d.webp",
-    "generatedAt": "2026-12-25T17:59:17.511Z",
+    "generatedAt": "2026-12-26T17:03:11.955Z",
     "sha256": "1542d490b27dd0639417c09281fcaa898533ef19eea474f5046c879e58a76ba9"
   },
   "live-fazt-ver-el-catalogo-gratis": {
     "src": "/certification-covers-v1/live-fazt-ver-el-catalogo-gratis.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://fazt.dev/contenido",
-    "generatedAt": "2026-12-25T17:59:18.942Z",
-    "sha256": "e87baee385c5187d1b6c4098d69e6e27f091f19f9cecc56be81402c2f3de1e8a"
+    "generatedAt": "2026-12-26T17:03:12.601Z",
+    "sha256": "4b3fd0e8e3d346a5651c8227ff22af798ea420e08a68bbc433ef4e6932f5d198"
   },
   "live-fazt-ver-la-ruta-de-ia": {
     "src": "/certification-covers-v1/live-fazt-ver-la-ruta-de-ia.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://fazt.dev/pro",
-    "generatedAt": "2026-12-25T17:59:19.288Z",
+    "generatedAt": "2026-12-26T17:03:13.522Z",
     "sha256": "e2578461033cb54f43d3f603fa0289cda2981af4c04cb24ce672954a942109f4"
   },
   "microsoft-applied-skills": {
     "src": "/certification-covers-v1/microsoft-applied-skills.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
-    "generatedAt": "2026-12-25T17:59:19.519Z",
+    "generatedAt": "2026-12-26T17:03:13.725Z",
     "sha256": "dcfb278f7c8f80e30b782ae3efe945b398bda35d07ef44b5d5fcc6eac975f098"
   },
   "fortinet-free-training": {
     "src": "/certification-covers-v1/fortinet-free-training.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://training.fortinet.com/",
-    "generatedAt": "2026-12-25T17:59:21.441Z",
+    "generatedAt": "2026-12-26T17:03:15.679Z",
     "sha256": "bc854536e0005f60c9046a15656d8b3c4e4c3df5808ead3b9897105eb5187930"
-  },
-  "github-skills-free": {
-    "src": "/certification-covers-v1/github-skills-free.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://github.githubassets.com/assets/github-mark-57519b92ca4e.png",
-    "generatedAt": "2026-12-25T17:59:21.724Z",
-    "sha256": "6f89b8a0ba357ff4e53a22b81042cc9666941e8fece6aa16a8099b7966c2b40b"
   },
   "mongodb-university-free": {
     "src": "/certification-covers-v1/mongodb-university-free.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://learn.mongodb.com/catalog?labels=%5B%22Free%2FPaid%22%5D&values=%5B%22Free%22%5D",
-    "generatedAt": "2026-12-25T17:59:22.148Z",
-    "sha256": "317ad84460a252e443c21b54bb2a66afa930a9a85897f223c35cff4a9b05ffe3"
+    "generatedAt": "2026-12-26T17:03:16.006Z",
+    "sha256": "d7a4697968a1cedc4ff7c9c9ee5c4d250c7670b7f4840ed569d8c87c55c58967"
   },
-  "meta-blueprint-free-learning": {
-    "src": "/certification-covers-v1/meta-blueprint-free-learning.webp",
+  "github-skills-free": {
+    "src": "/certification-covers-v1/github-skills-free.webp",
     "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://static.xx.fbcdn.net/mci_ab/public/cms/?ab_b=e&ab_page=CMS&ab_entry=567796658560493&version=1798088120&transcode_extension=webp",
-    "generatedAt": "2026-12-25T17:59:24.464Z",
-    "sha256": "f0993f44e11c268b6f73f3c93a729529589460785a53770b57354b2951670f86"
+    "sourceUrl": "https://github.githubassets.com/assets/github-mark-57519b92ca4e.png",
+    "generatedAt": "2026-12-26T17:03:16.090Z",
+    "sha256": "6f89b8a0ba357ff4e53a22b81042cc9666941e8fece6aa16a8099b7966c2b40b"
   },
   "sap-learning-free": {
     "src": "/certification-covers-v1/sap-learning-free.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:24.797Z",
+    "generatedAt": "2026-12-26T17:03:19.070Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
+  },
+  "meta-blueprint-free-learning": {
+    "src": "/certification-covers-v1/meta-blueprint-free-learning.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://static.xx.fbcdn.net/mci_ab/public/cms/?ab_b=e&ab_page=CMS&ab_entry=567796658560493&version=1798088120&transcode_extension=webp",
+    "generatedAt": "2026-12-26T17:03:19.645Z",
+    "sha256": "f0993f44e11c268b6f73f3c93a729529589460785a53770b57354b2951670f86"
   },
   "live-mongodb-certification": {
     "src": "/certification-covers-v1/live-mongodb-certification.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://learn.mongodb.com/pages/certification-program",
-    "generatedAt": "2026-12-25T17:59:28.106Z",
-    "sha256": "b32ca643e433719cf8126870f8eec41cf33b8ecc2c45d51fdf848c4bc860ec9c"
-  },
-  "live-mongodb-lab-zone": {
-    "src": "/certification-covers-v1/live-mongodb-lab-zone.webp",
-    "source": "Captura de la fuente oficial",
-    "sourceUrl": "https://learn.mongodb.com/pages/lab-zone",
-    "generatedAt": "2026-12-25T17:59:30.601Z",
-    "sha256": "66142b93c98011db4ab3f4efe41714f09138d4d4e4d9a7fec0c9383d6691d2b7"
-  },
-  "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb": {
-    "src": "/certification-covers-v1/live-mongodb-courses-and-certificationlearn-for-free-from-mongodb.webp",
-    "source": "Captura de la fuente oficial",
-    "sourceUrl": "https://learn.mongodb.com/",
-    "generatedAt": "2026-12-25T17:59:30.722Z",
-    "sha256": "11f43cd4564582b8656d5b2ca99b4b16b6aafb6ae0883335d5f4141e7171bf85"
+    "generatedAt": "2026-12-26T17:03:20.504Z",
+    "sha256": "7a8f345159baa4ba0621076305dd696d44344d7bb3ddba40dfd6a923cdc6ecb7"
   },
   "live-mongodb-list-of-self-paced-topics": {
     "src": "/certification-covers-v1/live-mongodb-list-of-self-paced-topics.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://learn.mongodb.com/self-paced-topics",
-    "generatedAt": "2026-12-25T17:59:31.286Z",
+    "generatedAt": "2026-12-26T17:03:24.040Z",
     "sha256": "cf12cc1743188d865eb00a2494435a178f0f9a4d697df763a95e8af1a640d728"
+  },
+  "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb": {
+    "src": "/certification-covers-v1/live-mongodb-courses-and-certificationlearn-for-free-from-mongodb.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://learn.mongodb.com/",
+    "generatedAt": "2026-12-26T17:03:24.716Z",
+    "sha256": "11f43cd4564582b8656d5b2ca99b4b16b6aafb6ae0883335d5f4141e7171bf85"
+  },
+  "live-mongodb-lab-zone": {
+    "src": "/certification-covers-v1/live-mongodb-lab-zone.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://learn.mongodb.com/pages/lab-zone",
+    "generatedAt": "2026-12-26T17:03:24.742Z",
+    "sha256": "a110fcbfd348f15cfab5a4ddae0c50b19b6a3f76781e637601bb288dfb2fb936"
   },
   "live-sap-artificial-intelligence-develop-practical-ai-skills-with-guided-learning-and-recognized-certifications": {
     "src": "/certification-covers-v1/live-sap-artificial-intelligence-develop-practical-ai-skills-with-guided-learning-and-recognized-cer.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
-    "generatedAt": "2026-12-25T17:59:33.817Z",
-    "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
-  },
-  "live-sap-claim-your-exam-voucher": {
-    "src": "/certification-covers-v1/live-sap-claim-your-exam-voucher.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
-    "generatedAt": "2026-12-25T17:59:35.183Z",
+    "generatedAt": "2026-12-26T17:03:27.476Z",
     "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
   },
   "live-sap-autonomous-enterprise-build-skills-for-ai-driven-transformations": {
     "src": "/certification-covers-v1/live-sap-autonomous-enterprise-build-skills-for-ai-driven-transformations.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
-    "generatedAt": "2026-12-25T17:59:35.318Z",
+    "generatedAt": "2026-12-26T17:03:27.644Z",
     "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
   },
-  "live-sap-dive-in": {
-    "src": "/certification-covers-v1/live-sap-dive-in.webp",
+  "live-sap-claim-your-exam-voucher": {
+    "src": "/certification-covers-v1/live-sap-claim-your-exam-voucher.webp",
     "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltdd497fd6b6725611/665705055f4bfb6fa3061da3/SAP-Learning-Socials_comprimida.png",
-    "generatedAt": "2026-12-25T17:59:36.423Z",
+    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
+    "generatedAt": "2026-12-26T17:03:27.807Z",
     "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
   },
   "live-sap-learning-journey-ai-driven-planning-with-sap-integrated-business-planning": {
     "src": "/certification-covers-v1/live-sap-learning-journey-ai-driven-planning-with-sap-integrated-business-planning.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:37.871Z",
+    "generatedAt": "2026-12-26T17:03:30.456Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
+  },
+  "live-sap-dive-in": {
+    "src": "/certification-covers-v1/live-sap-dive-in.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltdd497fd6b6725611/665705055f4bfb6fa3061da3/SAP-Learning-Socials_comprimida.png",
+    "generatedAt": "2026-12-26T17:03:30.551Z",
+    "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
   },
   "live-sap-learning-journey-discovering-ai-development-with-joule-studio": {
     "src": "/certification-covers-v1/live-sap-learning-journey-discovering-ai-development-with-joule-studio.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:38.275Z",
-    "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
-  },
-  "live-sap-learning-journey-exploring-the-autonomous-enterprise-for-professional-services": {
-    "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-autonomous-enterprise-for-professional-services.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:39.031Z",
+    "generatedAt": "2026-12-26T17:03:30.775Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close": {
     "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-accounting-and-financial-close.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:40.320Z",
+    "generatedAt": "2026-12-26T17:03:33.036Z",
+    "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
+  },
+  "live-sap-learning-journey-exploring-the-autonomous-enterprise-for-professional-services": {
+    "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-autonomous-enterprise-for-professional-services.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
+    "generatedAt": "2026-12-26T17:03:33.505Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-enterprise-performance-management": {
     "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-enterprise-performance-managem.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:40.738Z",
+    "generatedAt": "2026-12-26T17:03:33.789Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management": {
     "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-logistics-management.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:41.518Z",
+    "generatedAt": "2026-12-26T17:03:35.429Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-payables-and-receivables-management": {
     "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-payables-and-receivables-manag.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:42.714Z",
+    "generatedAt": "2026-12-26T17:03:36.115Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-management": {
     "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-sales-execution-and-order-mana.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:43.282Z",
+    "generatedAt": "2026-12-26T17:03:37.118Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-treasury-and-working-capital-management": {
     "src": "/certification-covers-v1/live-sap-learning-journey-exploring-the-sap-autonomous-enterprise-for-treasury-and-working-capital-m.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:44.194Z",
+    "generatedAt": "2026-12-26T17:03:38.207Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-implementing-manufacturing-operations-and-shopfloor-execution": {
     "src": "/certification-covers-v1/live-sap-learning-journey-implementing-manufacturing-operations-and-shopfloor-execution.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:45.266Z",
+    "generatedAt": "2026-12-26T17:03:38.979Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-implementing-sales-execution-and-order-management-in-the-sap-autonomous-enterprise": {
     "src": "/certification-covers-v1/live-sap-learning-journey-implementing-sales-execution-and-order-management-in-the-sap-autonomous-en.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:45.777Z",
+    "generatedAt": "2026-12-26T17:03:39.676Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-implementing-sap-green-token": {
     "src": "/certification-covers-v1/live-sap-learning-journey-implementing-sap-green-token.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:46.746Z",
+    "generatedAt": "2026-12-26T17:03:40.573Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-implementing-sap-risk-and-assurance-management-in-the-autonomous-enterprise": {
     "src": "/certification-covers-v1/live-sap-learning-journey-implementing-sap-risk-and-assurance-management-in-the-autonomous-enterpris.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:47.736Z",
+    "generatedAt": "2026-12-26T17:03:41.536Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-mastering-customer-conversations-about-billing-assistant": {
     "src": "/certification-covers-v1/live-sap-learning-journey-mastering-customer-conversations-about-billing-assistant.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:48.472Z",
+    "generatedAt": "2026-12-26T17:03:43.229Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-mastering-customer-conversations-about-supply-chain-planning-assistant": {
     "src": "/certification-covers-v1/live-sap-learning-journey-mastering-customer-conversations-about-supply-chain-planning-assistant.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:49.209Z",
-    "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
-  },
-  "live-sap-learning-journey-positioning-autonomous-marketing-and-engagement": {
-    "src": "/certification-covers-v1/live-sap-learning-journey-positioning-autonomous-marketing-and-engagement.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:51.044Z",
+    "generatedAt": "2026-12-26T17:03:43.385Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-positioning-autonomous-customer-experience-cx": {
     "src": "/certification-covers-v1/live-sap-learning-journey-positioning-autonomous-customer-experience-cx.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:51.626Z",
+    "generatedAt": "2026-12-26T17:03:44.105Z",
+    "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
+  },
+  "live-sap-learning-journey-positioning-autonomous-marketing-and-engagement": {
+    "src": "/certification-covers-v1/live-sap-learning-journey-positioning-autonomous-marketing-and-engagement.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
+    "generatedAt": "2026-12-26T17:03:45.598Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-positioning-autonomous-sales-and-revenue": {
     "src": "/certification-covers-v1/live-sap-learning-journey-positioning-autonomous-sales-and-revenue.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:52.080Z",
+    "generatedAt": "2026-12-26T17:03:46.168Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
   },
   "live-sap-learning-journey-positioning-autonomous-service": {
     "src": "/certification-covers-v1/live-sap-learning-journey-positioning-autonomous-service.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/bltd2a626e2a2f8c0d6/6a4f6a05c736a160fa6bf716/og_default_image.png",
-    "generatedAt": "2026-12-25T17:59:53.702Z",
+    "generatedAt": "2026-12-26T17:03:47.278Z",
     "sha256": "8fe0fe0ff6a8fab3f2ccbdba6400bac764c1be77be0d028a3a8eb1f639088b4a"
-  },
-  "live-sap-technology-platform-learn-integration-data-and-app-development-with-sap-btp": {
-    "src": "/certification-covers-v1/live-sap-technology-platform-learn-integration-data-and-app-development-with-sap-btp.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
-    "generatedAt": "2026-12-25T17:59:55.204Z",
-    "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
   },
   "live-sap-sap-business-data-cloud-gain-data-and-analytics-skills-for-modern-enterprises": {
     "src": "/certification-covers-v1/live-sap-sap-business-data-cloud-gain-data-and-analytics-skills-for-modern-enterprises.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
-    "generatedAt": "2026-12-25T17:59:55.327Z",
+    "generatedAt": "2026-12-26T17:03:49.007Z",
+    "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
+  },
+  "live-sap-technology-platform-learn-integration-data-and-app-development-with-sap-btp": {
+    "src": "/certification-covers-v1/live-sap-technology-platform-learn-integration-data-and-app-development-with-sap-btp.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://eu-images.contentstack.com/v3/assets/blt4e79a2501da5d16b/blt073f86ace7f61084/665705429418711205ca7f78/SAP-Learning-Socials_comprimida.png",
+    "generatedAt": "2026-12-26T17:03:49.138Z",
     "sha256": "b574015f34b2527b3b00b5a3259700cd3ce751169783181706fbb38c788f971c"
   },
   "aws-training-badges": {
     "src": "/certification-covers-v1/aws-training-badges.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/training/approved/images/456701ad-2b6a-4a5c-b1bb-4ca73e89a80b.9e84d1db4e896e0fc8f68cc8379ff55f312f6868.png",
-    "generatedAt": "2026-12-25T17:59:56.683Z",
+    "generatedAt": "2026-12-26T17:03:50.198Z",
     "sha256": "8ede08f226a93b5bcfa63907748533352463b67f5c60d73725873074ca8d2989"
   },
   "hackerrank-skillup-certify": {
     "src": "/certification-covers-v1/hackerrank-skillup-certify.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://www.hackerrank.com/skills-verification",
-    "generatedAt": "2026-12-25T17:59:56.919Z",
-    "sha256": "2f324deec6e63caa060253ca1d15ea83a6c290a617469d1dd32310ce65fb40b5"
+    "generatedAt": "2026-12-26T17:03:50.766Z",
+    "sha256": "5d66288906b156f4eaf75f5b31a9e3895ab48a5818f46550374223f3740fe48e"
   },
   "kaggle-learn-certificates": {
     "src": "/certification-covers-v1/kaggle-learn-certificates.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T17:59:57.794Z",
+    "generatedAt": "2026-12-26T17:03:51.730Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "microsoft-ai-agent-applied-skill": {
     "src": "/certification-covers-v1/microsoft-ai-agent-applied-skill.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
-    "generatedAt": "2026-12-25T17:59:58.994Z",
+    "generatedAt": "2026-12-26T17:03:52.096Z",
     "sha256": "dcfb278f7c8f80e30b782ae3efe945b398bda35d07ef44b5d5fcc6eac975f098"
   },
   "neo4j-graphacademy-certifications": {
     "src": "/certification-covers-v1/neo4j-graphacademy-certifications.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://graphacademy.neo4j.com/opengraph-image?07fcdf320c82c56b",
-    "generatedAt": "2026-12-25T17:59:59.083Z",
+    "generatedAt": "2026-12-26T17:03:53.080Z",
     "sha256": "ca700ba8142ac951e76c9410348fed7a4e5c0cb22e98fd7a37c43c980fef3e33"
   },
   "saylor-free-certificates": {
     "src": "/certification-covers-v1/saylor-free-certificates.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/default-1200x1200.png",
-    "generatedAt": "2026-12-25T17:59:59.763Z",
+    "generatedAt": "2026-12-26T17:03:53.703Z",
     "sha256": "21bfa7649bb827a209fa861afd925ee35a2e688310abc5c9b9564bd6399aeab5"
   },
   "microsoft-agents-foundry-applied-skill": {
     "src": "/certification-covers-v1/microsoft-agents-foundry-applied-skill.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
-    "generatedAt": "2026-12-25T18:00:00.953Z",
+    "generatedAt": "2026-12-26T17:03:54.124Z",
     "sha256": "dcfb278f7c8f80e30b782ae3efe945b398bda35d07ef44b5d5fcc6eac975f098"
-  },
-  "openlearn-digital-skills": {
-    "src": "/certification-covers-v1/openlearn-digital-skills.webp",
-    "source": "Captura de la fuente oficial",
-    "sourceUrl": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=105151",
-    "generatedAt": "2026-12-25T18:00:01.772Z",
-    "sha256": "315643234f6c00ecab6a96d5490ab5ee8f3153406871c23e5ce41e826a74f0a5"
   },
   "openlearn-catalog": {
     "src": "/certification-covers-v1/openlearn-catalog.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://www.open.edu/openlearn/",
-    "generatedAt": "2026-12-25T18:00:02.365Z",
-    "sha256": "85d5c6e89c18b207580a8e860b5d52b072a9a6921e30cb25eae2982aec606171"
+    "generatedAt": "2026-12-26T17:03:55.520Z",
+    "sha256": "ed762c01d1b9976a3a42efd76b3297eca50d5f8b35b61772102749ff1ec200a7"
+  },
+  "openlearn-digital-skills": {
+    "src": "/certification-covers-v1/openlearn-digital-skills.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=105151",
+    "generatedAt": "2026-12-26T17:03:55.798Z",
+    "sha256": "67c458f880690a7a89492190f0c4a76fd8c0d4a9e1c0eed334901097f2fb3594"
   },
   "live-kaggle-advanced-sql-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-take-yo": {
     "src": "/certification-covers-v1/live-kaggle-advanced-sql-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdate.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:03.756Z",
+    "generatedAt": "2026-12-26T17:03:56.974Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-data-cleaning-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-master": {
     "src": "/certification-covers-v1/live-kaggle-data-cleaning-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdat.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:04.429Z",
+    "generatedAt": "2026-12-26T17:03:58.075Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-geospatial-analysis-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-": {
     "src": "/certification-covers-v1/live-kaggle-geospatial-analysis-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:05.033Z",
+    "generatedAt": "2026-12-26T17:03:58.389Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-intro-to-ai-ethics-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-e": {
     "src": "/certification-covers-v1/live-kaggle-intro-to-ai-ethics-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-o.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:06.271Z",
+    "generatedAt": "2026-12-26T17:03:59.647Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-intro-to-machine-learning-learn-the-core-ideas-in-machine-learning-and-build-your-first-models": {
     "src": "/certification-covers-v1/live-kaggle-intro-to-machine-learning-learn-the-core-ideas-in-machine-learning-and-build-your-first-.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:07.098Z",
+    "generatedAt": "2026-12-26T17:04:00.651Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-intro-to-programming-get-started-with-python-if-you-have-no-coding-experience": {
     "src": "/certification-covers-v1/live-kaggle-intro-to-programming-get-started-with-python-if-you-have-no-coding-experience.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:07.744Z",
+    "generatedAt": "2026-12-26T17:04:00.889Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-intro-to-sql-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-learn-s": {
     "src": "/certification-covers-v1/live-kaggle-intro-to-sql-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdate.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:08.950Z",
+    "generatedAt": "2026-12-26T17:04:02.221Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-machine-learning-explainability-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-d": {
     "src": "/certification-covers-v1/live-kaggle-machine-learning-explainability-legacy-this-course-is-no-longer-maintained-and-may-have-.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:09.566Z",
+    "generatedAt": "2026-12-26T17:04:03.189Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-pandas-solve-short-hands-on-challenges-to-perfect-your-data-manipulation-skills": {
     "src": "/certification-covers-v1/live-kaggle-pandas-solve-short-hands-on-challenges-to-perfect-your-data-manipulation-skills.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:10.412Z",
+    "generatedAt": "2026-12-26T17:04:03.496Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-python-learn-the-most-important-language-for-data-science": {
     "src": "/certification-covers-v1/live-kaggle-python-learn-the-most-important-language-for-data-science.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:11.380Z",
+    "generatedAt": "2026-12-26T17:04:04.863Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-kaggle-time-series-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated-dependencies-apply-ma": {
     "src": "/certification-covers-v1/live-kaggle-time-series-legacy-this-course-is-no-longer-maintained-and-may-have-issues-with-outdated.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
-    "generatedAt": "2026-12-25T18:00:11.890Z",
+    "generatedAt": "2026-12-26T17:04:05.716Z",
     "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
   },
   "live-saylor-courses-programs": {
     "src": "/certification-covers-v1/live-saylor-courses-programs.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/default-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:13.273Z",
+    "generatedAt": "2026-12-26T17:04:06.389Z",
     "sha256": "21bfa7649bb827a209fa861afd925ee35a2e688310abc5c9b9564bd6399aeab5"
   },
   "live-saylor-cs101-introduction-to-programming-i": {
     "src": "/certification-covers-v1/live-saylor-cs101-introduction-to-programming-i.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS101-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:14.286Z",
-    "sha256": "6a79a1564ff25be8717548ca6a2e471d13701b703b9da72b363909c851161142"
+    "generatedAt": "2026-12-26T17:04:07.992Z",
+    "sha256": "c78efe1ff2c79f88fa39394b61c6f9edd6908da4528940f912320eec5489d076"
   },
   "live-saylor-cs102-introduction-to-programming-ii": {
     "src": "/certification-covers-v1/live-saylor-cs102-introduction-to-programming-ii.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS102-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:14.759Z",
-    "sha256": "a487f5f15d82ddc430dd2525b0799ab37d5d8400b39fbb938e579c43f3495579"
+    "generatedAt": "2026-12-26T17:04:08.754Z",
+    "sha256": "54fb42f98a23da439eec06109007740cfa2028f0f82f3bb3364dfcdb930906ce"
   },
   "live-saylor-cs107-c-programming": {
     "src": "/certification-covers-v1/live-saylor-cs107-c-programming.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS107-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:16.306Z",
+    "generatedAt": "2026-12-26T17:04:09.019Z",
     "sha256": "9336d2b3cea852ae61b911bd89959be13efdf53131ec094f5209803851ca23e7"
   },
   "live-saylor-cs201-elementary-data-structures": {
     "src": "/certification-covers-v1/live-saylor-cs201-elementary-data-structures.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS201-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:17.201Z",
+    "generatedAt": "2026-12-26T17:04:11.009Z",
     "sha256": "ba8328a9a5689ec13d48af415399ce807698f537d2e1e27afcb89d91dd4980ff"
   },
   "live-saylor-cs250-python-for-data-science": {
     "src": "/certification-covers-v1/live-saylor-cs250-python-for-data-science.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS250-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:17.483Z",
+    "generatedAt": "2026-12-26T17:04:11.470Z",
     "sha256": "1903a5434a0665e87e18ac976ed02dbc4595b4eee582ad5c4c6e17172f45949a"
   },
   "live-saylor-cs260-introduction-to-cryptography-and-network-security": {
     "src": "/certification-covers-v1/live-saylor-cs260-introduction-to-cryptography-and-network-security.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS260-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:19.184Z",
+    "generatedAt": "2026-12-26T17:04:12.047Z",
     "sha256": "d53bc2bf12b561886ec52fd3ba8aade6a74cb5b09eff6c4a597485fecb027ce9"
   },
   "live-saylor-cs301-computer-architecture": {
     "src": "/certification-covers-v1/live-saylor-cs301-computer-architecture.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS301-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:20.142Z",
+    "generatedAt": "2026-12-26T17:04:14.168Z",
     "sha256": "0bb118815b4e44ba8815664e3bad5b0b244508ff70bde2035532af0eb69eb2bd"
   },
   "live-saylor-cs302-software-engineering": {
     "src": "/certification-covers-v1/live-saylor-cs302-software-engineering.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS302-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:20.619Z",
+    "generatedAt": "2026-12-26T17:04:14.789Z",
     "sha256": "6cace6ae4822c8ea6f81251e2c11786ad784822cae40cea901b09002c80e6b7e"
   },
   "live-saylor-cs402-computer-communications-and-networks": {
     "src": "/certification-covers-v1/live-saylor-cs402-computer-communications-and-networks.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS402-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:22.266Z",
+    "generatedAt": "2026-12-26T17:04:15.021Z",
     "sha256": "6c659c1d211b96643bc0889282b9288aad8cbbeab7c38be7c80d282db0009e55"
   },
   "live-saylor-cs403-introduction-to-modern-database-systems": {
     "src": "/certification-covers-v1/live-saylor-cs403-introduction-to-modern-database-systems.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/CS403-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:23.027Z",
+    "generatedAt": "2026-12-26T17:04:17.230Z",
     "sha256": "98f93b640376f3a8e1f30512679eb33c96cfec5ac5fb289282577b733fe9d33c"
-  },
-  "live-saylor-cs406-information-security": {
-    "src": "/certification-covers-v1/live-saylor-cs406-information-security.webp",
-    "source": "Imagen oficial / Open Graph",
-    "sourceUrl": "https://resources.saylor.org/og/CS406-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:23.643Z",
-    "sha256": "9efd1f1e1d9f4c7380958db4f650d8bde3da9178c457671e50e0420255e6c1ea"
   },
   "live-saylor-degree-programs": {
     "src": "/certification-covers-v1/live-saylor-degree-programs.webp",
     "source": "Captura de la fuente oficial",
     "sourceUrl": "https://degrees.saylor.org/",
-    "generatedAt": "2026-12-25T18:00:24.794Z",
+    "generatedAt": "2026-12-26T17:04:17.742Z",
     "sha256": "6b5ce78aae185498b483fe45f12523c7c1b0956b9430d8f0a4024d8d195b8fb0"
+  },
+  "live-saylor-cs406-information-security": {
+    "src": "/certification-covers-v1/live-saylor-cs406-information-security.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://resources.saylor.org/og/CS406-1200x1200.png",
+    "generatedAt": "2026-12-26T17:04:17.820Z",
+    "sha256": "9efd1f1e1d9f4c7380958db4f650d8bde3da9178c457671e50e0420255e6c1ea"
   },
   "live-saylor-policies": {
     "src": "/certification-covers-v1/live-saylor-policies.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/default-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:25.320Z",
+    "generatedAt": "2026-12-26T17:04:19.594Z",
     "sha256": "21bfa7649bb827a209fa861afd925ee35a2e688310abc5c9b9564bd6399aeab5"
   },
   "live-saylor-specialization-programs": {
     "src": "/certification-covers-v1/live-saylor-specialization-programs.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/default-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:26.156Z",
+    "generatedAt": "2026-12-26T17:04:20.710Z",
     "sha256": "21bfa7649bb827a209fa861afd925ee35a2e688310abc5c9b9564bd6399aeab5"
-  },
-  "gitlab-university-free": {
-    "src": "/certification-covers-v1/gitlab-university-free.webp",
-    "source": "Captura de la fuente oficial",
-    "sourceUrl": "https://university.gitlab.com/",
-    "generatedAt": "2026-12-25T18:00:27.951Z",
-    "sha256": "b2a350269655074648379272a66aa0eda893c6bbc98901a8a983d4fb4d993f81"
   },
   "live-saylor-verify-certificate": {
     "src": "/certification-covers-v1/live-saylor-verify-certificate.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://resources.saylor.org/og/General%20Information-1200x1200.png",
-    "generatedAt": "2026-12-25T18:00:27.963Z",
+    "generatedAt": "2026-12-26T17:04:21.084Z",
     "sha256": "04fa3978ed32eb2c4eed984f179afb570b6155af62ef1efe61ad34886d636378"
+  },
+  "community-atlassian-university-learning-atlassian-community": {
+    "src": "/certification-covers-v1/community-atlassian-university-learning-atlassian-community.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://community.atlassian.com/learning",
+    "generatedAt": "2026-12-26T17:04:22.773Z",
+    "sha256": "98a3fa39761e6b2d6bdb5769a049e2bdbdf07515784d7047216ffaf4b0f0e71f"
+  },
+  "community-cognitive-class-big-data-foundations-level-1": {
+    "src": "/certification-covers-v1/community-cognitive-class-big-data-foundations-level-1.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/what-is-big-data",
+    "generatedAt": "2026-12-26T17:04:24.366Z",
+    "sha256": "181136ca13f68fcb75239b1e84279ec3dbb2754896529ffd2b3a06afccec2bdb"
+  },
+  "community-cognitive-class-building-robots-with-tjbot": {
+    "src": "/certification-covers-v1/community-cognitive-class-building-robots-with-tjbot.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/build-robots-with-tjbot",
+    "generatedAt": "2026-12-26T17:04:24.689Z",
+    "sha256": "618880a7eaa74451994cdbdab281ac14488bcff75ab14e2fe5daec1fa097de3b"
+  },
+  "community-cognitive-class-containers-k8s-and-istio-on-ibm-cloud": {
+    "src": "/certification-covers-v1/community-cognitive-class-containers-k8s-and-istio-on-ibm-cloud.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/learn/containers-k8s-and-istio-on-ibm-cloud",
+    "generatedAt": "2026-12-26T17:04:27.086Z",
+    "sha256": "f10aaedb9235e5d5b1708c386d3fb3633e13ede1409858fc564c5597e63e6fa8"
+  },
+  "community-cognitive-class-data-science-101": {
+    "src": "/certification-covers-v1/community-cognitive-class-data-science-101.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/data-science-101",
+    "generatedAt": "2026-12-26T17:04:28.540Z",
+    "sha256": "155a282f4f23cc3e2070e9e3a16c03f522694b64b5d3884e8cc7c0c28676a1f5"
+  },
+  "community-cognitive-class-data-analysis-with-python": {
+    "src": "/certification-covers-v1/community-cognitive-class-data-analysis-with-python.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/data-analysis-python",
+    "generatedAt": "2026-12-26T17:04:28.549Z",
+    "sha256": "1de93b9cad6ae60908252c60dd40f55aa416b2777bbb35281cac6c09a7d46947"
+  },
+  "community-cognitive-class-data-science-methodologies": {
+    "src": "/certification-covers-v1/community-cognitive-class-data-science-methodologies.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/data-science-methodology-2",
+    "generatedAt": "2026-12-26T17:04:30.271Z",
+    "sha256": "0ba2a41614d2a97d03bf67656079aabddb07e49404d1486a66a3803d9e5eba9b"
+  },
+  "community-cognitive-class-data-science-tools": {
+    "src": "/certification-covers-v1/community-cognitive-class-data-science-tools.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/data-science-hands-open-source-tools-2",
+    "generatedAt": "2026-12-26T17:04:32.019Z",
+    "sha256": "798bfd2e2e2095c4e63223446727b3975ad45a52ae516c213e894888d1c21b56"
+  },
+  "community-cognitive-class-data-visualization-with-r": {
+    "src": "/certification-covers-v1/community-cognitive-class-data-visualization-with-r.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/data-visualization-with-r",
+    "generatedAt": "2026-12-26T17:04:32.020Z",
+    "sha256": "a32a5f47e8544c6db980889ba0798827854bc28c321d2de0aac267344f5cef24"
+  },
+  "community-cognitive-class-deep-learning-fundamentals": {
+    "src": "/certification-covers-v1/community-cognitive-class-deep-learning-fundamentals.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://courses.cognitiveclass.ai/asset-v1:DeepLearning.TV+ML0115EN+v2.0+type@asset+block@Logo.png",
+    "generatedAt": "2026-12-26T17:04:32.914Z",
+    "sha256": "d4d99530bb12827ce85b03bd45f85d9cfba5410850b49f0a309f9ef5bcc2f33a"
+  },
+  "community-cognitive-class-docker-essentials": {
+    "src": "/certification-covers-v1/community-cognitive-class-docker-essentials.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/docker-essentials",
+    "generatedAt": "2026-12-26T17:04:34.956Z",
+    "sha256": "9fadeccefe464821c6cf4a6af2e5f1fb6e4be4f5e63468b34dbfee7ca6a7d272"
+  },
+  "community-cognitive-class-how-to-build-chatbots": {
+    "src": "/certification-covers-v1/community-cognitive-class-how-to-build-chatbots.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/chatbot-course",
+    "generatedAt": "2026-12-26T17:04:36.198Z",
+    "sha256": "2fc352dc964d1bbc468e735f9b9834e6f5061c789a35be838a90d02e0d5c4e47"
+  },
+  "community-cognitive-class-hadoop-foundations-level-1": {
+    "src": "/certification-covers-v1/community-cognitive-class-hadoop-foundations-level-1.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses",
+    "generatedAt": "2026-12-26T17:04:36.308Z",
+    "sha256": "1b2888ddc858f2dd0c396cdab664f0a62617d67b609734e6a240f35c9b945fd4"
+  },
+  "community-cognitive-class-introduction-to-containers-kubernetes-and-openshift": {
+    "src": "/certification-covers-v1/community-cognitive-class-introduction-to-containers-kubernetes-and-openshift.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/kubernetes-course",
+    "generatedAt": "2026-12-26T17:04:38.250Z",
+    "sha256": "77049525b59ef8a7a9c80d2e834c236613206dcf22fb2ba7149f893bbe32ea29"
+  },
+  "community-cognitive-class-machine-learning-with-python": {
+    "src": "/certification-covers-v1/community-cognitive-class-machine-learning-with-python.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/machine-learning-with-python",
+    "generatedAt": "2026-12-26T17:04:39.246Z",
+    "sha256": "ed76ab641db05845079d2a309a4110b46c463b6546100a47e015662872696ced"
+  },
+  "community-cognitive-class-python-for-data-science": {
+    "src": "/certification-covers-v1/community-cognitive-class-python-for-data-science.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/python-for-data-science",
+    "generatedAt": "2026-12-26T17:04:40.047Z",
+    "sha256": "c46766a90a7b795e3bc95d8f13acd5454dc739aa68999e3182bafb4fa5a30c52"
+  },
+  "community-cognitive-class-r-101": {
+    "src": "/certification-covers-v1/community-cognitive-class-r-101.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/r-101",
+    "generatedAt": "2026-12-26T17:04:41.407Z",
+    "sha256": "68c0cefb534585fb25496913826a6ec39ae7db2f77b30b0993c4adcc14377a41"
+  },
+  "community-cognitive-class-spark-fundamentals-i": {
+    "src": "/certification-covers-v1/community-cognitive-class-spark-fundamentals-i.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/what-is-spark",
+    "generatedAt": "2026-12-26T17:04:42.484Z",
+    "sha256": "8c25652fa498a21624b00b182d040d11b80500a320993207a7edf4acd7b64c59"
+  },
+  "community-cognitive-class-statistics-101": {
+    "src": "/certification-covers-v1/community-cognitive-class-statistics-101.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/statistics-101",
+    "generatedAt": "2026-12-26T17:04:43.036Z",
+    "sha256": "4ec7f69a663210bf358ccfc625db792643cf1a0dee0b313c41f6594a8ad20ba6"
+  },
+  "community-freecodecamp-foundational-c-with-microsoft": {
+    "src": "/certification-covers-v1/community-freecodecamp-foundational-c-with-microsoft.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png",
+    "generatedAt": "2026-12-26T17:04:44.665Z",
+    "sha256": "1bce054a9652c6b79bc4bff41df0e2d7a6cd6ffaba49be5be549847120cdfdeb"
+  },
+  "community-cognitive-class-using-r-with-databases": {
+    "src": "/certification-covers-v1/community-cognitive-class-using-r-with-databases.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://cognitiveclass.ai/courses/using-r-with-databases",
+    "generatedAt": "2026-12-26T17:04:44.757Z",
+    "sha256": "aa07e2165b4be2a3246dedf6d745c6ed211a482d4730fe028b03d7d80df1b6af"
+  },
+  "community-freecodecamp-learn-to-code-for-free-coding-courses-certifications-freecodecamp": {
+    "src": "/certification-covers-v1/community-freecodecamp-learn-to-code-for-free-coding-courses-certifications-freecodecamp.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png",
+    "generatedAt": "2026-12-26T17:04:44.964Z",
+    "sha256": "1bce054a9652c6b79bc4bff41df0e2d7a6cd6ffaba49be5be549847120cdfdeb"
+  },
+  "community-hp-life-agile-project-management": {
+    "src": "/certification-covers-v1/community-hp-life-agile-project-management.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/kaCr1VnN3l_M1oJdUfJe-GUkIey7FM6BjwlOODs-Gb4.png",
+    "generatedAt": "2026-12-26T17:04:47.558Z",
+    "sha256": "9d851611c88c2aa53d3efda5169429928805e8b95d3cdc5e5ad0230b2d7675e5"
+  },
+  "community-hp-life-ai-for-beginners": {
+    "src": "/certification-covers-v1/community-hp-life-ai-for-beginners.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/KxMOKIsviVpQjBMsqG6qZFmbHvpZO6kJCYF8sCYR2jA.png",
+    "generatedAt": "2026-12-26T17:04:47.751Z",
+    "sha256": "5af86d3c3f5a5a5cba54eea44a474d773854d1e5bbd0be287c5c540b333e85fc"
+  },
+  "community-github-github-foundations": {
+    "src": "/certification-covers-v1/community-github-github-foundations.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://blobaccountproduction.blob.core.windows.net/educationwebblobstorage/e8nsfu8ns7kfay3811ezvzhm7tbh?sp=r&se=2026-12-26T17%3A09%3A44Z&skoid=e82db02b-b917-4f57-8ce4-98b90d2cd8f2&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T14%3A17%3A58Z&ske=2026-12-26T21%3A17%3A58Z&sks=b&skv=2024-05-04&sv=2024-05-04&sr=b&rscd=inline%3B+filename%3D%22GitHub+Foundations+Badge.png%22%3B+filename*%3DUTF-8%27%27GitHub%2520Foundations%2520Badge.png&rsct=image%2Fpng&sig=RV5CxJTzTE78cGJETxWbmP8hxcKGjlBgZfRu40j7Hvg%3D",
+    "generatedAt": "2026-12-26T17:04:47.985Z",
+    "sha256": "093e00a8cfc1d9b0166348fefede41d9326d200e8888b3a16a04279e8cfa7e4c"
+  },
+  "community-hp-life-ai-for-business-professionals": {
+    "src": "/certification-covers-v1/community-hp-life-ai-for-business-professionals.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/QFpPfYsgNBidLriVG2lyMTCzNLCN32QS3HgzU6SPFAA.png",
+    "generatedAt": "2026-12-26T17:04:50.000Z",
+    "sha256": "285d4d831777b8b4a1b4dcf8305991c5482153614b7d512ad9893fc177408ef4"
+  },
+  "community-hp-life-basics-of-finance": {
+    "src": "/certification-covers-v1/community-hp-life-basics-of-finance.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/yg7t95iCorh4eYXGwI6B2GY50zkcII_TcH5ieYQuxVU.png",
+    "generatedAt": "2026-12-26T17:04:50.214Z",
+    "sha256": "e9a13011de133caf604478194ba3bf5c0c8177cfdc46057af78746d330b1d024"
+  },
+  "community-hp-life-business-email": {
+    "src": "/certification-covers-v1/community-hp-life-business-email.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/wN1Q_JDSgb8DB0z5vKGFFjOljwcS8nexNOT-Lv1NYgk.png",
+    "generatedAt": "2026-12-26T17:04:50.425Z",
+    "sha256": "c8e2b0c3e2537327b95976cbe4951c32521131477fdbccbec3a72079e8798684"
+  },
+  "community-hp-life-cash-flow": {
+    "src": "/certification-covers-v1/community-hp-life-cash-flow.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/81LC21oPt7zBvZfXQnhdqzVT8kPgumQf-qO0tUavTE0.png",
+    "generatedAt": "2026-12-26T17:04:52.415Z",
+    "sha256": "5b3844cf584d15e9609c6c82d33edbc9131fb0f3af401860a6533f92a057f036"
+  },
+  "community-hp-life-circular-economy": {
+    "src": "/certification-covers-v1/community-hp-life-circular-economy.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/QBj9yYzO0BnTJm6eBASf191ETWRpLZKZQuxVcfHqDc0.png",
+    "generatedAt": "2026-12-26T17:04:52.617Z",
+    "sha256": "ac432c0df8c58bf00b3dfc4584bbdcf913626aedeaf077b1e2e51e11adea6306"
+  },
+  "community-hp-life-customer-experience-cx-for-business-success": {
+    "src": "/certification-covers-v1/community-hp-life-customer-experience-cx-for-business-success.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/LDOOzxZuuQkhZJSUo3pCKKUQEI_Xx6ib9xWygewbCaA.png",
+    "generatedAt": "2026-12-26T17:04:52.859Z",
+    "sha256": "20d8518427ef54d83f4344d18311f35b9712f3ad197d19b0deed90920b13d425"
+  },
+  "community-hp-life-customer-relationship-management": {
+    "src": "/certification-covers-v1/community-hp-life-customer-relationship-management.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/nkG-9FSaH274SkZUnmNzd6LnHcg_bydh7uoruAkf-do.png",
+    "generatedAt": "2026-12-26T17:04:54.894Z",
+    "sha256": "0817e8f996b1e596c16e6923977e071044501ed793cbcf5bb0645b909c9c6f97"
+  },
+  "community-hp-life-data-science-analytics": {
+    "src": "/certification-covers-v1/community-hp-life-data-science-analytics.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/LwFJLHKxG9NRHj1kFRJwXoJVAXiELPVBnmiZUok4vCo.png",
+    "generatedAt": "2026-12-26T17:04:55.055Z",
+    "sha256": "91e51fab3dda9efa3331bafc039f99c39b93550d8471da9f14f4dc0072026082"
+  },
+  "community-hp-life-effective-business-websites": {
+    "src": "/certification-covers-v1/community-hp-life-effective-business-websites.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/u0VRJjWbF_tGaIb1ulJH1hFN25_4X2oxojylonAcgzA.png",
+    "generatedAt": "2026-12-26T17:04:55.314Z",
+    "sha256": "175d996fd16c43f762e932f70ea376c915a2f866e2f059f3005ac8a62f664dd8"
+  },
+  "community-hp-life-effective-leadership": {
+    "src": "/certification-covers-v1/community-hp-life-effective-leadership.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/breuY_bDh-_dBp3xWzjlvgJkf-rllx1QyfzR1GB8aY8.png",
+    "generatedAt": "2026-12-26T17:04:57.283Z",
+    "sha256": "767b51dfe6f405a1d0463355d94795a7dbf1b377c7c81bd0ee7bdf5c9afdf78b"
+  },
+  "community-hp-life-effective-presentations": {
+    "src": "/certification-covers-v1/community-hp-life-effective-presentations.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/zeJQiKCEQQx5d1CG3jEF7-KFPkVrLHVauqJhgYLrJys.png",
+    "generatedAt": "2026-12-26T17:04:57.459Z",
+    "sha256": "bc18a1ae154dd6c159507c1ea3731d6d86c81537c699df5f8e7290b5922d9eeb"
+  },
+  "community-hp-life-growth-engine-for-your-business": {
+    "src": "/certification-covers-v1/community-hp-life-growth-engine-for-your-business.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/fdmncSP6pJeVrwJytAwbaZtR2_oOQjaVKJa0exXj5BM.png",
+    "generatedAt": "2026-12-26T17:04:57.738Z",
+    "sha256": "f61d74e33933b8586c943a3bb4405c5efe45dc96da13a48e608f86d1a0a331be"
+  },
+  "community-hp-life-introduction-to-cybersecurity-awareness": {
+    "src": "/certification-covers-v1/community-hp-life-introduction-to-cybersecurity-awareness.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/HzZVtnqmFCfLWfJTId-bABHsz5_kDMbGinyPF8wZs44.png",
+    "generatedAt": "2026-12-26T17:04:59.758Z",
+    "sha256": "534b73d9b04399d55422b061589984f06085a762ef16526a9b2ad7aaaf2f9f7f"
+  },
+  "community-hp-life-introduction-to-digital-business-skills": {
+    "src": "/certification-covers-v1/community-hp-life-introduction-to-digital-business-skills.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/RgTXVRbyKXnW4ua6jxyhdDMsgQOvQnFU2tQS2SSgqQk.png",
+    "generatedAt": "2026-12-26T17:04:59.850Z",
+    "sha256": "7911e7e84f029bdab1a08bd55ba4cfe2cb1aeec4dfdfe2fa469be7edc8c1fa29"
+  },
+  "community-hp-life-professional-networking-for-career-growth": {
+    "src": "/certification-covers-v1/community-hp-life-professional-networking-for-career-growth.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/16HvIfqId7fk5me6U_zcftNQlRgPb1CwNEj2M3z9nqY.png",
+    "generatedAt": "2026-12-26T17:05:00.171Z",
+    "sha256": "b6d41a2c3e674a63b06632fdb8b02781bfb150c505beda7d80baa9a68fe13579"
+  },
+  "community-hp-life-profit-and-loss": {
+    "src": "/certification-covers-v1/community-hp-life-profit-and-loss.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/sNskjKyG79MmYNeT1xzJjni-OzGceg3RxpDJzqpB80Y.png",
+    "generatedAt": "2026-12-26T17:05:02.161Z",
+    "sha256": "8d9ca96602688fcc9812dd3f139d512af23de36a39f043f5708352e157acbc20"
+  },
+  "community-hp-life-resume-writing-and-job-interviewing": {
+    "src": "/certification-covers-v1/community-hp-life-resume-writing-and-job-interviewing.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/_EVXQ-fJEckSkAQjbuePmR0vIMQATeQ2hd5oPp2Fblg.png",
+    "generatedAt": "2026-12-26T17:05:02.283Z",
+    "sha256": "d510b567512553863bae94e8cfd378665945c2b6b95355404c8278278f78df11"
+  },
+  "community-hp-life-selling-online": {
+    "src": "/certification-covers-v1/community-hp-life-selling-online.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/1xLSdCB1wtnS3m0qFhP9NkcoRxMh9WryWHvWDdfi_0I.png",
+    "generatedAt": "2026-12-26T17:05:02.620Z",
+    "sha256": "49fdef304202faf78494b37a293c35ec99f0191b8d6a51e1ae500af4d65532ab"
+  },
+  "community-hp-life-social-entrepreneurship": {
+    "src": "/certification-covers-v1/community-hp-life-social-entrepreneurship.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/2Mn-bAIHp1YsuSt0_BEeqN1mGZBYOS2LTGYuF85Aq_8.png",
+    "generatedAt": "2026-12-26T17:05:04.622Z",
+    "sha256": "d39d614bd9003b78afe57f5b3d4e1418768ed3afe425361154c3a35d2dcdd257"
+  },
+  "community-hp-life-unique-value-proposition": {
+    "src": "/certification-covers-v1/community-hp-life-unique-value-proposition.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/xoCjCfd_WXn28oLx_no1kMEp1WVkHG0CULtR3qaJ6xo.png",
+    "generatedAt": "2026-12-26T17:05:05.121Z",
+    "sha256": "56b6767586fa83cdaa03b5e0c4ca175c845ba11d895b703324ad89ac18eb46c4"
+  },
+  "community-hp-life-starting-a-small-business": {
+    "src": "/certification-covers-v1/community-hp-life-starting-a-small-business.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/ZRxK286ZgFtjFdOJMDgfBWuxLilMvGT73uhVcMokCls.png",
+    "generatedAt": "2026-12-26T17:05:05.201Z",
+    "sha256": "cf4354faa7e68a2415efe65c2d1eeca226b9fb816d951ea769a9b62755c33f57"
+  },
+  "community-hp-life-your-target-audience": {
+    "src": "/certification-covers-v1/community-hp-life-your-target-audience.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://hplife.blob.core.windows.net/learning/images/vZGHXGip5fohtWtSV5lyZu9-1trrX5EX5257_eGlrKM.png",
+    "generatedAt": "2026-12-26T17:05:07.320Z",
+    "sha256": "a1a1cb6b3830217ed7c8cff441b69cf1e09d3529de7c34d6cc73f0024b2b48d8"
+  },
+  "community-kaggle-data-visualization": {
+    "src": "/certification-covers-v1/community-kaggle-data-visualization.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
+    "generatedAt": "2026-12-26T17:05:07.745Z",
+    "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
+  },
+  "community-kaggle-feature-engineering": {
+    "src": "/certification-covers-v1/community-kaggle-feature-engineering.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
+    "generatedAt": "2026-12-26T17:05:07.972Z",
+    "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
+  },
+  "community-kaggle-intermediate-machine-learning": {
+    "src": "/certification-covers-v1/community-kaggle-intermediate-machine-learning.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
+    "generatedAt": "2026-12-26T17:05:09.686Z",
+    "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
+  },
+  "community-kaggle-intro-to-game-ai-and-reinforcement-learning": {
+    "src": "/certification-covers-v1/community-kaggle-intro-to-game-ai-and-reinforcement-learning.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
+    "generatedAt": "2026-12-26T17:05:10.250Z",
+    "sha256": "3671f1e5748cc1096f119ac475d1af0387c4a981ca608c5c71f88d7810b1ff1e"
+  },
+  "community-knime-basic-proficiency-in-knime-analytics-platform-l1": {
+    "src": "/certification-covers-v1/community-knime-basic-proficiency-in-knime-analytics-platform-l1.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://www.knime.com/og-default.png",
+    "generatedAt": "2026-12-26T17:05:10.901Z",
+    "sha256": "c6fd178591bd0b71eaba912860bf57517c25936e6e333b35ac1b4130bbec2094"
+  },
+  "community-saylor-university-bitcoin-for-developers": {
+    "src": "/certification-covers-v1/community-saylor-university-bitcoin-for-developers.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://resources.saylor.org/og/CS120-1200x1200.png",
+    "generatedAt": "2026-12-26T17:05:12.899Z",
+    "sha256": "ee86802dbe6a2ac25a615c89ef54f00b5aef9d754ab04a0c56e47e79fb93b572"
+  },
+  "community-neo4j-graphacademy-neo4j-generative-ai-certification": {
+    "src": "/certification-covers-v1/community-neo4j-graphacademy-neo4j-generative-ai-certification.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://graphacademy.neo4j.com/certifications/genai-certification/banner",
+    "generatedAt": "2026-12-26T17:05:13.211Z",
+    "sha256": "36e22683eda6226e69cf8baeba7ed65b713d491d9f8cd68b6cf72343fa72dccf"
+  },
+  "community-saylor-university-cs202-discrete-structures": {
+    "src": "/certification-covers-v1/community-saylor-university-cs202-discrete-structures.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://resources.saylor.org/og/CS202-1200x1200.png",
+    "generatedAt": "2026-12-26T17:05:13.980Z",
+    "sha256": "474aa822e1a94f609653c67cf8494ff3fbb6aa30fbe5f38feddc17ea709b2a3a"
+  },
+  "gitlab-university-free": {
+    "src": "/certification-covers-v1/gitlab-university-free.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://university.gitlab.com/",
+    "generatedAt": "2026-12-26T17:05:15.935Z",
+    "sha256": "862191ae39049ad549e935a00dec60010a748cabc553a7b124be6fcd99d48606"
+  },
+  "community-saylor-university-cs401-operating-systems": {
+    "src": "/certification-covers-v1/community-saylor-university-cs401-operating-systems.webp",
+    "source": "Imagen oficial / Open Graph",
+    "sourceUrl": "https://resources.saylor.org/og/CS401-1200x1200.png",
+    "generatedAt": "2026-12-26T17:05:15.998Z",
+    "sha256": "25ead3fade68d0afbc7c99d2b3439a5ff17f4fe3945a0a677f4ef9a6f892bf15"
   },
   "the-odin-project": {
     "src": "/certification-covers-v1/the-odin-project.webp",
     "source": "Imagen oficial / Open Graph",
     "sourceUrl": "https://www.theodinproject.com/assets/og-logo-2bdf3a30.png",
-    "generatedAt": "2026-12-25T18:00:29.090Z",
+    "generatedAt": "2026-12-26T17:05:17.115Z",
     "sha256": "2f17ddd57720d69cb104de970306b80d3d8fead8267b4a87db3ebfb38a686327"
+  },
+  "live-gitlab-university-certifications": {
+    "src": "/certification-covers-v1/live-gitlab-university-certifications.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://university.gitlab.com/pages/certifications",
+    "generatedAt": "2026-12-26T17:05:18.812Z",
+    "sha256": "11286ff6a1fcb5da423e889b35c221820e53117546eb1e388a8eddf6e849b7cf"
+  },
+  "live-gitlab-university-certification-program-details": {
+    "src": "/certification-covers-v1/live-gitlab-university-certification-program-details.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://university.gitlab.com/learn/article/gitlab-certification-candidate-handbook",
+    "generatedAt": "2026-12-26T17:05:19.244Z",
+    "sha256": "1c7f36bc2387b4f77511b44207132ff337031f99c15e634cb6653e9da3c9b941"
+  },
+  "live-gitlab-university-private-training": {
+    "src": "/certification-covers-v1/live-gitlab-university-private-training.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://university.gitlab.com/pages/training",
+    "generatedAt": "2026-12-26T17:05:19.539Z",
+    "sha256": "abf7269985d49ed58f11d7e8cd367a6db8145cdd6e67b6487e7e6001205613d3"
+  },
+  "live-gitlab-university-public-training": {
+    "src": "/certification-covers-v1/live-gitlab-university-public-training.webp",
+    "source": "Captura de la fuente oficial",
+    "sourceUrl": "https://university.gitlab.com/pages/public-training",
+    "generatedAt": "2026-12-26T17:05:21.208Z",
+    "sha256": "60d7b2b64fe79d35ec5a5860b0185a5057571c50d88276ec81fcaee77717131e"
   }
 }
