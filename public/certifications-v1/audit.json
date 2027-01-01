@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T18:59:27.706Z",
+  "generatedAt": "2027-01-01T19:00:56.852Z",
   "seed": 54,
   "officialDiscoveredRaw": 94,
-  "officialValidated": 90,
+  "officialValidated": 89,
   "communityCandidates": 140,
-  "communityValidated": 78,
-  "published": 194,
+  "communityValidated": 82,
+  "published": 196,
   "audit": [
     {
       "id": "ibm-digital-credentials",
@@ -105,19 +105,15 @@
     },
     {
       "id": "santander-python-2026",
-      "sourceType": "seed",
       "url": "https://www.santanderopenacademy.com/es/courses/introduction_to_python_programming.html/index.html",
-      "httpStatus": 200,
-      "finalUrl": "https://www.santanderopenacademy.com/es/courses/introduction_to_python_programming.html/index.html",
-      "status": "active"
+      "status": "expired",
+      "reason": "2026-12-31"
     },
     {
       "id": "santander-marketing-automation-2026",
-      "sourceType": "seed",
       "url": "https://www.santanderopenacademy.com/es/courses/marketing-automation.html/index.html",
-      "httpStatus": 200,
-      "finalUrl": "https://www.santanderopenacademy.com/es/courses/marketing-automation.html/index.html",
-      "status": "active"
+      "status": "expired",
+      "reason": "2026-12-31"
     },
     {
       "id": "santander-tech-catalog",
@@ -593,7 +589,7 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills-and-certificationsdevelop-in-demand-skills-and-earn-mongodb-certifications",
+      "id": "live-mongodb-courses-and-certificationlearn-for-free-from-mongodb",
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com",
       "finalUrl": "https://learn.mongodb.com",
@@ -601,10 +597,10 @@
       "httpStatus": 200
     },
     {
-      "id": "live-mongodb-skills",
+      "id": "live-mongodb-lab-zone",
       "sourceType": "discovered",
-      "url": "https://learn.mongodb.com/skills",
-      "finalUrl": "https://learn.mongodb.com/skills",
+      "url": "https://learn.mongodb.com/pages/lab-zone",
+      "finalUrl": "https://learn.mongodb.com/pages/lab-zone",
       "status": "active",
       "httpStatus": 200
     },
@@ -621,7 +617,8 @@
       "sourceType": "discovered",
       "url": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
       "finalUrl": "https://learn.mongodb.com/catalog?labels=%5B%5D&page=1&values=%5B%5D",
-      "status": "active",
+      "status": "rejected",
+      "reason": "no-learning-evidence",
       "httpStatus": 200
     },
     {
@@ -1210,8 +1207,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Game AI and Reinforcement Learning",
       "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning"
     },
@@ -1274,8 +1273,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Back End Development and APIs Certification",
       "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
     },
@@ -1684,8 +1685,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Quality Assurance Certification",
       "url": "https://www.freecodecamp.org/learn/quality-assurance",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/quality-assurance/"
     },
@@ -1780,8 +1783,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Data Analysis with Python Certification",
       "url": "https://www.freecodecamp.org/learn/data-analysis-with-python",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
     },
@@ -1974,8 +1979,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Front-End Libraries Certification",
       "url": "https://www.freecodecamp.org/learn/front-end-development-libraries",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/front-end-development-libraries/"
     },
@@ -2084,10 +2091,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Machine Learning Explainability",
       "url": "https://www.kaggle.com/learn/machine-learning-explainability",
-      "status": "accepted",
-      "provider": "Kaggle",
-      "kind": "Curso con certificado",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/machine-learning-explainability"
     },
@@ -2202,10 +2207,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Foundational C# with Microsoft",
       "url": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     },
@@ -2224,8 +2227,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "JavaScript Algorithms and Data Structures Certification",
       "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "freeCodeCamp",
+      "kind": "Certificación",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
     },
@@ -2298,8 +2303,10 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Intro to Programming",
       "url": "https://www.kaggle.com/learn/intro-to-programming",
-      "status": "rejected",
-      "reason": "no-free-credential-evidence",
+      "status": "accepted",
+      "provider": "Kaggle",
+      "kind": "Curso con certificado",
+      "language": "EN",
       "httpStatus": 200,
       "finalUrl": "https://www.kaggle.com/learn/intro-to-programming"
     },
@@ -2394,10 +2401,8 @@
       "source": "GitHub · Awesome Certificates",
       "title": "Information Security Certification",
       "url": "https://www.freecodecamp.org/learn/information-security",
-      "status": "accepted",
-      "provider": "freeCodeCamp",
-      "kind": "Certificación",
-      "language": "EN",
+      "status": "rejected",
+      "reason": "no-free-credential-evidence",
       "httpStatus": 200,
       "finalUrl": "https://www.freecodecamp.org/learn/information-security/"
     },
@@ -2697,18 +2702,6 @@
     {
       "sourceType": "community",
       "source": "GitHub · FreeDevCertifications",
-      "title": "SAP Certified – Joule Studio Developer",
-      "url": "https://learning.sap.com/joule-studio-certification",
-      "status": "accepted",
-      "provider": "SAP Learning",
-      "kind": "Certificación",
-      "language": "EN",
-      "httpStatus": 200,
-      "finalUrl": "https://learning.sap.com/joule-studio-certification"
-    },
-    {
-      "sourceType": "community",
-      "source": "GitHub · FreeDevCertifications",
       "title": "GitHub Foundations",
       "url": "https://education.github.com/experiences/foundations_certificate",
       "status": "accepted",
@@ -2741,6 +2734,18 @@
       "language": "ES",
       "httpStatus": 200,
       "finalUrl": "https://aws.amazon.com/es/blogs/training-and-certification/may-2026-new-offerings/"
+    },
+    {
+      "sourceType": "community",
+      "source": "GitHub · FreeDevCertifications",
+      "title": "AWS Data Streaming Demonstrated",
+      "url": "https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available",
+      "status": "accepted",
+      "provider": "AWS",
+      "kind": "Insignia",
+      "language": "ES",
+      "httpStatus": 200,
+      "finalUrl": "https://aws.amazon.com/es/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/"
     }
   ]
 }
